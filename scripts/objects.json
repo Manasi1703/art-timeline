@@ -1,0 +1,161 @@
+{
+  "_doc": "Objects to precompute. words: regex that a real object's title/type must match. scenes: also scan still lifes/interiors where it is often painted.",
+  "objects": [
+    {
+      "label": "bottle",
+      "words": "bottle|flask|flagon|decanter|carafe|vial|phial|snuff|gourd|ampulla|unguentarium|aryballos|alabastron|lekythos|pilgrim|kendi|sprinkler|perfume|scent|kundika|ewer",
+      "scenes": true,
+      "prompts": [
+        "a photo of a bottle",
+        "a painting of a bottle",
+        "a glass bottle",
+        "a flask"
+      ]
+    },
+    {
+      "label": "cup",
+      "words": "cup|beaker|tumbler|goblet|chalice|tankard|mug|kylix|tea bowl|teacup",
+      "scenes": true
+    },
+    {
+      "label": "vase",
+      "words": "vase|vessel|urn|amphora|jar|krater|hydria|meiping",
+      "scenes": true
+    },
+    {
+      "label": "bowl",
+      "words": "bowl|basin|dish|tazza|porringer",
+      "scenes": true
+    },
+    {
+      "label": "teapot",
+      "words": "teapot|tea pot|kettle|coffeepot|coffee pot|chocolate pot",
+      "scenes": true
+    },
+    {
+      "label": "jug",
+      "words": "jug|pitcher|ewer|creamer|jar",
+      "scenes": true
+    },
+    {
+      "label": "wine glass",
+      "words": "glass|goblet|roemer|rummer|flute|wineglass",
+      "scenes": true
+    },
+    {
+      "label": "knife",
+      "words": "knife|dagger|blade",
+      "scenes": true
+    },
+    {
+      "label": "spoon",
+      "words": "spoon|ladle",
+      "scenes": true
+    },
+    {
+      "label": "candle",
+      "words": "candle|candlestick|candelabrum|candelabra|taper|sconce",
+      "scenes": true
+    },
+    {
+      "label": "lamp",
+      "words": "lamp|lantern|oil lamp",
+      "scenes": true
+    },
+    {
+      "label": "book",
+      "words": "book|codex|manuscript|bible|psalter|volume",
+      "scenes": true
+    },
+    {
+      "label": "clock",
+      "words": "clock|watch|timepiece|sundial",
+      "scenes": true
+    },
+    {
+      "label": "mirror",
+      "words": "mirror|looking glass",
+      "scenes": false
+    },
+    {
+      "label": "chair",
+      "words": "chair|armchair|stool|seat|throne|bench|settee",
+      "scenes": false
+    },
+    {
+      "label": "table",
+      "words": "table|desk|stand",
+      "scenes": false
+    },
+    {
+      "label": "bed",
+      "words": "bed|cradle|couch|daybed",
+      "scenes": false
+    },
+    {
+      "label": "shoe",
+      "words": "shoe|boot|slipper|sandal|clog|patten",
+      "scenes": false
+    },
+    {
+      "label": "hat",
+      "words": "hat|cap|bonnet|helmet|headdress|turban",
+      "scenes": false
+    },
+    {
+      "label": "fan",
+      "words": "fan",
+      "scenes": false
+    },
+    {
+      "label": "umbrella",
+      "words": "umbrella|parasol",
+      "scenes": false
+    },
+    {
+      "label": "scissors",
+      "words": "scissors|shears",
+      "scenes": false
+    },
+    {
+      "label": "key",
+      "words": "key",
+      "scenes": false
+    },
+    {
+      "label": "comb",
+      "words": "comb",
+      "scenes": false
+    },
+    {
+      "label": "basket",
+      "words": "basket",
+      "scenes": true
+    },
+    {
+      "label": "violin",
+      "words": "violin|viola|fiddle|cello",
+      "scenes": false
+    },
+    {
+      "label": "guitar",
+      "words": "guitar|lute|mandolin|oud|cittern",
+      "scenes": false
+    },
+    {
+      "label": "drum",
+      "words": "drum|tambourine|tabla",
+      "scenes": false
+    },
+    {
+      "label": "ring",
+      "words": "ring",
+      "scenes": false
+    },
+    {
+      "label": "necklace",
+      "words": "necklace|pendant|collar|beads",
+      "scenes": false
+    }
+  ]
+}

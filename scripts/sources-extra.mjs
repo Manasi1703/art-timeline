@@ -40,15 +40,15 @@ export function parseYear(text) {
 }
 
 // ---------- Wikidata / Wikimedia Commons: artworks tagged "depicts: bottle" ----------
-export async function fromWikidata() {
+export async function fromWikidata(qid = 'Q80228') {
   const query = `
     SELECT ?w ?wLabel ?img ?d ?creatorLabel ?collLabel ?typeLabel WHERE {
-      ?w wdt:P180/wdt:P279* wd:Q80228; wdt:P18 ?img; wdt:P571 ?d.
+      ?w wdt:P180/wdt:P279* wd:${qid}; wdt:P18 ?img; wdt:P571 ?d.
       OPTIONAL { ?w wdt:P170 ?creator }
       OPTIONAL { ?w wdt:P195 ?coll }
       OPTIONAL { ?w wdt:P31 ?type }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-    } LIMIT 600`;
+    } LIMIT 400`;
   const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`;
   const json = await getJson(url, { ...UA, Accept: 'application/sparql-results+json' });
   const seen = new Set();

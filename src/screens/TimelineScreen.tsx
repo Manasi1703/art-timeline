@@ -5,22 +5,25 @@ import { Chip } from '@/components/base/badges/chip';
 import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmented-control/segmented-control';
 import { Skeleton, SkeletonText } from '@/components/base/skeleton/skeleton';
 import { Slider } from '@/components/base/slider/slider';
+import { Spinner } from '@/components/base/spinner/spinner';
 import { toast } from '@/components/base/toast/toast';
 import { cx } from '@/utils/cx';
 import { Cutout } from '@/src/parts/Cutout';
 import { plainYear } from '@/src/lib/timeline';
 import { STEPS, buildYearScale, yearTicks } from '@/src/lib/yearScale';
+import type { LiveProgress } from '@/src/lib/live';
 import type { Artwork, Filter } from '@/src/types';
 
 interface TimelineScreenProps {
   label: string;
   items: Artwork[] | null;
+  live: LiveProgress | null;
   youThumb: string | null;
   onBack: () => void;
   onOpen: (item: Artwork) => void;
 }
 
-export function TimelineScreen({ label, items, youThumb, onBack, onOpen }: TimelineScreenProps) {
+export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }: TimelineScreenProps) {
   const [filter, setFilter] = useState<Filter>('all');
   // The slider moves through years, not list positions. Start at the earliest work.
   const [year, setYear] = useState<number | null>(null);
@@ -89,6 +92,17 @@ export function TimelineScreen({ label, items, youThumb, onBack, onOpen }: Timel
         </SegmentedControl>
       </div>
 
+      {live && live.stage !== 'done' && (
+        <div className="mx-4 mt-3 flex items-center gap-2 rounded-xl bg-background-secondary-default px-3 py-2" role="status">
+          <Spinner size="sm" />
+          <p className="text-body-2-regular text-text-secondary">
+            {live.stage === 'searching'
+              ? 'Searching seven open collections…'
+              : `Checking artworks ${live.checked} of ${live.total} · ${live.found} found`}
+          </p>
+        </div>
+      )}
+
       <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 px-6 text-center">
         {!items ? (
           <>
@@ -97,7 +111,9 @@ export function TimelineScreen({ label, items, youThumb, onBack, onOpen }: Timel
             <SkeletonText lines={2} className="w-56" />
           </>
         ) : !current ? (
-          <p className="text-body-regular text-text-secondary">No matches for this filter yet.</p>
+          <p className="text-body-regular text-text-secondary">
+            {live && live.stage !== 'done' ? 'Looking for the first match…' : 'No matches for this filter yet.'}
+          </p>
         ) : (
           <>
             <p className="text-large-title-semibold tabular-nums text-text-primary" aria-live="polite">

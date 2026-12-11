@@ -6,9 +6,7 @@
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",
     "preview": "vite preview --port 5179",
-    "fetch": "node scripts/fetch-candidates.mjs",
-    "detect": "node scripts/detect-objects.mjs",
-    "build-index": "node scripts/fetch-candidates.mjs && node scripts/detect-objects.mjs"
+    "build-index": "node scripts/build-all.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

@@ -1,19 +1,26 @@
 import type { Artwork, Box } from '@/src/types';
 
-/** Objects indexed so far, and close alternatives to offer when verifying. */
-export const INDEXED = new Set(['bottle']);
-export const SIMILAR: Record<string, string[]> = {
-  bottle: ['bottle', 'cup', 'vase', 'wine glass'],
-  vase: ['vase', 'bottle', 'bowl', 'cup'],
-  cup: ['cup', 'bottle', 'wine glass', 'bowl'],
-  'wine glass': ['wine glass', 'cup', 'bottle', 'vase'],
-};
-export const FALLBACK_CHOICES = ['bottle', 'cup', 'vase', 'chair', 'book', 'clock'];
-
-export function choicesFor(label: string | null): string[] {
-  if (!label) return FALLBACK_CHOICES;
-  return [...new Set(SIMILAR[label] ?? [label, ...FALLBACK_CHOICES.slice(0, 3)])];
+export interface IndexEntry {
+  label: string;
+  count: number;
+  depicted: number;
+  yearMin: number;
+  yearMax: number;
 }
+
+/** Objects precomputed by scripts/build-all.mjs. Anything else goes through live search. */
+export async function loadIndexList(): Promise<IndexEntry[]> {
+  try {
+    const res = await fetch('/data/index.json');
+    if (!res.ok) return [];
+    const json: { objects: IndexEntry[] } = await res.json();
+    return json.objects;
+  } catch {
+    return [];
+  }
+}
+
+const slug = (label: string) => label.trim().toLowerCase().replace(/\s+/g, '-');
 
 export function plainYear(y: number): string {
   return y < 0 ? `${Math.abs(y)} BCE` : String(y);
@@ -52,7 +59,7 @@ export function paddedBox({ x, y, w, h }: Box, pad = 0.12): Box {
 }
 
 export async function loadIndex(label: string): Promise<Artwork[]> {
-  const res = await fetch(`/data/${label}.json`);
+  const res = await fetch(`/data/${slug(label)}.json`);
   if (!res.ok) throw new Error(`Index for "${label}" not found (HTTP ${res.status})`);
   const json: { items: Artwork[] } = await res.json();
   return curate(json.items);

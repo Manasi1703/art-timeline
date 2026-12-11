@@ -1,62 +1,89 @@
-import { RiArrowRightLine } from '@remixicon/react';
+import { RiArrowRightLine, RiFlashlightLine, RiSearchEyeLine } from '@remixicon/react';
 import { useEffect, useState } from 'react';
 import { Button } from '@/components/base/buttons/button';
 import { Drawer, DrawerBody, DrawerFooter, DrawerHeader } from '@/components/base/drawer/drawer';
+import { Input } from '@/components/base/input/input';
 import { Notification } from '@/components/base/notification/notification';
+import { Spinner } from '@/components/base/spinner/spinner';
 import { Tag, TagGroup } from '@/components/base/tag-group/tag-group';
-import { INDEXED, choicesFor } from '@/src/lib/timeline';
-import type { PhotoDetection } from '@/src/types';
+
+export interface Guess {
+  label: string;
+  score: number;
+}
 
 interface VerifyDrawerProps {
-  detection: PhotoDetection | null;
+  isOpen: boolean;
+  guesses: Guess[] | null; // null while the vision model is still thinking
   thumbUrl: string | null;
+  indexed: Set<string>;
   onClose: () => void;
   onConfirm: (label: string) => void;
 }
 
-/** Bottom sheet: "Is this a bottle?" with close alternatives the user can pick instead. */
-export function VerifyDrawer({ detection, thumbUrl, onClose, onConfirm }: VerifyDrawerProps) {
-  const guess = detection?.label ?? null;
-  const [choice, setChoice] = useState<string | null>(guess);
-  useEffect(() => setChoice(guess), [guess, detection]);
+/** Bottom sheet: "Is this a bottle?" with the model's top guesses, plus free text for anything else. */
+export function VerifyDrawer({ isOpen, guesses, thumbUrl, indexed, onClose, onConfirm }: VerifyDrawerProps) {
+  const top = guesses?.[0]?.label ?? null;
+  const [choice, setChoice] = useState<string | null>(top);
+  const [custom, setCustom] = useState('');
+  useEffect(() => {
+    setChoice(top);
+    setCustom('');
+  }, [top, isOpen]);
 
-  const indexed = choice !== null && INDEXED.has(choice);
-  const title = guess ? `Is this a ${guess}?` : 'What is this?';
-  const description = guess
-    ? `Our vision model thinks it's a ${guess} (${Math.round((detection?.score ?? 0) * 100)}% sure). Correct it if not.`
-    : 'Pick the closest match.';
+  const picked = custom.trim().toLowerCase() || choice;
+  const isIndexed = picked !== null && indexed.has(picked);
+  const title = guesses === null ? 'Looking closer…' : top ? `Is this a ${top}?` : 'What is this?';
+  const description =
+    guesses === null
+      ? 'Naming the object on your device. The first time downloads the model.'
+      : top
+        ? `Best guess: ${top} (${Math.round((guesses[0].score ?? 0) * 100)}% sure). Pick another or type your own.`
+        : 'Type what it is.';
 
   return (
-    <Drawer placement="bottom" isOpen={detection !== null} onOpenChange={(open) => !open && onClose()}>
+    <Drawer placement="bottom" isOpen={isOpen} onOpenChange={(open) => !open && onClose()}>
       {({ close }) => (
         <>
           <DrawerHeader title={title} description={description} />
           <DrawerBody className="flex flex-col gap-4">
-            {thumbUrl && (
-              <img src={thumbUrl} alt="Your object" className="size-20 rounded-2xl border border-border-button-default object-cover" />
+            <div className="flex items-center gap-3">
+              {thumbUrl && (
+                <img src={thumbUrl} alt="Your object" className="size-20 rounded-2xl border border-border-button-default object-cover" />
+              )}
+              {guesses === null && <Spinner size="lg" />}
+            </div>
+            {guesses && guesses.length > 0 && (
+              <TagGroup
+                label="Closest match"
+                selectionMode="single"
+                selectedKeys={choice && !custom ? [choice] : []}
+                onSelectionChange={(keys) => {
+                  const [first] = [...keys];
+                  if (first !== undefined) {
+                    setChoice(String(first));
+                    setCustom('');
+                  }
+                }}
+              >
+                {guesses.map((g) => (
+                  <Tag key={g.label} id={g.label} textValue={g.label}>
+                    <span className="capitalize">{g.label}</span>
+                  </Tag>
+                ))}
+              </TagGroup>
             )}
-            <TagGroup
-              label="Closest match"
-              selectionMode="single"
-              disallowEmptySelection
-              selectedKeys={choice ? [choice] : []}
-              onSelectionChange={(keys) => {
-                const [first] = [...keys];
-                if (first !== undefined) setChoice(String(first));
-              }}
-            >
-              {choicesFor(guess).map((c) => (
-                <Tag key={c} id={c} textValue={INDEXED.has(c) ? c : `${c}, coming soon`}>
-                  <span className="capitalize">{c}</span>
-                  {!INDEXED.has(c) && <span className="text-text-tertiary"> · soon</span>}
-                </Tag>
-              ))}
-            </TagGroup>
-            {choice && !indexed && (
+            <Input label="Something else?" placeholder="e.g. hairbrush, lantern, sword" value={custom} onChange={setCustom} />
+            {picked && (
               <Notification
-                status="information"
-                title={`“${choice}” isn't indexed yet`}
-                description="This prototype only has bottles for now."
+                status={isIndexed ? 'success' : 'information'}
+                icon={isIndexed ? RiFlashlightLine : RiSearchEyeLine}
+                title={isIndexed ? 'Ready instantly' : 'We will search museums live'}
+                description={
+                  isIndexed
+                    ? `“${picked}” is precomputed across seven open collections.`
+                    : `“${picked}” isn't precomputed. Matches stream in over a few minutes as each artwork is checked on your device.`
+                }
               />
             )}
           </DrawerBody>
@@ -64,12 +91,8 @@ export function VerifyDrawer({ detection, thumbUrl, onClose, onConfirm }: Verify
             <Button variant="secondary" onClick={close}>
               Choose a different object
             </Button>
-            <Button
-              trailingIcon={RiArrowRightLine}
-              disabled={!indexed}
-              onClick={() => choice && onConfirm(choice)}
-            >
-              {choice ? `Show ${choice}s through time` : 'Pick a match'}
+            <Button trailingIcon={RiArrowRightLine} disabled={!picked} onClick={() => picked && onConfirm(picked)}>
+              {picked ? `Show ${picked} through time` : 'Pick a match'}
             </Button>
           </DrawerFooter>
         </>

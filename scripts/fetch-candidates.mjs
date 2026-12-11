@@ -3,8 +3,21 @@
 import { writeFile } from 'node:fs/promises';
 import { fromEuropeana, fromMia, fromVAM, fromWikidata } from './sources-extra.mjs';
 
+import { readFile, mkdir } from 'node:fs/promises';
+
 const QUERY = process.argv[2] || 'bottle';
-const OUT = new URL('../data/candidates.json', import.meta.url);
+const CONFIG = JSON.parse(await readFile(new URL('./objects.json', import.meta.url), 'utf8')).objects;
+const OBJECT = CONFIG.find((o) => o.label === QUERY) ?? { label: QUERY, words: QUERY, scenes: false };
+await mkdir(new URL('../data/candidates/', import.meta.url), { recursive: true });
+const OUT = new URL(`../data/candidates/${QUERY.replace(/\s+/g, '-')}.json`, import.meta.url);
+
+/** Looks up the Wikidata item for an object name (e.g. "bottle" → Q80228) for the "depicts" query. */
+async function wikidataId(label) {
+  const json = await getJson(
+    `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=${encodeURIComponent(label)}&language=en&type=item&limit=1&format=json`,
+  );
+  return json?.search?.[0]?.id ?? null;
+}
 
 async function getJson(url, tries = 3) {
   for (let i = 0; i < tries; i++) {
@@ -133,22 +146,26 @@ function tagKind(r) {
 async function main() {
   console.log(`Fetching candidates for "${QUERY}"...`);
   // Direct matches (mostly real objects) plus scenes where the object is often depicted.
+  const qid = await wikidataId(QUERY);
+  console.log(`  Wikidata item for "${QUERY}": ${qid ?? 'none'}`);
+  const scenes = OBJECT.scenes
+    ? {
+        aicScenes: fromAIC('still life', 1),
+        metScenes: fromMet('still life painting', 80),
+        cmaScenes: fromCMA('still life', 80),
+      }
+    : {};
+  // Direct matches (mostly real objects), plus artworks where the object is often painted.
   const sources = {
-    aic: fromAIC(QUERY, 2),
-    aicStill: fromAIC(`still life ${QUERY}`, 2),
-    aicScenes: fromAIC('still life', 2),
-    aicTavern: fromAIC('tavern wine drinking', 1),
-    met: fromMet(QUERY, 250),
-    metStill: fromMet(`still life ${QUERY}`, 120),
-    metScenes: fromMet('still life painting', 150),
-    cma: fromCMA(QUERY, 200),
-    cmaScenes: fromCMA('still life', 150),
-    wikidata: fromWikidata(),
-    europeana: fromEuropeana(QUERY, 3),
-    europeanaStill: fromEuropeana(`"still life" ${QUERY}`, 1),
-    vam: fromVAM(QUERY, 3),
-    mia: fromMia(QUERY, 300),
-    miaStill: fromMia(`still life ${QUERY}`, 100),
+    aic: fromAIC(QUERY, 1),
+    aicStill: fromAIC(`still life ${QUERY}`, 1),
+    met: fromMet(QUERY, 120),
+    cma: fromCMA(QUERY, 120),
+    vam: fromVAM(QUERY, 1),
+    mia: fromMia(QUERY, 150),
+    europeana: fromEuropeana(QUERY, 1),
+    wikidata: qid ? fromWikidata(qid) : Promise.resolve([]),
+    ...scenes,
   };
   const results = Object.fromEntries(
     await Promise.all(Object.entries(sources).map(async ([k, p]) => [k, await p])),
