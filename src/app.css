@@ -1,0 +1,4 @@
+/* BoardUI's theme reads its typeface from --font-inter (styles/theme.css). Inter loads in index.html. */
+:root {
+  --font-inter: 'Inter';
+}

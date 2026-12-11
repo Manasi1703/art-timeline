@@ -1,0 +1,6703 @@
+{
+ "query": "bottle",
+ "builtAt": "2026-12-11T20:03:37.633Z",
+ "minScore": 0.1,
+ "items": [
+  {
+   "id": "cma-94137",
+   "source": "Cleveland Museum of Art",
+   "title": "Magic Bottle",
+   "artist": "Egypt, Old Kingdom (2647–2124 BCE), Dynasties 5–6",
+   "year": -2300,
+   "dateDisplay": "2300–2124 BCE",
+   "medium": "quartz crystal",
+   "classification": "Vessels",
+   "image": "https://openaccess-cdn.clevelandart.org/1914.681/1914.681_web.jpg",
+   "iiif": null,
+   "width": 831,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1914.681",
+   "kind": "object",
+   "detection": {
+    "score": 0.134,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2895,
+     "y": 0.2109,
+     "w": 0.3594,
+     "h": 0.6589
+    },
+    "aspect": 0.931
+   }
+  },
+  {
+   "id": "met-548316",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": -1353,
+   "dateDisplay": "ca. 1347–1330 BCE",
+   "medium": "Faience",
+   "classification": "Bottle, Akhenaten",
+   "image": "https://images.metmuseum.org/CRDImages/eg/web-large/50608.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/548316",
+   "kind": "object",
+   "detection": {
+    "score": 0.114,
+    "label": "a flask",
+    "box": {
+     "x": 0.1323,
+     "y": 0.1314,
+     "w": 0.7401,
+     "h": 0.7596
+    },
+    "aspect": 0.6907
+   }
+  },
+  {
+   "id": "aic-132516",
+   "source": "Art Institute of Chicago",
+   "title": "Pilgrim Bottle",
+   "artist": "Egyptian",
+   "year": -1352,
+   "dateDisplay": "New Kingdom–Third Intermediate Period, Mid–Dynasty 18–21 (about 1352–945 BCE)",
+   "medium": "Ceramic and pigment",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/d828b21e-f557-d871-b16a-5bb66bad1027/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/d828b21e-f557-d871-b16a-5bb66bad1027",
+   "width": 2283,
+   "height": 2412,
+   "url": "https://www.artic.edu/artworks/132516",
+   "kind": "object",
+   "detection": {
+    "score": 0.132,
+    "label": "a flask",
+    "box": {
+     "x": 0.1362,
+     "y": 0.0716,
+     "w": 0.7235,
+     "h": 0.8646
+    },
+    "aspect": 0.9466
+   }
+  },
+  {
+   "id": "cma-126799",
+   "source": "Cleveland Museum of Art",
+   "title": "Small Bottle with Feline",
+   "artist": "Peru, South Coast, Paracas (Cavernas) style (700 BCE–1 CE)",
+   "year": -700,
+   "dateDisplay": "700–1 BCE",
+   "medium": "earthenware, resin-based paint",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1949.195/1949.195_web.jpg",
+   "iiif": null,
+   "width": 968,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1949.195",
+   "kind": "object",
+   "detection": {
+    "score": 0.199,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2799,
+     "y": 0.1864,
+     "w": 0.4753,
+     "h": 0.7203
+    },
+    "aspect": 1.0847
+   }
+  },
+  {
+   "id": "aic-132512",
+   "source": "Art Institute of Chicago",
+   "title": "New Year's Flask",
+   "artist": "Egyptian",
+   "year": -664,
+   "dateDisplay": "Late Period, Dynasty 26 (664–525 BCE)",
+   "medium": "Faience",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/e47f8381-3ab9-ea1b-c07d-e843ad4fadb3/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/e47f8381-3ab9-ea1b-c07d-e843ad4fadb3",
+   "width": 2412,
+   "height": 2449,
+   "url": "https://www.artic.edu/artworks/132512",
+   "kind": "object",
+   "detection": {
+    "score": 0.113,
+    "label": "a flask",
+    "box": {
+     "x": 0.1442,
+     "y": 0.0482,
+     "w": 0.7169,
+     "h": 0.8906
+    },
+    "aspect": 0.9844
+   }
+  },
+  {
+   "id": "aic-132518",
+   "source": "Art Institute of Chicago",
+   "title": "New Year's Flask",
+   "artist": "Egyptian",
+   "year": -664,
+   "dateDisplay": "Late Period, Dynasty 26 (664–525 BCE)",
+   "medium": "Faience",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/12875b47-2ba6-b8b1-e9e2-b3248a591336/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/12875b47-2ba6-b8b1-e9e2-b3248a591336",
+   "width": 2247,
+   "height": 2395,
+   "url": "https://www.artic.edu/artworks/132518",
+   "kind": "object",
+   "detection": {
+    "score": 0.225,
+    "label": "a flask",
+    "box": {
+     "x": 0.1389,
+     "y": 0.0534,
+     "w": 0.7236,
+     "h": 0.875
+    },
+    "aspect": 0.9375
+   }
+  },
+  {
+   "id": "aic-12717",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle with Incised Geometric Figure",
+   "artist": "Paracas",
+   "year": -650,
+   "dateDisplay": "650–150 BCE",
+   "medium": "Ceramic with resinous postfire paint",
+   "classification": "earthenware",
+   "image": "https://www.artic.edu/iiif/2/e729f438-b287-765e-d45c-012f7d849d43/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/e729f438-b287-765e-d45c-012f7d849d43",
+   "width": 1688,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/12717",
+   "kind": "object",
+   "detection": {
+    "score": 0.222,
+    "label": "a flask",
+    "box": {
+     "x": 0.1441,
+     "y": 0.0938,
+     "w": 0.7066,
+     "h": 0.7721
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "aic-45705",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Eastern Mediterranean or Italian",
+   "year": -350,
+   "dateDisplay": "early 3rd-early 2nd century BCE",
+   "medium": "Glass, core-formed technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/0279afb0-d8a5-1e77-c52f-1d69df74da72/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0279afb0-d8a5-1e77-c52f-1d69df74da72",
+   "width": 1245,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/45705",
+   "kind": "object",
+   "detection": {
+    "score": 0.157,
+    "label": "a flask",
+    "box": {
+     "x": 0.0588,
+     "y": 0.0169,
+     "w": 0.8588,
+     "h": 0.9414
+    },
+    "aspect": 0.5534
+   }
+  },
+  {
+   "id": "cma-157558",
+   "source": "Cleveland Museum of Art",
+   "title": "Perfume Bottle (Alabastron)",
+   "artist": "Probably Greek, made in Italy or Eastern Mediterranean",
+   "year": -350,
+   "dateDisplay": "c. 350–300 BCE",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1994.9/1994.9_web.jpg",
+   "iiif": null,
+   "width": 718,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1994.9",
+   "kind": "object",
+   "detection": {
+    "score": 0.327,
+    "label": "a flask",
+    "box": {
+     "x": 0.3614,
+     "y": 0.2122,
+     "w": 0.2885,
+     "h": 0.7409
+    },
+    "aspect": 0.8034
+   }
+  },
+  {
+   "id": "aic-91433",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle in the Form of a Severed Trophy Head",
+   "artist": "Nazca",
+   "year": -180,
+   "dateDisplay": "180 BCE–500 CE",
+   "medium": "Ceramic and pigment",
+   "classification": "earthenware",
+   "image": "https://www.artic.edu/iiif/2/f45056a6-f179-8935-9354-f851c57992e7/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/f45056a6-f179-8935-9354-f851c57992e7",
+   "width": 1647,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/91433",
+   "kind": "object",
+   "detection": {
+    "score": 0.151,
+    "label": "a flask",
+    "box": {
+     "x": 0.121,
+     "y": 0.0755,
+     "w": 0.742,
+     "h": 0.7956
+    },
+    "aspect": 0.7318
+   }
+  },
+  {
+   "id": "aic-119255",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Levant or Syria",
+   "year": -100,
+   "dateDisplay": "1st century BCE-1st century CE",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/89356445-aa43-c5b3-e601-fe018549a0c0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/89356445-aa43-c5b3-e601-fe018549a0c0",
+   "width": 1704,
+   "height": 3000,
+   "url": "https://www.artic.edu/artworks/119255",
+   "kind": "object",
+   "detection": {
+    "score": 0.139,
+    "label": "a flask",
+    "box": {
+     "x": 0.1124,
+     "y": 0.1615,
+     "w": 0.7959,
+     "h": 0.7591
+    },
+    "aspect": 0.5677
+   }
+  },
+  {
+   "id": "aic-61941",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman",
+   "year": -50,
+   "dateDisplay": "Late 1st century BCE-early 1st century CE",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/b5bc2eba-dad8-94fd-e7dd-96887c8ef98f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b5bc2eba-dad8-94fd-e7dd-96887c8ef98f",
+   "width": 1800,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/61941",
+   "kind": "object",
+   "detection": {
+    "score": 0.116,
+    "label": "a flask",
+    "box": {
+     "x": 0.2883,
+     "y": 0.1589,
+     "w": 0.4446,
+     "h": 0.7057
+    },
+    "aspect": 0.7995
+   }
+  },
+  {
+   "id": "aic-119254",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Syria or Palestine",
+   "year": 1,
+   "dateDisplay": "1st century",
+   "medium": "Glass, mold-blown",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/89cb8e73-466a-3b58-890e-3d568293fd87/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/89cb8e73-466a-3b58-890e-3d568293fd87",
+   "width": 1703,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/119254",
+   "kind": "object",
+   "detection": {
+    "score": 0.12,
+    "label": "a flask",
+    "box": {
+     "x": 0.2478,
+     "y": 0.1276,
+     "w": 0.5112,
+     "h": 0.7539
+    },
+    "aspect": 0.7565
+   }
+  },
+  {
+   "id": "aic-49063",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman",
+   "year": 1,
+   "dateDisplay": "1st century",
+   "medium": "Glass, mold-blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/a41234a4-ca9e-b9bd-649b-b5187faa7869/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a41234a4-ca9e-b9bd-649b-b5187faa7869",
+   "width": 1792,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/49063",
+   "kind": "object",
+   "detection": {
+    "score": 0.108,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1748,
+     "y": 0.1224,
+     "w": 0.6389,
+     "h": 0.763
+    },
+    "aspect": 0.7969
+   }
+  },
+  {
+   "id": "aic-61973",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman",
+   "year": 1,
+   "dateDisplay": "1st-2nd century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/c94cf3a8-a2c5-9682-e8f2-a8d3276d3068/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c94cf3a8-a2c5-9682-e8f2-a8d3276d3068",
+   "width": 1116,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/61973",
+   "kind": "object",
+   "detection": {
+    "score": 0.129,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2441,
+     "y": 0.0781,
+     "w": 0.5249,
+     "h": 0.8203
+    },
+    "aspect": 0.4961
+   }
+  },
+  {
+   "id": "aic-49061",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; probably Italy",
+   "year": 1,
+   "dateDisplay": "first half of the 1st century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/cbd82b54-c5d6-18ad-221a-92c07279d992/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/cbd82b54-c5d6-18ad-221a-92c07279d992",
+   "width": 1800,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/49061",
+   "kind": "object",
+   "detection": {
+    "score": 0.131,
+    "label": "a flask",
+    "box": {
+     "x": 0.2085,
+     "y": 0.2396,
+     "w": 0.5961,
+     "h": 0.5794
+    },
+    "aspect": 0.7995
+   }
+  },
+  {
+   "id": "aic-72897",
+   "source": "Art Institute of Chicago",
+   "title": "Unguent Bottle with Pointed Base",
+   "artist": "Roman",
+   "year": 1,
+   "dateDisplay": "1st century",
+   "medium": "Glass, blown technique",
+   "classification": "glass",
+   "image": "https://www.artic.edu/iiif/2/0d54e3c3-a47b-d7df-4313-10ada8b050d8/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0d54e3c3-a47b-d7df-4313-10ada8b050d8",
+   "width": 1560,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72897",
+   "kind": "object",
+   "detection": {
+    "score": 0.348,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3214,
+     "y": 0.0846,
+     "w": 0.3647,
+     "h": 0.8451
+    },
+    "aspect": 0.6927
+   }
+  },
+  {
+   "id": "aic-67565",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Ancient Mediterranean",
+   "year": 1,
+   "dateDisplay": "1st–2nd century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/3db4b9ad-9079-a78a-f144-8a9c9bb1eab2/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/3db4b9ad-9079-a78a-f144-8a9c9bb1eab2",
+   "width": 2718,
+   "height": 3000,
+   "url": "https://www.artic.edu/artworks/67565",
+   "kind": "object",
+   "detection": {
+    "score": 0.144,
+    "label": "a flask",
+    "box": {
+     "x": 0.1853,
+     "y": 0.1784,
+     "w": 0.6106,
+     "h": 0.7174
+    },
+    "aspect": 0.9063
+   }
+  },
+  {
+   "id": "aic-132102",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Levant",
+   "year": 1,
+   "dateDisplay": "1st-3rd century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/c9227f1f-158c-151d-eb2e-b9f703e26587/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c9227f1f-158c-151d-eb2e-b9f703e26587",
+   "width": 2620,
+   "height": 3000,
+   "url": "https://www.artic.edu/artworks/132102",
+   "kind": "object",
+   "detection": {
+    "score": 0.124,
+    "label": "a flask",
+    "box": {
+     "x": 0.1639,
+     "y": 0.1107,
+     "w": 0.6796,
+     "h": 0.8164
+    },
+    "aspect": 0.8737
+   }
+  },
+  {
+   "id": "cma-112177",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Peru, Mochica",
+   "year": 1,
+   "dateDisplay": "before 1930",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1930.623/1930.623_web.jpg",
+   "iiif": null,
+   "width": 654,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1930.623",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a flask",
+    "box": {
+     "x": 0.21,
+     "y": 0.1393,
+     "w": 0.5765,
+     "h": 0.7982
+    },
+    "aspect": 0.7318
+   }
+  },
+  {
+   "id": "cma-112179",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Peru, Mochica",
+   "year": 1,
+   "dateDisplay": "before 1930",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1930.625/1930.625_web.jpg",
+   "iiif": null,
+   "width": 747,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1930.625",
+   "kind": "object",
+   "detection": {
+    "score": 0.175,
+    "label": "a flask",
+    "box": {
+     "x": 0.2321,
+     "y": 0.1745,
+     "w": 0.5016,
+     "h": 0.7669
+    },
+    "aspect": 0.8359
+   }
+  },
+  {
+   "id": "met-551147",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 2,
+   "dateDisplay": "2nd–3rd century CE",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-12_182_79c_EGDP035801.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/551147",
+   "kind": "object",
+   "detection": {
+    "score": 0.263,
+    "label": "a flask",
+    "box": {
+     "x": 0.2788,
+     "y": 0.1603,
+     "w": 0.4255,
+     "h": 0.7179
+    },
+    "aspect": 0.6667
+   }
+  },
+  {
+   "id": "met-590600",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 2,
+   "dateDisplay": "2nd–3rd century CE",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-12_182_79d_EGDP035806.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/590600",
+   "kind": "object",
+   "detection": {
+    "score": 0.227,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.274,
+     "y": 0.1795,
+     "w": 0.4207,
+     "h": 0.7035
+    },
+    "aspect": 0.6667
+   }
+  },
+  {
+   "id": "aic-132090",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Levant or Syria",
+   "year": 101,
+   "dateDisplay": "2nd-3rd century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/15eb15c7-86a0-98a7-04a5-c915a00eee5b/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/15eb15c7-86a0-98a7-04a5-c915a00eee5b",
+   "width": 1380,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/132090",
+   "kind": "object",
+   "detection": {
+    "score": 0.112,
+    "label": "a flask",
+    "box": {
+     "x": 0.2293,
+     "y": 0.1107,
+     "w": 0.5499,
+     "h": 0.7539
+    },
+    "aspect": 0.6133
+   }
+  },
+  {
+   "id": "aic-193475",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman",
+   "year": 101,
+   "dateDisplay": "2nd-3rd century",
+   "medium": "Glass, core-formed technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/722fd38e-877c-10ba-a332-a552a968875c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/722fd38e-877c-10ba-a332-a552a968875c",
+   "width": 1488,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/193475",
+   "kind": "object",
+   "detection": {
+    "score": 0.38,
+    "label": "a flask",
+    "box": {
+     "x": 0.1969,
+     "y": 0.0872,
+     "w": 0.6181,
+     "h": 0.7969
+    },
+    "aspect": 0.6615
+   }
+  },
+  {
+   "id": "cma-100116",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Peru, Chimú",
+   "year": 200,
+   "dateDisplay": "c. 200–400 CE",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1919.631/1919.631_web.jpg",
+   "iiif": null,
+   "width": 830,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1919.631",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a flask",
+    "box": {
+     "x": 0.2339,
+     "y": 0.1081,
+     "w": 0.451,
+     "h": 0.8464
+    },
+    "aspect": 0.9297
+   }
+  },
+  {
+   "id": "aic-65676",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman",
+   "year": 201,
+   "dateDisplay": "3rd-4th century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/de863f1c-2605-c5db-6506-5fe13f33e5df/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/de863f1c-2605-c5db-6506-5fe13f33e5df",
+   "width": 1664,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/65676",
+   "kind": "object",
+   "detection": {
+    "score": 0.128,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2324,
+     "y": 0.0951,
+     "w": 0.5493,
+     "h": 0.8203
+    },
+    "aspect": 0.7396
+   }
+  },
+  {
+   "id": "aic-132083",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Syria",
+   "year": 201,
+   "dateDisplay": "probably 3rd century",
+   "medium": "Glass, mold-blown",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/cb6ed392-6660-51b1-c1d4-b3d9f5cf0236/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/cb6ed392-6660-51b1-c1d4-b3d9f5cf0236",
+   "width": 1798,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/132083",
+   "kind": "object",
+   "detection": {
+    "score": 0.343,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2866,
+     "y": 0.1823,
+     "w": 0.4153,
+     "h": 0.6901
+    },
+    "aspect": 0.7995
+   }
+  },
+  {
+   "id": "aic-59712",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "Roman",
+   "year": 201,
+   "dateDisplay": "3rd-4th century",
+   "medium": "Glass, blown technique",
+   "classification": "vessel",
+   "image": "https://www.artic.edu/iiif/2/3a5ae45b-43b0-e00a-5306-d8f404c5935c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/3a5ae45b-43b0-e00a-5306-d8f404c5935c",
+   "width": 1785,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/59712",
+   "kind": "object",
+   "detection": {
+    "score": 0.436,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3317,
+     "y": 0.138,
+     "w": 0.3366,
+     "h": 0.7617
+    },
+    "aspect": 0.793
+   }
+  },
+  {
+   "id": "aic-193545",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; probably coast of ancient Syria or Palestine",
+   "year": 250,
+   "dateDisplay": "Late 3rd-4th century",
+   "medium": "Glass, mold-blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/08ec611c-6518-d5e1-ec9f-7ef6e59c1e22/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/08ec611c-6518-d5e1-ec9f-7ef6e59c1e22",
+   "width": 1726,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/193545",
+   "kind": "object",
+   "detection": {
+    "score": 0.234,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.163,
+     "y": 0.0951,
+     "w": 0.6672,
+     "h": 0.7891
+    },
+    "aspect": 0.7669
+   }
+  },
+  {
+   "id": "aic-54544",
+   "source": "Art Institute of Chicago",
+   "title": "Kuttrolf (Bottle with Divided Neck)",
+   "artist": "Late Roman or Byzantine; possibly Eastern Mediterranean",
+   "year": 301,
+   "dateDisplay": "4th century",
+   "medium": "Glass, blown technique",
+   "classification": "vessel",
+   "image": "https://www.artic.edu/iiif/2/caa5b6ab-5f25-c174-2b47-c9d06a8d9490/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/caa5b6ab-5f25-c174-2b47-c9d06a8d9490",
+   "width": 1022,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/54544",
+   "kind": "object",
+   "detection": {
+    "score": 0.386,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2751,
+     "y": 0.0898,
+     "w": 0.4699,
+     "h": 0.8438
+    },
+    "aspect": 0.4544
+   }
+  },
+  {
+   "id": "aic-65514",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Roman; Levant or Syria",
+   "year": 301,
+   "dateDisplay": "4th-5th century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/b7afda23-8b60-2ae5-7220-6af8b2954a6c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b7afda23-8b60-2ae5-7220-6af8b2954a6c",
+   "width": 2192,
+   "height": 3000,
+   "url": "https://www.artic.edu/artworks/65514",
+   "kind": "object",
+   "detection": {
+    "score": 0.127,
+    "label": "a flask",
+    "box": {
+     "x": 0.2709,
+     "y": 0.1302,
+     "w": 0.4902,
+     "h": 0.7956
+    },
+    "aspect": 0.7305
+   }
+  },
+  {
+   "id": "aic-67516",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Byzantine; Eastern Mediterranean",
+   "year": 401,
+   "dateDisplay": "5th century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/b2aa3908-5b9c-26a0-5534-dd56fa5d727f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b2aa3908-5b9c-26a0-5534-dd56fa5d727f",
+   "width": 2054,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/67516",
+   "kind": "object",
+   "detection": {
+    "score": 0.133,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1041,
+     "y": 0.0443,
+     "w": 0.816,
+     "h": 0.875
+    },
+    "aspect": 0.9128
+   }
+  },
+  {
+   "id": "aic-65555",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Byzantine; probably Eastern Mediterranean",
+   "year": 450,
+   "dateDisplay": "late 5th-late 6th century",
+   "medium": "Glass, blown technique",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/cfbe358a-4939-036b-13b3-27de8f83d927/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/cfbe358a-4939-036b-13b3-27de8f83d927",
+   "width": 1305,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/65555",
+   "kind": "object",
+   "detection": {
+    "score": 0.195,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2242,
+     "y": 0.0924,
+     "w": 0.5673,
+     "h": 0.8047
+    },
+    "aspect": 0.5807
+   }
+  },
+  {
+   "id": "aic-62100",
+   "source": "Art Institute of Chicago",
+   "title": "Double-Handled Bottle",
+   "artist": "Byzantine; Eastern Mediterranean",
+   "year": 501,
+   "dateDisplay": "6th century",
+   "medium": "Glass, mold-blown technique",
+   "classification": "vessel",
+   "image": "https://www.artic.edu/iiif/2/c7d6fa21-2c46-51ce-c74c-745df1f0c6dc/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c7d6fa21-2c46-51ce-c74c-745df1f0c6dc",
+   "width": 1688,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/62100",
+   "kind": "object",
+   "detection": {
+    "score": 0.123,
+    "label": "a flask",
+    "box": {
+     "x": 0.2413,
+     "y": 0.194,
+     "w": 0.4948,
+     "h": 0.6966
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "cma-94996",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Early Islamic, Eastern Mediterranean",
+   "year": 600,
+   "dateDisplay": "600s–800s",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1915.548/1915.548_web.jpg",
+   "iiif": null,
+   "width": 906,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1915.548",
+   "kind": "object",
+   "detection": {
+    "score": 0.158,
+    "label": "a flask",
+    "box": {
+     "x": 0.3451,
+     "y": 0.21,
+     "w": 0.2891,
+     "h": 0.6724
+    },
+    "aspect": 1.0145
+   }
+  },
+  {
+   "id": "met-442865",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 622,
+   "dateDisplay": "7th–early 8th century",
+   "medium": "Glass, bluish; blown, applied blue decoration",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP170403.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/442865",
+   "kind": "object",
+   "detection": {
+    "score": 0.446,
+    "label": "a flask",
+    "box": {
+     "x": 0.3206,
+     "y": 0.1426,
+     "w": 0.3747,
+     "h": 0.734
+    },
+    "aspect": 0.7997
+   }
+  },
+  {
+   "id": "met-447027",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 700,
+   "dateDisplay": "8th century",
+   "medium": "Glass; free blown with applied decoration",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf17-194-291a.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/447027",
+   "kind": "object",
+   "detection": {
+    "score": 0.197,
+    "label": "a flask",
+    "box": {
+     "x": 0.1211,
+     "y": 0.016,
+     "w": 0.8292,
+     "h": 0.9247
+    },
+    "aspect": 0.516
+   }
+  },
+  {
+   "id": "met-450094",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Stone; carved",
+   "classification": "Stone",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf40-170-420a.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/450094",
+   "kind": "object",
+   "detection": {
+    "score": 0.157,
+    "label": "a flask",
+    "box": {
+     "x": 0.1576,
+     "y": 0.0913,
+     "w": 0.6603,
+     "h": 0.8301
+    },
+    "aspect": 0.5897
+   }
+  },
+  {
+   "id": "met-449138",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Glass, green; blown",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/wb-37.40.28.JPG",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/449138",
+   "kind": "object",
+   "detection": {
+    "score": 0.289,
+    "label": "a flask",
+    "box": {
+     "x": 0.1275,
+     "y": 0.0432,
+     "w": 0.7507,
+     "h": 0.904
+    },
+    "aspect": 0.5648
+   }
+  },
+  {
+   "id": "met-449657",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Glass; free blown",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf38-40-126a.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/449657",
+   "kind": "object",
+   "detection": {
+    "score": 0.19,
+    "label": "a flask",
+    "box": {
+     "x": 0.1848,
+     "y": 0.0832,
+     "w": 0.6061,
+     "h": 0.856
+    },
+    "aspect": 0.528
+   }
+  },
+  {
+   "id": "met-449119",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Glass; free blown",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf37-40-8a.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/449119",
+   "kind": "object",
+   "detection": {
+    "score": 0.163,
+    "label": "a flask",
+    "box": {
+     "x": 0.0971,
+     "y": 0.104,
+     "w": 0.7824,
+     "h": 0.8032
+    },
+    "aspect": 0.8896
+   }
+  },
+  {
+   "id": "met-451716",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Glass, colorless with yellowish tinge; blown, cut",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP212413.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/451716",
+   "kind": "object",
+   "detection": {
+    "score": 0.107,
+    "label": "a flask",
+    "box": {
+     "x": 0.3105,
+     "y": 0.25,
+     "w": 0.4111,
+     "h": 0.5497
+    },
+    "aspect": 0.7484
+   }
+  },
+  {
+   "id": "cma-128302",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Iran",
+   "year": 800,
+   "dateDisplay": "800s–900s",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1951.290/1951.290_web.jpg",
+   "iiif": null,
+   "width": 804,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1951.290",
+   "kind": "object",
+   "detection": {
+    "score": 0.304,
+    "label": "a flask",
+    "box": {
+     "x": 0.3386,
+     "y": 0.1107,
+     "w": 0.3357,
+     "h": 0.7982
+    },
+    "aspect": 0.8997
+   }
+  },
+  {
+   "id": "cma-128303",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Iran",
+   "year": 800,
+   "dateDisplay": "800s–900s",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1951.291/1951.291_web.jpg",
+   "iiif": null,
+   "width": 710,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1951.291",
+   "kind": "object",
+   "detection": {
+    "score": 0.134,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2913,
+     "y": 0.1328,
+     "w": 0.4419,
+     "h": 0.7852
+    },
+    "aspect": 0.7956
+   }
+  },
+  {
+   "id": "cma-100126",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Peru, Pachacamac, 9th-12th Century",
+   "year": 800,
+   "dateDisplay": "800–1150",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1919.640/1919.640_web.jpg",
+   "iiif": null,
+   "width": 839,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1919.640",
+   "kind": "object",
+   "detection": {
+    "score": 0.106,
+    "label": "a flask",
+    "box": {
+     "x": 0.187,
+     "y": 0.1693,
+     "w": 0.59,
+     "h": 0.75
+    },
+    "aspect": 0.9401
+   }
+  },
+  {
+   "id": "met-448354",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 900,
+   "dateDisplay": "10th–11th century",
+   "medium": "Glass; mold blown",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf30-40-2a.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/448354",
+   "kind": "object",
+   "detection": {
+    "score": 0.198,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1581,
+     "y": 0.0448,
+     "w": 0.6917,
+     "h": 0.9008
+    },
+    "aspect": 0.8096
+   }
+  },
+  {
+   "id": "aic-32295",
+   "source": "Art Institute of Chicago",
+   "title": "Water Bottle (Kundika)",
+   "artist": "Korea",
+   "year": 918,
+   "dateDisplay": "Goryeo dynasty (918–1392)",
+   "medium": "Bronze",
+   "classification": "bronze",
+   "image": "https://www.artic.edu/iiif/2/dd223241-0c01-cab1-54a1-a8deb16b5ab9/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/dd223241-0c01-cab1-54a1-a8deb16b5ab9",
+   "width": 1367,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/32295",
+   "kind": "object",
+   "detection": {
+    "score": 0.223,
+    "label": "a flask",
+    "box": {
+     "x": 0.2511,
+     "y": 0.0938,
+     "w": 0.5558,
+     "h": 0.8151
+    },
+    "aspect": 0.6068
+   }
+  },
+  {
+   "id": "aic-22019",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "Korea",
+   "year": 918,
+   "dateDisplay": "Goryeo dynasty (918–1392)",
+   "medium": "Stoneware with iron brown glaze",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/d20c52af-c609-5dd4-718c-fbf8613fef1e/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/d20c52af-c609-5dd4-718c-fbf8613fef1e",
+   "width": 1622,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/22019",
+   "kind": "object",
+   "detection": {
+    "score": 0.199,
+    "label": "a flask",
+    "box": {
+     "x": 0.1895,
+     "y": 0.125,
+     "w": 0.5993,
+     "h": 0.763
+    },
+    "aspect": 0.7214
+   }
+  },
+  {
+   "id": "aic-73256",
+   "source": "Art Institute of Chicago",
+   "title": "Ovoid Bottle with “Partridge-Feather” Mottles",
+   "artist": "China",
+   "year": 1000,
+   "dateDisplay": "Northern Song dynasty (960–1127), 11th/early 12th century",
+   "medium": "Cizhou ware; stoneware with overglaze slip decoration",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/20c2b221-ac48-4e08-0307-7a026bc1fc61/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/20c2b221-ac48-4e08-0307-7a026bc1fc61",
+   "width": 1802,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/73256",
+   "kind": "object",
+   "detection": {
+    "score": 0.144,
+    "label": "a flask",
+    "box": {
+     "x": 0.1805,
+     "y": 0.099,
+     "w": 0.6276,
+     "h": 0.8385
+    },
+    "aspect": 0.8008
+   }
+  },
+  {
+   "id": "aic-142522",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase (Maebyong)",
+   "artist": "Korea",
+   "year": 1065,
+   "dateDisplay": "Goryeo dynasty (918–1392), late 11th/early 12th century",
+   "medium": "Stoneware with natural ash glaze",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/187411ca-1852-ce6b-a4ea-d8482d8afe3d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/187411ca-1852-ce6b-a4ea-d8482d8afe3d",
+   "width": 1701,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/142522",
+   "kind": "object",
+   "detection": {
+    "score": 0.119,
+    "label": "a flask",
+    "box": {
+     "x": 0.1945,
+     "y": 0.1406,
+     "w": 0.6076,
+     "h": 0.7617
+    },
+    "aspect": 0.7565
+   }
+  },
+  {
+   "id": "aic-58904",
+   "source": "Art Institute of Chicago",
+   "title": "Covered Bottle-Vase (Meiping) with Children among Blossoming Vine",
+   "artist": "China, probably Jingdezhen, Jiangxi province",
+   "year": 1100,
+   "dateDisplay": "Northern Song dynasty (960–1127), 12th century",
+   "medium": "Qingbai ware; porcelain with underglaze carved and incised decoration",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/65be7c65-5100-b725-1343-7a06d4115b74/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/65be7c65-5100-b725-1343-7a06d4115b74",
+   "width": 1640,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/58904",
+   "kind": "object",
+   "detection": {
+    "score": 0.362,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2,
+     "y": 0.1237,
+     "w": 0.6,
+     "h": 0.7982
+    },
+    "aspect": 0.7292
+   }
+  },
+  {
+   "id": "aic-80869",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle Vase (Meiping) with Flowers",
+   "artist": "China",
+   "year": 1100,
+   "dateDisplay": "Xixia Kingdom (1038–1227), 12th/early 13th century",
+   "medium": "Cizhou-type cut-glaze ware; stoneware with dark iron brown glaze and cut and incised decoration",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/6ecf3ffd-eb7e-7273-16f3-a1a8b6fe2562/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/6ecf3ffd-eb7e-7273-16f3-a1a8b6fe2562",
+   "width": 1498,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/80869",
+   "kind": "object",
+   "detection": {
+    "score": 0.185,
+    "label": "a flask",
+    "box": {
+     "x": 0.2172,
+     "y": 0.1146,
+     "w": 0.5656,
+     "h": 0.793
+    },
+    "aspect": 0.6654
+   }
+  },
+  {
+   "id": "cma-156276",
+   "source": "Cleveland Museum of Art",
+   "title": "Gourd-Shaped Bottle",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s",
+   "medium": "bronze",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1992.113/1992.113_web.jpg",
+   "iiif": null,
+   "width": 589,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1992.113",
+   "kind": "object",
+   "detection": {
+    "score": 0.307,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2505,
+     "y": 0.1211,
+     "w": 0.4596,
+     "h": 0.8268
+    },
+    "aspect": 0.6602
+   }
+  },
+  {
+   "id": "cma-103669",
+   "source": "Cleveland Museum of Art",
+   "title": "Long-necked Bottle with Incised Floral Design",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s–1200s",
+   "medium": "celadon ware with incised and carved decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1921.622/1921.622_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1921.622",
+   "kind": "object",
+   "detection": {
+    "score": 0.271,
+    "label": "a flask",
+    "box": {
+     "x": 0.199,
+     "y": 0.0755,
+     "w": 0.6105,
+     "h": 0.8711
+    },
+    "aspect": 0.7721
+   }
+  },
+  {
+   "id": "cma-98754",
+   "source": "Cleveland Museum of Art",
+   "title": "Wide-mouthed Bottle",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s",
+   "medium": "celadon",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1918.435/1918.435_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1918.435",
+   "kind": "object",
+   "detection": {
+    "score": 0.104,
+    "label": "a flask",
+    "box": {
+     "x": 0.2142,
+     "y": 0.1354,
+     "w": 0.5565,
+     "h": 0.819
+    },
+    "aspect": 0.7721
+   }
+  },
+  {
+   "id": "cma-156127",
+   "source": "Cleveland Museum of Art",
+   "title": "Water Ewer for Rituals (Kundika)",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s",
+   "medium": "bronze",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1991.58/1991.58_web.jpg",
+   "iiif": null,
+   "width": 546,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1991.58",
+   "kind": "object",
+   "detection": {
+    "score": 0.159,
+    "label": "a flask",
+    "box": {
+     "x": 0.2618,
+     "y": 0.0977,
+     "w": 0.5043,
+     "h": 0.8424
+    },
+    "aspect": 0.6068
+   }
+  },
+  {
+   "id": "cma-156309",
+   "source": "Cleveland Museum of Art",
+   "title": "Water Ewer for Rituals (Kundika)",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s",
+   "medium": "bronze",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1992.141/1992.141_web.jpg",
+   "iiif": null,
+   "width": 650,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1992.141",
+   "kind": "object",
+   "detection": {
+    "score": 0.18,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2665,
+     "y": 0.1081,
+     "w": 0.4669,
+     "h": 0.8346
+    },
+    "aspect": 0.7279
+   }
+  },
+  {
+   "id": "cma-103682",
+   "source": "Cleveland Museum of Art",
+   "title": "Water Ewer for Rituals with Incised Parrot Design",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1100,
+   "dateDisplay": "1100s",
+   "medium": "stoneware with celadon glaze, incised and carved decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1921.631.a/1921.631.a_web.jpg",
+   "iiif": null,
+   "width": 654,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1921.631.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.145,
+    "label": "a flask",
+    "box": {
+     "x": 0.2622,
+     "y": 0.1341,
+     "w": 0.5094,
+     "h": 0.793
+    },
+    "aspect": 0.6953
+   }
+  },
+  {
+   "id": "aic-64061",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Korea",
+   "year": 1135,
+   "dateDisplay": "Goryeo dynasty (918–1392), mid–12th century",
+   "medium": "Celadon-glazed stoneware with underglaze incised decoration",
+   "classification": "ceramics",
+   "image": "https://www.artic.edu/iiif/2/c040b1e2-5ab1-de47-224c-0245d2f5083d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c040b1e2-5ab1-de47-224c-0245d2f5083d",
+   "width": 1626,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/64061",
+   "kind": "object",
+   "detection": {
+    "score": 0.208,
+    "label": "a flask",
+    "box": {
+     "x": 0.2126,
+     "y": 0.138,
+     "w": 0.5405,
+     "h": 0.7227
+    },
+    "aspect": 0.7227
+   }
+  },
+  {
+   "id": "aic-21860",
+   "source": "Art Institute of Chicago",
+   "title": "Oil Bottle with Scrollwork",
+   "artist": "Korea",
+   "year": 1135,
+   "dateDisplay": "Goryeo dynasty (918–1392), mid–12th century",
+   "medium": "Celadon-glazed stoneware with overglaze iron-painted decoration; gold repair",
+   "classification": "ceramics",
+   "image": "https://www.artic.edu/iiif/2/b7149a07-426f-a114-70fe-2c609bc8db80/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b7149a07-426f-a114-70fe-2c609bc8db80",
+   "width": 2922,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/21860",
+   "kind": "object",
+   "detection": {
+    "score": 0.281,
+    "label": "a flask",
+    "box": {
+     "x": 0.1784,
+     "y": 0.1624,
+     "w": 0.6211,
+     "h": 0.6937
+    },
+    "aspect": 1.2995
+   }
+  },
+  {
+   "id": "cma-103684",
+   "source": "Cleveland Museum of Art",
+   "title": "Gourd-shaped Wine Pot",
+   "artist": "Korea, Goryeo dynasty (918–1392)",
+   "year": 1200,
+   "dateDisplay": "1200s",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1921.632/1921.632_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1921.632",
+   "kind": "object",
+   "detection": {
+    "score": 0.125,
+    "label": "a flask",
+    "box": {
+     "x": 0.1636,
+     "y": 0.1888,
+     "w": 0.6728,
+     "h": 0.7656
+    },
+    "aspect": 0.7721
+   }
+  },
+  {
+   "id": "cma-101464",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Vase",
+   "artist": "Peru, Chimú",
+   "year": 1200,
+   "dateDisplay": "1200–1400",
+   "medium": "black ware",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.257/1920.257_web.jpg",
+   "iiif": null,
+   "width": 913,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1920.257",
+   "kind": "object",
+   "detection": {
+    "score": 0.237,
+    "label": "a flask",
+    "box": {
+     "x": 0.207,
+     "y": 0.1997,
+     "w": 0.5339,
+     "h": 0.7257
+    },
+    "aspect": 1.0226
+   }
+  },
+  {
+   "id": "aic-21926",
+   "source": "Art Institute of Chicago",
+   "title": "Oil Bottle with Cranes and Stylized Clouds",
+   "artist": "Korea",
+   "year": 1235,
+   "dateDisplay": "Goryeo dynasty (918–1392), late 13th century",
+   "medium": "Celadon-glazed stoneware with underglaze inlaid decoration of black and white clays",
+   "classification": "ceramics",
+   "image": "https://www.artic.edu/iiif/2/9eae5beb-eb9f-7fa9-9ca0-72d9faa6e40f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/9eae5beb-eb9f-7fa9-9ca0-72d9faa6e40f",
+   "width": 3000,
+   "height": 1969,
+   "url": "https://www.artic.edu/artworks/21926",
+   "kind": "object",
+   "detection": {
+    "score": 0.22,
+    "label": "a flask",
+    "box": {
+     "x": 0.2552,
+     "y": 0.2262,
+     "w": 0.487,
+     "h": 0.5595
+    },
+    "aspect": 1.5238
+   }
+  },
+  {
+   "id": "aic-21991",
+   "source": "Art Institute of Chicago",
+   "title": "Oil Bottle with Chrysanthemum Flower Heads",
+   "artist": "Korea",
+   "year": 1265,
+   "dateDisplay": "Goryeo dynasty (918–1392), late 13th century",
+   "medium": "Celadon-glazed stoneware with underglaze inlaid decoration of black and white clays",
+   "classification": "ceramics",
+   "image": "https://www.artic.edu/iiif/2/1b020a5b-e6e7-5c58-a365-e3a825340ba9/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/1b020a5b-e6e7-5c58-a365-e3a825340ba9",
+   "width": 3000,
+   "height": 2076,
+   "url": "https://www.artic.edu/artworks/21991",
+   "kind": "object",
+   "detection": {
+    "score": 0.123,
+    "label": "a flask",
+    "box": {
+     "x": 0.1354,
+     "y": 0.1356,
+     "w": 0.7227,
+     "h": 0.7232
+    },
+    "aspect": 1.4463
+   }
+  },
+  {
+   "id": "aic-42411",
+   "source": "Art Institute of Chicago",
+   "title": "Pear-Shaped Bottle",
+   "artist": "China",
+   "year": 1280,
+   "dateDisplay": "Yuan dynasty (1279–1368), late 13th/early 14th century",
+   "medium": "Cizhou ware; stoneware with dark-brown glaze and floral decoration in iron-brown slip",
+   "classification": "stoneware",
+   "image": "https://www.artic.edu/iiif/2/b8e3423f-f9d4-a303-7ef2-c51574a9c45f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b8e3423f-f9d4-a303-7ef2-c51574a9c45f",
+   "width": 1664,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/42411",
+   "kind": "object",
+   "detection": {
+    "score": 0.14,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2254,
+     "y": 0.1341,
+     "w": 0.5722,
+     "h": 0.7786
+    },
+    "aspect": 0.7396
+   }
+  },
+  {
+   "id": "cma-100128",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Peru, Chimú",
+   "year": 1300,
+   "dateDisplay": "1300–1400",
+   "medium": "pottery",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1919.642/1919.642_web.jpg",
+   "iiif": null,
+   "width": 1263,
+   "height": 869,
+   "url": "https://clevelandart.org/art/1919.642",
+   "kind": "object",
+   "detection": {
+    "score": 0.157,
+    "label": "a flask",
+    "box": {
+     "x": 0.4674,
+     "y": 0.2178,
+     "w": 0.3997,
+     "h": 0.697
+    },
+    "aspect": 1.4545
+   }
+  },
+  {
+   "id": "cma-101463",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Vase",
+   "artist": "Peru, Chimú",
+   "year": 1350,
+   "dateDisplay": "c. 1400",
+   "medium": "black ware",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.256/1920.256_web.jpg",
+   "iiif": null,
+   "width": 830,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1920.256",
+   "kind": "object",
+   "detection": {
+    "score": 0.117,
+    "label": "a flask",
+    "box": {
+     "x": 0.1793,
+     "y": 0.1432,
+     "w": 0.6232,
+     "h": 0.7956
+    },
+    "aspect": 0.9297
+   }
+  },
+  {
+   "id": "aic-21205",
+   "source": "Art Institute of Chicago",
+   "title": "Elongated Bottle-Vase (Meiping) with a Scholar-Gentleman and Attendant",
+   "artist": "China",
+   "year": 1400,
+   "dateDisplay": "Ming dynasty (1368–1644), 15th century",
+   "medium": "Porcelain painted in underglaze blue",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/17cadf80-59ee-3b1c-3c7d-5106eeb593e0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/17cadf80-59ee-3b1c-3c7d-5106eeb593e0",
+   "width": 1634,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/21205",
+   "kind": "object",
+   "detection": {
+    "score": 0.125,
+    "label": "a flask",
+    "box": {
+     "x": 0.2204,
+     "y": 0.1289,
+     "w": 0.5412,
+     "h": 0.7344
+    },
+    "aspect": 0.7266
+   }
+  },
+  {
+   "id": "cma-155782",
+   "source": "Cleveland Museum of Art",
+   "title": "Double-Conical Bottle",
+   "artist": "Germany, late 15th-early 16th century",
+   "year": 1495,
+   "dateDisplay": "c. 1500",
+   "medium": "green glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1991.11/1991.11_web.jpg",
+   "iiif": null,
+   "width": 603,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1991.11",
+   "kind": "object",
+   "detection": {
+    "score": 0.154,
+    "label": "a flask",
+    "box": {
+     "x": 0.1773,
+     "y": 0.0898,
+     "w": 0.5703,
+     "h": 0.8503
+    },
+    "aspect": 0.6758
+   }
+  },
+  {
+   "id": "cma-123274",
+   "source": "Cleveland Museum of Art",
+   "title": "Pharmacy Bottle",
+   "artist": "Italy, Papal States, Faenza",
+   "year": 1500,
+   "dateDisplay": "c. 1500–1510",
+   "medium": "tin-glazed earthenware (maiolica)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1943.52.2/1943.52.2_web.jpg",
+   "iiif": null,
+   "width": 682,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1943.52.2",
+   "kind": "object",
+   "detection": {
+    "score": 0.116,
+    "label": "a flask",
+    "box": {
+     "x": 0.1908,
+     "y": 0.1055,
+     "w": 0.6286,
+     "h": 0.8255
+    },
+    "aspect": 0.7643
+   }
+  },
+  {
+   "id": "cma-123273",
+   "source": "Cleveland Museum of Art",
+   "title": "Pharmacy Bottle",
+   "artist": "Italy, Papal States, Faenza",
+   "year": 1500,
+   "dateDisplay": "c. 1500–1510",
+   "medium": "tin-glazed earthenware (maiolica)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1943.52.1/1943.52.1_web.jpg",
+   "iiif": null,
+   "width": 695,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1943.52.1",
+   "kind": "object",
+   "detection": {
+    "score": 0.128,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1773,
+     "y": 0.1081,
+     "w": 0.6171,
+     "h": 0.8346
+    },
+    "aspect": 0.7786
+   }
+  },
+  {
+   "id": "cma-123272",
+   "source": "Cleveland Museum of Art",
+   "title": "Pair of Pharmacy Bottles",
+   "artist": "Italy, Papal States, Faenza",
+   "year": 1500,
+   "dateDisplay": "c. 1500–1510",
+   "medium": "tin-glazed earthenware (maiolica)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1943.52/1943.52_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 588,
+   "url": "https://clevelandart.org/art/1943.52",
+   "kind": "object",
+   "detection": {
+    "score": 0.616,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.5964,
+     "y": 0.1155,
+     "w": 0.3086,
+     "h": 0.8307
+    },
+    "aspect": 1.5299
+   }
+  },
+  {
+   "id": "cma-105835",
+   "source": "Cleveland Museum of Art",
+   "title": "Pilgrim Bottle",
+   "artist": "Italy, Papal States, Faenza",
+   "year": 1535,
+   "dateDisplay": "c. 1540",
+   "medium": "tin-glazed earthenware (maiolica)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1923.914/1923.914_web.jpg",
+   "iiif": null,
+   "width": 693,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1923.914",
+   "kind": "object",
+   "detection": {
+    "score": 0.132,
+    "label": "a flask",
+    "box": {
+     "x": 0.1745,
+     "y": 0.1237,
+     "w": 0.6124,
+     "h": 0.8307
+    },
+    "aspect": 0.776
+   }
+  },
+  {
+   "id": "aic-152839",
+   "source": "Art Institute of Chicago",
+   "title": "Square Bottle with Landscapes",
+   "artist": "China",
+   "year": 1578,
+   "dateDisplay": "Ming dynasty (1368–1644), late Wanli period (1578–1620)",
+   "medium": "Porcelain painted in underglaze blue",
+   "classification": "porcelain",
+   "image": "https://www.artic.edu/iiif/2/4cbec6f1-08bd-e2b8-6c2b-6b130753102c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/4cbec6f1-08bd-e2b8-6c2b-6b130753102c",
+   "width": 1533,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/152839",
+   "kind": "object",
+   "detection": {
+    "score": 0.52,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.283,
+     "y": 0.1667,
+     "w": 0.4245,
+     "h": 0.7357
+    },
+    "aspect": 0.681
+   }
+  },
+  {
+   "id": "met-452683",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1600,
+   "dateDisplay": "17th century",
+   "medium": "Stonepaste; painted under transparent glaze; copper alloy",
+   "classification": "Ceramics",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/sf1974-370-13.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/452683",
+   "kind": "object",
+   "detection": {
+    "score": 0.109,
+    "label": "a flask",
+    "box": {
+     "x": 0.1336,
+     "y": 0.0917,
+     "w": 0.7563,
+     "h": 0.8417
+    },
+    "aspect": 1.0773
+   }
+  },
+  {
+   "id": "met-443125",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1600,
+   "dateDisplay": "17th–18th century",
+   "medium": "Glass, marbled; blown, tooled on the pontil",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP122922.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/443125",
+   "kind": "object",
+   "detection": {
+    "score": 0.158,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3506,
+     "y": 0.2067,
+     "w": 0.3154,
+     "h": 0.7388
+    },
+    "aspect": 0.8638
+   }
+  },
+  {
+   "id": "cma-150532",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1600,
+   "dateDisplay": "early 1600s",
+   "medium": "porcelain painted in underglaze blue (Hizen ware, Arita type, Imari style)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1981.85/1981.85_web.jpg",
+   "iiif": null,
+   "width": 661,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1981.85",
+   "kind": "object",
+   "detection": {
+    "score": 0.107,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2642,
+     "y": 0.1719,
+     "w": 0.4681,
+     "h": 0.7604
+    },
+    "aspect": 0.7344
+   }
+  },
+  {
+   "id": "cma-147040",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Vase: Seto Ware",
+   "artist": "Japan, Momoyama period (1573-1615) to Edo period (1615-1858)",
+   "year": 1600,
+   "dateDisplay": "1600–1650",
+   "medium": "slip glazed stoneware (Mino or Seto ware)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1972.65/1972.65_web.jpg",
+   "iiif": null,
+   "width": 660,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1972.65",
+   "kind": "object",
+   "detection": {
+    "score": 0.133,
+    "label": "a flask",
+    "box": {
+     "x": 0.1847,
+     "y": 0.1328,
+     "w": 0.6234,
+     "h": 0.8138
+    },
+    "aspect": 0.7331
+   }
+  },
+  {
+   "id": "aic-21934",
+   "source": "Art Institute of Chicago",
+   "title": "Kitchen Scene",
+   "artist": "Diego Velázquez (Spanish, 1599–1660)",
+   "year": 1618,
+   "dateDisplay": "1618–20",
+   "medium": "Oil on canvas",
+   "classification": "painting",
+   "image": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672",
+   "width": 3000,
+   "height": 1552,
+   "url": "https://www.artic.edu/artworks/21934",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.302,
+    "label": "a flask",
+    "box": {
+     "x": 0.0078,
+     "y": 0.5416,
+     "w": 0.2396,
+     "h": 0.4282
+    },
+    "aspect": 1.9345
+   }
+  },
+  {
+   "id": "aic-21682",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life",
+   "artist": "Pieter Claesz (Dutch, 1596/97–1660)",
+   "year": 1620,
+   "dateDisplay": "c. 1625",
+   "medium": "Oil on panel",
+   "classification": "oil on panel",
+   "image": "https://www.artic.edu/iiif/2/574695d5-6bf3-fe58-a1d5-e6cbb5e10c77/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/574695d5-6bf3-fe58-a1d5-e6cbb5e10c77",
+   "width": 12446,
+   "height": 7625,
+   "url": "https://www.artic.edu/artworks/21682",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.156,
+    "label": "a flask",
+    "box": {
+     "x": 0.6615,
+     "y": 0.1104,
+     "w": 0.3138,
+     "h": 0.4607
+    },
+    "aspect": 1.6306
+   }
+  },
+  {
+   "id": "cma-150140",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life with Sweets",
+   "artist": "Juan van der Hamen y Léon",
+   "year": 1622,
+   "dateDisplay": "1622",
+   "medium": "oil on canvas",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1980.6/1980.6_web.jpg",
+   "iiif": null,
+   "width": 1263,
+   "height": 750,
+   "url": "https://clevelandart.org/art/1980.6",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.208,
+    "label": "a painting of a bottle",
+    "box": {
+     "x": 0.3711,
+     "y": 0.3092,
+     "w": 0.1432,
+     "h": 0.4846
+    },
+    "aspect": 1.6842
+   }
+  },
+  {
+   "id": "met-436305",
+   "source": "The Met",
+   "title": "Still Life",
+   "artist": "Georg Flegel",
+   "year": 1625,
+   "dateDisplay": "probably ca. 1625–30",
+   "medium": "Oil on wood",
+   "classification": "Paintings",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25893-001.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/436305",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.215,
+    "label": "a flask",
+    "box": {
+     "x": 0.085,
+     "y": 0.0705,
+     "w": 0.3067,
+     "h": 0.485
+    },
+    "aspect": 1.2821
+   }
+  },
+  {
+   "id": "cma-318493",
+   "source": "Cleveland Museum of Art",
+   "title": "Transitional Blue-and-White Square Bottle",
+   "artist": "China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Chongzhen reign (1628-44) or Qing dynasty (1644-1911), Kangxi reign (1662-1722)",
+   "year": 1628,
+   "dateDisplay": "1628–1722",
+   "medium": "Porcelain with underglaze cobalt blue decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/2018.293/2018.293_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 900,
+   "url": "https://clevelandart.org/art/2018.293",
+   "kind": "object",
+   "detection": {
+    "score": 0.207,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2445,
+     "y": 0.1927,
+     "w": 0.4652,
+     "h": 0.7253
+    },
+    "aspect": 0.7669
+   }
+  },
+  {
+   "id": "aic-17862",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle",
+   "artist": "China",
+   "year": 1644,
+   "dateDisplay": "Qing dynasty (1644–1911)",
+   "medium": "Fossil coral",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/b1fa5bf1-8d44-3a0f-b35b-48eb8b931290/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b1fa5bf1-8d44-3a0f-b35b-48eb8b931290",
+   "width": 1786,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17862",
+   "kind": "object",
+   "detection": {
+    "score": 0.266,
+    "label": "a flask",
+    "box": {
+     "x": 0.2016,
+     "y": 0.1914,
+     "w": 0.5967,
+     "h": 0.6484
+    },
+    "aspect": 0.7943
+   }
+  },
+  {
+   "id": "aic-32813",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Birds on Trees",
+   "artist": "China",
+   "year": 1644,
+   "dateDisplay": "Qing dynasty (1644–1911)",
+   "medium": "Cloisonne",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/164e3755-47b2-0db6-e455-875d63c3e38e/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/164e3755-47b2-0db6-e455-875d63c3e38e",
+   "width": 2121,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/32813",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a flask",
+    "box": {
+     "x": 0.1851,
+     "y": 0.1211,
+     "w": 0.6367,
+     "h": 0.7422
+    },
+    "aspect": 0.9427
+   }
+  },
+  {
+   "id": "cma-101780",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.449/1920.449_web.jpg",
+   "iiif": null,
+   "width": 693,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.449",
+   "kind": "object",
+   "detection": {
+    "score": 0.621,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3604,
+     "y": 0.3021,
+     "w": 0.2809,
+     "h": 0.5664
+    },
+    "aspect": 0.7695
+   }
+  },
+  {
+   "id": "cma-101753",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.440/1920.440_web.jpg",
+   "iiif": null,
+   "width": 686,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.440",
+   "kind": "object",
+   "detection": {
+    "score": 0.161,
+    "label": "a flask",
+    "box": {
+     "x": 0.3402,
+     "y": 0.3008,
+     "w": 0.3265,
+     "h": 0.5872
+    },
+    "aspect": 0.7617
+   }
+  },
+  {
+   "id": "cma-101805",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.459/1920.459_web.jpg",
+   "iiif": null,
+   "width": 691,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.459",
+   "kind": "object",
+   "detection": {
+    "score": 0.291,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.239,
+     "y": 0.2604,
+     "w": 0.4949,
+     "h": 0.6263
+    },
+    "aspect": 0.7682
+   }
+  },
+  {
+   "id": "cma-101759",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.442/1920.442_web.jpg",
+   "iiif": null,
+   "width": 718,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.442",
+   "kind": "object",
+   "detection": {
+    "score": 0.252,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2251,
+     "y": 0.2969,
+     "w": 0.5302,
+     "h": 0.5729
+    },
+    "aspect": 0.7982
+   }
+  },
+  {
+   "id": "cma-101754",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.440.a/1920.440.a_web.jpg",
+   "iiif": null,
+   "width": 707,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.440.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.111,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3433,
+     "y": 0.4141,
+     "w": 0.3167,
+     "h": 0.4362
+    },
+    "aspect": 0.7852
+   }
+  },
+  {
+   "id": "cma-101806",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.459.a/1920.459.a_web.jpg",
+   "iiif": null,
+   "width": 689,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.459.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.228,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2551,
+     "y": 0.3411,
+     "w": 0.4626,
+     "h": 0.5339
+    },
+    "aspect": 0.7656
+   }
+  },
+  {
+   "id": "cma-101810",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1644,
+   "dateDisplay": "1644–1911",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1920.460.a/1920.460.a_web.jpg",
+   "iiif": null,
+   "width": 691,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1920.460.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.254,
+    "label": "a flask",
+    "box": {
+     "x": 0.2441,
+     "y": 0.3268,
+     "w": 0.5085,
+     "h": 0.5469
+    },
+    "aspect": 0.7682
+   }
+  },
+  {
+   "id": "aic-72509",
+   "source": "Art Institute of Chicago",
+   "title": "\"Whit\" Bottle",
+   "artist": "Lambeth, England",
+   "year": 1652,
+   "dateDisplay": "1652",
+   "medium": "Tin-glazed earthenware",
+   "classification": "stoneware",
+   "image": "https://www.artic.edu/iiif/2/4551f4ea-e77e-be1c-6a5d-f4a9dfb242b1/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/4551f4ea-e77e-be1c-6a5d-f4a9dfb242b1",
+   "width": 1886,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72509",
+   "kind": "object",
+   "detection": {
+    "score": 0.111,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2236,
+     "y": 0.1706,
+     "w": 0.5388,
+     "h": 0.6862
+    },
+    "aspect": 0.8385
+   }
+  },
+  {
+   "id": "cma-98625",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle (Schraubflasche)",
+   "artist": "Germany, Bavaria, Kreussen",
+   "year": 1655,
+   "dateDisplay": "c. 1660–80",
+   "medium": "salt-glazed stoneware, applied and impressed decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1918.327.a/1918.327.a_web.jpg",
+   "iiif": null,
+   "width": 687,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1918.327.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.131,
+    "label": "a flask",
+    "box": {
+     "x": 0.2048,
+     "y": 0.1471,
+     "w": 0.5785,
+     "h": 0.7643
+    },
+    "aspect": 0.763
+   }
+  },
+  {
+   "id": "cma-171614",
+   "source": "Cleveland Museum of Art",
+   "title": "Tea Whisk-Shaped Sake Bottle",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1660,
+   "dateDisplay": "1660s–early 1670s",
+   "medium": "Porcelain with overglaze enamel (Hizen ware, early iro-e)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/2014.391/2014.391_web.jpg",
+   "iiif": null,
+   "width": 678,
+   "height": 900,
+   "url": "https://clevelandart.org/art/2014.391",
+   "kind": "object",
+   "detection": {
+    "score": 0.157,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2193,
+     "y": 0.1875,
+     "w": 0.5406,
+     "h": 0.7214
+    },
+    "aspect": 0.7539
+   }
+  },
+  {
+   "id": "cma-140295",
+   "source": "Cleveland Museum of Art",
+   "title": "Square Bottle with Squirrel and Grapes",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1660,
+   "dateDisplay": "late 1600s",
+   "medium": "porcelain with overglaze color enamel (possibly Hizen ware, Kakiemon type)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.261/1964.261_web.jpg",
+   "iiif": null,
+   "width": 692,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1964.261",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a flask",
+    "box": {
+     "x": 0.2353,
+     "y": 0.1393,
+     "w": 0.4908,
+     "h": 0.7852
+    },
+    "aspect": 0.7747
+   }
+  },
+  {
+   "id": "cma-123575",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",
+   "year": 1661,
+   "dateDisplay": "1661–1722",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.155/1944.155_web.jpg",
+   "iiif": null,
+   "width": 754,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.155",
+   "kind": "object",
+   "detection": {
+    "score": 0.121,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.224,
+     "y": 0.194,
+     "w": 0.5583,
+     "h": 0.7122
+    },
+    "aspect": 0.8372
+   }
+  },
+  {
+   "id": "cma-154715",
+   "source": "Cleveland Museum of Art",
+   "title": "Mallet-Shaped Bottle with Phoenixes",
+   "artist": "China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain with underglaze blue decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1989.301/1989.301_web.jpg",
+   "iiif": null,
+   "width": 642,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1989.301",
+   "kind": "object",
+   "detection": {
+    "score": 0.131,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2047,
+     "y": 0.1055,
+     "w": 0.6268,
+     "h": 0.8268
+    },
+    "aspect": 0.7188
+   }
+  },
+  {
+   "id": "cma-140239",
+   "source": "Cleveland Museum of Art",
+   "title": "Mallet-Shaped Bottle with Phoenixes",
+   "artist": "China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain with underglaze red (and green) decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.221/1964.221_web.jpg",
+   "iiif": null,
+   "width": 627,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1964.221",
+   "kind": "object",
+   "detection": {
+    "score": 0.169,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1892,
+     "y": 0.1094,
+     "w": 0.6401,
+     "h": 0.8216
+    },
+    "aspect": 0.7018
+   }
+  },
+  {
+   "id": "cma-122384",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle with Peach Bloom Glaze",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1942.670.2/1942.670.2_web.jpg",
+   "iiif": null,
+   "width": 619,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1942.670.2",
+   "kind": "object",
+   "detection": {
+    "score": 0.144,
+    "label": "a flask",
+    "box": {
+     "x": 0.322,
+     "y": 0.099,
+     "w": 0.3655,
+     "h": 0.8659
+    },
+    "aspect": 0.6875
+   }
+  },
+  {
+   "id": "cma-123607",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-shaped Vase",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.183/1944.183_web.jpg",
+   "iiif": null,
+   "width": 657,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.183",
+   "kind": "object",
+   "detection": {
+    "score": 0.249,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2585,
+     "y": 0.1393,
+     "w": 0.4866,
+     "h": 0.7721
+    },
+    "aspect": 0.7305
+   }
+  },
+  {
+   "id": "cma-123604",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Vase",
+   "artist": "China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain with underglaze blue decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.180/1944.180_web.jpg",
+   "iiif": null,
+   "width": 570,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1944.180",
+   "kind": "object",
+   "detection": {
+    "score": 0.109,
+    "label": "a flask",
+    "box": {
+     "x": 0.1551,
+     "y": 0.0898,
+     "w": 0.7041,
+     "h": 0.8438
+    },
+    "aspect": 0.638
+   }
+  },
+  {
+   "id": "cma-122407",
+   "source": "Cleveland Museum of Art",
+   "title": "Pair of Bottle Vases with Floral Scrolls",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1942.685/1942.685_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 717,
+   "url": "https://clevelandart.org/art/1942.685",
+   "kind": "object",
+   "detection": {
+    "score": 0.279,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.0794,
+     "y": 0.1111,
+     "w": 0.3516,
+     "h": 0.8595
+    },
+    "aspect": 1.2549
+   }
+  },
+  {
+   "id": "cma-122394",
+   "source": "Cleveland Museum of Art",
+   "title": "Bell-shaped Bottle:  Lang Ware",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain with red copper glaze",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1942.677/1942.677_web.jpg",
+   "iiif": null,
+   "width": 616,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1942.677",
+   "kind": "object",
+   "detection": {
+    "score": 0.139,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2019,
+     "y": 0.1328,
+     "w": 0.5642,
+     "h": 0.7995
+    },
+    "aspect": 0.6901
+   }
+  },
+  {
+   "id": "cma-123638",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",
+   "year": 1662,
+   "dateDisplay": "1662–1722",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.207/1944.207_web.jpg",
+   "iiif": null,
+   "width": 659,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.207",
+   "kind": "object",
+   "detection": {
+    "score": 0.203,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.258,
+     "y": 0.1419,
+     "w": 0.484,
+     "h": 0.8073
+    },
+    "aspect": 0.7318
+   }
+  },
+  {
+   "id": "aic-21346",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase with a Lizard",
+   "artist": "China",
+   "year": 1665,
+   "dateDisplay": "Ming dynasty (1368–1644) or Qing dynasty (1644–1911), c. late 17th/18th century",
+   "medium": "Dehua ware (blanc de chine); porcelain",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/0738dff5-6225-10b0-bc17-49492271968f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0738dff5-6225-10b0-bc17-49492271968f",
+   "width": 1743,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/21346",
+   "kind": "object",
+   "detection": {
+    "score": 0.128,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2454,
+     "y": 0.1471,
+     "w": 0.5126,
+     "h": 0.7201
+    },
+    "aspect": 0.7747
+   }
+  },
+  {
+   "id": "cma-142835",
+   "source": "Cleveland Museum of Art",
+   "title": "Medicine Bottle",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1670,
+   "dateDisplay": "1670s",
+   "medium": "porcelain with underglaze blue decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1966.514/1966.514_web.jpg",
+   "iiif": null,
+   "width": 711,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1966.514",
+   "kind": "object",
+   "detection": {
+    "score": 0.126,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1944,
+     "y": 0.1758,
+     "w": 0.6161,
+     "h": 0.7539
+    },
+    "aspect": 0.7904
+   }
+  },
+  {
+   "id": "cma-154662",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle with Bird and Butterfly",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1670,
+   "dateDisplay": "late 1600s",
+   "medium": "porcelain with underglaze blue and overglaze color enamel and gold (Hizen ware, Ko-Imari type)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1989.263/1989.263_web.jpg",
+   "iiif": null,
+   "width": 807,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1989.263",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a flask",
+    "box": {
+     "x": 0.2395,
+     "y": 0.2005,
+     "w": 0.5341,
+     "h": 0.7096
+    },
+    "aspect": 0.8971
+   }
+  },
+  {
+   "id": "aic-6673",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "De Grieksche A (The Greek A) Factory",
+   "year": 1674,
+   "dateDisplay": "c. 1678-85",
+   "medium": "Tin-glazed earthenware (Delftware)",
+   "classification": "earthenware",
+   "image": "https://www.artic.edu/iiif/2/a86294d6-b6ed-3fe1-706b-dd7c06c85365/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a86294d6-b6ed-3fe1-706b-dd7c06c85365",
+   "width": 1365,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/6673",
+   "kind": "object",
+   "detection": {
+    "score": 0.108,
+    "label": "a flask",
+    "box": {
+     "x": 0.2232,
+     "y": 0.1289,
+     "w": 0.5579,
+     "h": 0.7604
+    },
+    "aspect": 0.6068
+   }
+  },
+  {
+   "id": "met-444498",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1675,
+   "dateDisplay": "late 17th century",
+   "medium": "Stonepaste; luster-painted on opaque blue glaze, with silver fitting",
+   "classification": "Ceramics",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP-17250-001.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/444498",
+   "kind": "object",
+   "detection": {
+    "score": 0.371,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2315,
+     "y": 0.1266,
+     "w": 0.5483,
+     "h": 0.8285
+    },
+    "aspect": 0.7131
+   }
+  },
+  {
+   "id": "aic-9989",
+   "source": "Art Institute of Chicago",
+   "title": "Wine Bottle",
+   "artist": "Korea",
+   "year": 1700,
+   "dateDisplay": "Joseon Dynasty (1392–1910), 18th century",
+   "medium": "Porcelain painted in underglaze blue",
+   "classification": "ceramics",
+   "image": "https://www.artic.edu/iiif/2/708dde5f-e94a-baad-0d4e-3a471989c5c0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/708dde5f-e94a-baad-0d4e-3a471989c5c0",
+   "width": 1440,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/9989",
+   "kind": "object",
+   "detection": {
+    "score": 0.214,
+    "label": "a flask",
+    "box": {
+     "x": 0.2276,
+     "y": 0.1302,
+     "w": 0.5447,
+     "h": 0.7565
+    },
+    "aspect": 0.6406
+   }
+  },
+  {
+   "id": "aic-63914",
+   "source": "Art Institute of Chicago",
+   "title": "Pilgrim Bottle",
+   "artist": "Potsdam, Germany",
+   "year": 1700,
+   "dateDisplay": "1700/10",
+   "medium": "Ruby glass with silver-gilt mounts",
+   "classification": "glass",
+   "image": "https://www.artic.edu/iiif/2/0e94a716-8763-1868-1d6c-8ee5bb7b5796/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0e94a716-8763-1868-1d6c-8ee5bb7b5796",
+   "width": 2250,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/63914",
+   "kind": "object",
+   "detection": {
+    "score": 0.34,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3216,
+     "y": 0.0768,
+     "w": 0.3542,
+     "h": 0.8477
+    },
+    "aspect": 1
+   }
+  },
+  {
+   "id": "aic-25623",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China",
+   "year": 1700,
+   "dateDisplay": "Qing dynasty (1644–1911), 18th/19th century",
+   "medium": "Porcelain with royal blue glaze",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/7b28b1fd-f9d1-a529-646b-eadf7e794e3a/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/7b28b1fd-f9d1-a529-646b-eadf7e794e3a",
+   "width": 1488,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/25623",
+   "kind": "object",
+   "detection": {
+    "score": 0.194,
+    "label": "a flask",
+    "box": {
+     "x": 0.2028,
+     "y": 0.1406,
+     "w": 0.5984,
+     "h": 0.7383
+    },
+    "aspect": 0.6615
+   }
+  },
+  {
+   "id": "met-657",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234596.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/657",
+   "kind": "object",
+   "detection": {
+    "score": 0.625,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.336,
+     "y": 0.1314,
+     "w": 0.3018,
+     "h": 0.7788
+    },
+    "aspect": 0.6106
+   }
+  },
+  {
+   "id": "met-654",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234593.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/654",
+   "kind": "object",
+   "detection": {
+    "score": 0.522,
+    "label": "a flask",
+    "box": {
+     "x": 0.3352,
+     "y": 0.1298,
+     "w": 0.3022,
+     "h": 0.7692
+    },
+    "aspect": 0.5833
+   }
+  },
+  {
+   "id": "met-655",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234594.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/655",
+   "kind": "object",
+   "detection": {
+    "score": 0.573,
+    "label": "a flask",
+    "box": {
+     "x": 0.3462,
+     "y": 0.1504,
+     "w": 0.3026,
+     "h": 0.7248
+    },
+    "aspect": 0.624
+   }
+  },
+  {
+   "id": "met-656",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234595.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/656",
+   "kind": "object",
+   "detection": {
+    "score": 0.429,
+    "label": "a flask",
+    "box": {
+     "x": 0.3165,
+     "y": 0.0544,
+     "w": 0.3557,
+     "h": 0.8656
+    },
+    "aspect": 0.5712
+   }
+  },
+  {
+   "id": "met-659",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234598.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/659",
+   "kind": "object",
+   "detection": {
+    "score": 0.414,
+    "label": "a flask",
+    "box": {
+     "x": 0.3162,
+     "y": 0.1619,
+     "w": 0.3568,
+     "h": 0.6715
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "met-658",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "1700–1800",
+   "medium": "Glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP234597.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/658",
+   "kind": "object",
+   "detection": {
+    "score": 0.377,
+    "label": "a flask",
+    "box": {
+     "x": 0.3248,
+     "y": 0.1298,
+     "w": 0.3568,
+     "h": 0.7003
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "met-62527",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Japan",
+   "year": 1700,
+   "dateDisplay": "18th century",
+   "medium": "Porcelain with underglaze cobalt-blue decoration",
+   "classification": "Ceramics",
+   "image": "https://images.metmuseum.org/CRDImages/as/web-large/79_2_222_O.JPG",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/62527",
+   "kind": "object",
+   "detection": {
+    "score": 0.218,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1485,
+     "y": 0.0608,
+     "w": 0.6931,
+     "h": 0.8992
+    },
+    "aspect": 0.4848
+   }
+  },
+  {
+   "id": "met-444701",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "18th–19th century",
+   "medium": "Glass; free blown; tooled on the pontil",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP-35911-001.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/444701",
+   "kind": "object",
+   "detection": {
+    "score": 0.133,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3355,
+     "y": 0.1891,
+     "w": 0.3419,
+     "h": 0.7067
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "met-191366",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "18th century",
+   "medium": "Milk glass",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/7866.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/191366",
+   "kind": "object",
+   "detection": {
+    "score": 0.621,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.6995,
+     "y": 0.0941,
+     "w": 0.2888,
+     "h": 0.8047
+    },
+    "aspect": 1.4094
+   }
+  },
+  {
+   "id": "met-187369",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1700,
+   "dateDisplay": "18th century",
+   "medium": "Glass; mold-blown, applied, combed, and marbered decoration; pewter",
+   "classification": "Glass",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15453-023.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/187369",
+   "kind": "object",
+   "detection": {
+    "score": 0.682,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2778,
+     "y": 0.2196,
+     "w": 0.4316,
+     "h": 0.7179
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "cma-150166",
+   "source": "Cleveland Museum of Art",
+   "title": "Sake Bottle:  Ryukyu Namban Ware",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1700,
+   "dateDisplay": "1700s",
+   "medium": "Ryukyu Namban Ware: stoneware",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1980.82/1980.82_web.jpg",
+   "iiif": null,
+   "width": 615,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1980.82",
+   "kind": "object",
+   "detection": {
+    "score": 0.398,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3181,
+     "y": 0.1484,
+     "w": 0.3543,
+     "h": 0.8034
+    },
+    "aspect": 0.6836
+   }
+  },
+  {
+   "id": "cma-373665",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.2/1969.27.2_web.jpg",
+   "iiif": null,
+   "width": 593,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1969.27.2",
+   "kind": "object",
+   "detection": {
+    "score": 0.491,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2984,
+     "y": 0.1992,
+     "w": 0.4051,
+     "h": 0.6654
+    },
+    "aspect": 0.6589
+   }
+  },
+  {
+   "id": "cma-373664",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.3/1969.27.3_web.jpg",
+   "iiif": null,
+   "width": 601,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1969.27.3",
+   "kind": "object",
+   "detection": {
+    "score": 0.449,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2904,
+     "y": 0.1836,
+     "w": 0.4152,
+     "h": 0.694
+    },
+    "aspect": 0.668
+   }
+  },
+  {
+   "id": "cma-144638",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.2.a/1969.27.2.a_web.jpg",
+   "iiif": null,
+   "width": 597,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1969.27.2.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.377,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2927,
+     "y": 0.2135,
+     "w": 0.4165,
+     "h": 0.6458
+    },
+    "aspect": 0.6628
+   }
+  },
+  {
+   "id": "cma-153621",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-Flask with Drums",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1700,
+   "dateDisplay": "1700s",
+   "medium": "porcelain with overglaze color enamel (Hizen ware, Arita type, Imari style)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1987.149/1987.149_web.jpg",
+   "iiif": null,
+   "width": 793,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1987.149",
+   "kind": "object",
+   "detection": {
+    "score": 0.115,
+    "label": "a flask",
+    "box": {
+     "x": 0.1773,
+     "y": 0.1406,
+     "w": 0.6292,
+     "h": 0.8112
+    },
+    "aspect": 0.8815
+   }
+  },
+  {
+   "id": "cma-144639",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle Cover)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.2.b/1969.27.2.b_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 881,
+   "url": "https://clevelandart.org/art/1969.27.2.b",
+   "kind": "object",
+   "detection": {
+    "score": 0.128,
+    "label": "a flask",
+    "box": {
+     "x": 0.2786,
+     "y": 0.2952,
+     "w": 0.4297,
+     "h": 0.5279
+    },
+    "aspect": 1.0213
+   }
+  },
+  {
+   "id": "cma-144640",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.3.a/1969.27.3.a_web.jpg",
+   "iiif": null,
+   "width": 584,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1969.27.3.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.461,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2811,
+     "y": 0.2188,
+     "w": 0.4398,
+     "h": 0.6445
+    },
+    "aspect": 0.6484
+   }
+  },
+  {
+   "id": "cma-144641",
+   "source": "Cleveland Museum of Art",
+   "title": "Cruet Stand (Bottle Cover)",
+   "artist": "France, bottle and cover old, but probably not original, 18th Century(?)",
+   "year": 1700,
+   "dateDisplay": "1700s(?)",
+   "medium": "silver and glass",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.27.3.b/1969.27.3.b_web.jpg",
+   "iiif": null,
+   "width": 848,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1969.27.3.b",
+   "kind": "object",
+   "detection": {
+    "score": 0.105,
+    "label": "a flask",
+    "box": {
+     "x": 0.2901,
+     "y": 0.3203,
+     "w": 0.4088,
+     "h": 0.4753
+    },
+    "aspect": 0.9427
+   }
+  },
+  {
+   "id": "aic-130935",
+   "source": "Art Institute of Chicago",
+   "title": "Perfume Bottle (Attardan) and Tray",
+   "artist": "India",
+   "year": 1701,
+   "dateDisplay": "18th/19th century",
+   "medium": "Gold",
+   "classification": "metal",
+   "image": "https://www.artic.edu/iiif/2/7ade7c2c-edf9-2b87-d64d-066484a53777/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/7ade7c2c-edf9-2b87-d64d-066484a53777",
+   "width": 2134,
+   "height": 1854,
+   "url": "https://www.artic.edu/artworks/130935",
+   "kind": "object",
+   "detection": {
+    "score": 0.101,
+    "label": "a flask",
+    "box": {
+     "x": 0.1185,
+     "y": 0.051,
+     "w": 0.7956,
+     "h": 0.8651
+    },
+    "aspect": 1.1514
+   }
+  },
+  {
+   "id": "aic-277833",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Jungfernbastei Workshop (1708–10) or Meissen Porcelain Manufactory (German, founded 1710)",
+   "year": 1708,
+   "dateDisplay": "c. 1710-13",
+   "medium": "Stoneware",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/3f3d87c3-7352-a567-0fc6-728766fe7b70/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/3f3d87c3-7352-a567-0fc6-728766fe7b70",
+   "width": 6593,
+   "height": 9057,
+   "url": "https://www.artic.edu/artworks/277833",
+   "kind": "object",
+   "detection": {
+    "score": 0.114,
+    "label": "a flask",
+    "box": {
+     "x": 0.1896,
+     "y": 0.1849,
+     "w": 0.6297,
+     "h": 0.7174
+    },
+    "aspect": 0.7279
+   }
+  },
+  {
+   "id": "aic-10902",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle (Kendi)",
+   "artist": "Meissen Porcelain Manufactory (1710–present)",
+   "year": 1710,
+   "dateDisplay": "c. 1710–13",
+   "medium": "Böttger stoneware",
+   "classification": "ornamental piece",
+   "image": "https://www.artic.edu/iiif/2/aa1c3d8b-b8e5-af0e-2e28-050ece2c843d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/aa1c3d8b-b8e5-af0e-2e28-050ece2c843d",
+   "width": 1579,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/10902",
+   "kind": "object",
+   "detection": {
+    "score": 0.104,
+    "label": "a flask",
+    "box": {
+     "x": 0.1614,
+     "y": 0.1172,
+     "w": 0.6327,
+     "h": 0.7018
+    },
+    "aspect": 0.7018
+   }
+  },
+  {
+   "id": "cma-128834",
+   "source": "Cleveland Museum of Art",
+   "title": "Pilgrim Bottle",
+   "artist": "Meissen Porcelain Factory",
+   "year": 1710,
+   "dateDisplay": "c. 1715",
+   "medium": "polished red stoneware, silver-gilt mounts",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1951.451/1951.451_web.jpg",
+   "iiif": null,
+   "width": 686,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1951.451",
+   "kind": "object",
+   "detection": {
+    "score": 0.141,
+    "label": "a flask",
+    "box": {
+     "x": 0.1966,
+     "y": 0.1654,
+     "w": 0.5949,
+     "h": 0.7526
+    },
+    "aspect": 0.7617
+   }
+  },
+  {
+   "id": "cma-123680",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Cooler",
+   "artist": "Saint Cloud Porcelain Factory",
+   "year": 1720,
+   "dateDisplay": "c. 1725– 1735",
+   "medium": "soft-paste porcelain with enamel decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.226.1/1944.226.1_web.jpg",
+   "iiif": null,
+   "width": 1130,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1944.226.1",
+   "kind": "object",
+   "detection": {
+    "score": 0.123,
+    "label": "a flask",
+    "box": {
+     "x": 0.4063,
+     "y": 0.5651,
+     "w": 0.1276,
+     "h": 0.1845
+    },
+    "aspect": 1.2652
+   }
+  },
+  {
+   "id": "cma-123681",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle Cooler",
+   "artist": "Saint Cloud Porcelain Factory",
+   "year": 1720,
+   "dateDisplay": "c. 1725– 1735",
+   "medium": "soft-paste porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.226.2/1944.226.2_web.jpg",
+   "iiif": null,
+   "width": 976,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1944.226.2",
+   "kind": "object",
+   "detection": {
+    "score": 0.108,
+    "label": "a flask",
+    "box": {
+     "x": 0.4557,
+     "y": 0.5932,
+     "w": 0.125,
+     "h": 0.1664
+    },
+    "aspect": 1.0925
+   }
+  },
+  {
+   "id": "aic-88274",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Eight Horses of Mu Wang",
+   "artist": "China",
+   "year": 1722,
+   "dateDisplay": "Qing dynasty (1644–1911), Yongzheng reign mark and peiod (1722–1735)",
+   "medium": "Enamels painted on copper",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/12d62212-46fa-b072-47bc-5dd4bced0326/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/12d62212-46fa-b072-47bc-5dd4bced0326",
+   "width": 1539,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/88274",
+   "kind": "object",
+   "detection": {
+    "score": 0.586,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3175,
+     "y": 0.1966,
+     "w": 0.3517,
+     "h": 0.612
+    },
+    "aspect": 0.6849
+   }
+  },
+  {
+   "id": "aic-45461",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China",
+   "year": 1723,
+   "dateDisplay": "Yuan dynasty (1271–1368) or possibly Qing dynasty (1644–1911), Yonzheng period (1723–1735)",
+   "medium": "Ge-type ware; porcelain with crackled grey glaze",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/69b1302b-1e7c-452d-d86e-208b267c09a7/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/69b1302b-1e7c-452d-d86e-208b267c09a7",
+   "width": 1768,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/45461",
+   "kind": "object",
+   "detection": {
+    "score": 0.126,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2902,
+     "y": 0.1354,
+     "w": 0.4279,
+     "h": 0.6953
+    },
+    "aspect": 0.7852
+   }
+  },
+  {
+   "id": "aic-42732",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China",
+   "year": 1723,
+   "dateDisplay": "Qing dynasty (1644–1911), Yongzheng reign mark and period (1723–1735)",
+   "medium": "Porcelain",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/7408ad42-3ecc-c4e0-a7fe-a0609e41673f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/7408ad42-3ecc-c4e0-a7fe-a0609e41673f",
+   "width": 1549,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/42732",
+   "kind": "object",
+   "detection": {
+    "score": 0.139,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.242,
+     "y": 0.1484,
+     "w": 0.5009,
+     "h": 0.7695
+    },
+    "aspect": 0.6888
+   }
+  },
+  {
+   "id": "aic-42774",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China",
+   "year": 1723,
+   "dateDisplay": "Qing dynasty (1644–1911), Yongzheng reign mark and period (1723–1735)",
+   "medium": "Porcelain with sang de boeuf glaze",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/42be9864-5710-891d-06ca-787c46a59d12/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/42be9864-5710-891d-06ca-787c46a59d12",
+   "width": 1481,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/42774",
+   "kind": "object",
+   "detection": {
+    "score": 0.221,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2,
+     "y": 0.1055,
+     "w": 0.6198,
+     "h": 0.8216
+    },
+    "aspect": 0.6576
+   }
+  },
+  {
+   "id": "cma-123645",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1722–35)",
+   "year": 1723,
+   "dateDisplay": "1723–35",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.209.a/1944.209.a_web.jpg",
+   "iiif": null,
+   "width": 689,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.209.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.175,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2279,
+     "y": 0.1133,
+     "w": 0.5102,
+     "h": 0.8307
+    },
+    "aspect": 0.7656
+   }
+  },
+  {
+   "id": "cma-123641",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",
+   "year": 1723,
+   "dateDisplay": "1723–35",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.208/1944.208_web.jpg",
+   "iiif": null,
+   "width": 619,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.208",
+   "kind": "object",
+   "detection": {
+    "score": 0.118,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2879,
+     "y": 0.1276,
+     "w": 0.4205,
+     "h": 0.8099
+    },
+    "aspect": 0.6875
+   }
+  },
+  {
+   "id": "aic-273302",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Probably Miotti Glasshouse (c. 1730–47)",
+   "year": 1725,
+   "dateDisplay": "c. 1730",
+   "medium": "Silver-formula chalcedony glass",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/0ab40503-f363-ce6a-237c-955942f0c180/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0ab40503-f363-ce6a-237c-955942f0c180",
+   "width": 5764,
+   "height": 7685,
+   "url": "https://www.artic.edu/artworks/273302",
+   "kind": "object",
+   "detection": {
+    "score": 0.138,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2899,
+     "y": 0.138,
+     "w": 0.4392,
+     "h": 0.6836
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "cma-154542",
+   "source": "Cleveland Museum of Art",
+   "title": "Saki Bottle",
+   "artist": "Meissen Porcelain Factory",
+   "year": 1725,
+   "dateDisplay": "c. 1730",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1989.173.1/1989.173.1_web.jpg",
+   "iiif": null,
+   "width": 647,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1989.173.1",
+   "kind": "object",
+   "detection": {
+    "score": 0.272,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2083,
+     "y": 0.0964,
+     "w": 0.6014,
+     "h": 0.8737
+    },
+    "aspect": 0.7188
+   }
+  },
+  {
+   "id": "cma-154541",
+   "source": "Cleveland Museum of Art",
+   "title": "Saki Bottles",
+   "artist": "Meissen Porcelain Factory",
+   "year": 1725,
+   "dateDisplay": "c. 1730",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1989.173/1989.173_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 675,
+   "url": "https://clevelandart.org/art/1989.173",
+   "kind": "object",
+   "detection": {
+    "score": 0.412,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.5417,
+     "y": 0.0955,
+     "w": 0.332,
+     "h": 0.8628
+    },
+    "aspect": 1.3333
+   }
+  },
+  {
+   "id": "aic-17431",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Mock Lion Mask Handles",
+   "artist": "China",
+   "year": 1730,
+   "dateDisplay": "Qing dynasty (1644–1911), 1730–1790",
+   "medium": "Imperial yellow glass",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/24f51dd4-b59c-f5b3-0b8f-b6fd3444c835/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/24f51dd4-b59c-f5b3-0b8f-b6fd3444c835",
+   "width": 1405,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17431",
+   "kind": "object",
+   "detection": {
+    "score": 0.458,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2687,
+     "y": 0.125,
+     "w": 0.4625,
+     "h": 0.7318
+    },
+    "aspect": 0.625
+   }
+  },
+  {
+   "id": "aic-87789",
+   "source": "Art Institute of Chicago",
+   "title": "Spade-Shaped Snuff Bottle with Basketweave Pattern",
+   "artist": "China",
+   "year": 1730,
+   "dateDisplay": "Qing dynasty (1644–1911), 1730–1800",
+   "medium": "Glass in imitation of realgar",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/aaa1791a-49bd-88eb-6828-b4f754c83338/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/aaa1791a-49bd-88eb-6828-b4f754c83338",
+   "width": 1798,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87789",
+   "kind": "object",
+   "detection": {
+    "score": 0.164,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1954,
+     "y": 0.1576,
+     "w": 0.6107,
+     "h": 0.6784
+    },
+    "aspect": 0.7995
+   }
+  },
+  {
+   "id": "aic-87759",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Golden Pheasant, Swallows, Tree Peony, Apricot Blossoms, and Willow",
+   "artist": "China",
+   "year": 1735,
+   "dateDisplay": "Qing dynasty (1644–1911), Qianlong reign mark and period (1735–1796)",
+   "medium": "Enameled glass",
+   "classification": "glass",
+   "image": "https://www.artic.edu/iiif/2/f8f52bcb-4860-1335-a33e-d81ce4bd4069/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/f8f52bcb-4860-1335-a33e-d81ce4bd4069",
+   "width": 1803,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87759",
+   "kind": "object",
+   "detection": {
+    "score": 0.165,
+    "label": "a flask",
+    "box": {
+     "x": 0.1691,
+     "y": 0.1667,
+     "w": 0.6423,
+     "h": 0.6667
+    },
+    "aspect": 0.8008
+   }
+  },
+  {
+   "id": "aic-41926",
+   "source": "Art Institute of Chicago",
+   "title": "Enameled bottle vase",
+   "artist": "China",
+   "year": 1736,
+   "dateDisplay": "Qing dynasty (1644–1911)",
+   "medium": "Porcelain with yellow glaze and overglaze enamel",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/d83d86e7-7d16-1064-c06d-ae2b8a436670/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/d83d86e7-7d16-1064-c06d-ae2b8a436670",
+   "width": 1733,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/41926",
+   "kind": "object",
+   "detection": {
+    "score": 0.109,
+    "label": "a painting of a bottle",
+    "box": {
+     "x": 0.1892,
+     "y": 0.1497,
+     "w": 0.625,
+     "h": 0.7083
+    },
+    "aspect": 0.7708
+   }
+  },
+  {
+   "id": "aic-144968",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle with Garlic-shaped Mouth",
+   "artist": "China",
+   "year": 1736,
+   "dateDisplay": "Qing dynasty, Qianlong reign (1736–1795)",
+   "medium": "Porcelain",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/289883a7-7da6-caba-aeaf-48b7e7f9e418/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/289883a7-7da6-caba-aeaf-48b7e7f9e418",
+   "width": 1437,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/144968",
+   "kind": "object",
+   "detection": {
+    "score": 0.147,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2184,
+     "y": 0.1263,
+     "w": 0.5571,
+     "h": 0.7604
+    },
+    "aspect": 0.638
+   }
+  },
+  {
+   "id": "cma-119885",
+   "source": "Cleveland Museum of Art",
+   "title": "Blue Bottle Vase",
+   "artist": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1940.694.1/1940.694.1_web.jpg",
+   "iiif": null,
+   "width": 633,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1940.694.1",
+   "kind": "object",
+   "detection": {
+    "score": 0.127,
+    "label": "a flask",
+    "box": {
+     "x": 0.1011,
+     "y": 0.1419,
+     "w": 0.8088,
+     "h": 0.8164
+    },
+    "aspect": 0.7083
+   }
+  },
+  {
+   "id": "cma-119884",
+   "source": "Cleveland Museum of Art",
+   "title": "Pair of Blue Bottle Vases",
+   "artist": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1940.694/1940.694_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 644,
+   "url": "https://clevelandart.org/art/1940.694",
+   "kind": "object",
+   "detection": {
+    "score": 0.321,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.5534,
+     "y": 0.16,
+     "w": 0.4023,
+     "h": 0.8127
+    },
+    "aspect": 1.3964
+   }
+  },
+  {
+   "id": "cma-383454",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with European Figures (stopper)",
+   "artist": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+   "year": 1736,
+   "dateDisplay": "1736–95 or later",
+   "medium": "painted enamel on copper",
+   "classification": "Enamel",
+   "image": "https://openaccess-cdn.clevelandart.org/1991.126.b/1991.126.b_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 550,
+   "url": "https://clevelandart.org/art/1991.126.b",
+   "kind": "object",
+   "detection": {
+    "score": 0.124,
+    "label": "a flask",
+    "box": {
+     "x": 0.276,
+     "y": 0.322,
+     "w": 0.4805,
+     "h": 0.4072
+    },
+    "aspect": 1.6375
+   }
+  },
+  {
+   "id": "cma-154736",
+   "source": "Cleveland Museum of Art",
+   "title": "Faceted Bottle",
+   "artist": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "red Peking glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1989.318/1989.318_web.jpg",
+   "iiif": null,
+   "width": 765,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1989.318",
+   "kind": "object",
+   "detection": {
+    "score": 0.252,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2614,
+     "y": 0.1992,
+     "w": 0.4574,
+     "h": 0.7396
+    },
+    "aspect": 0.8568
+   }
+  },
+  {
+   "id": "cma-155804",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Flowers",
+   "artist": "China, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "carved cinnabar lacquer",
+   "classification": "Lacquer",
+   "image": "https://openaccess-cdn.clevelandart.org/1991.127/1991.127_web.jpg",
+   "iiif": null,
+   "width": 884,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1991.127",
+   "kind": "object",
+   "detection": {
+    "score": 0.518,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3011,
+     "y": 0.2331,
+     "w": 0.3966,
+     "h": 0.6276
+    },
+    "aspect": 0.9818
+   }
+  },
+  {
+   "id": "cma-123576",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.156/1944.156_web.jpg",
+   "iiif": null,
+   "width": 714,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.156",
+   "kind": "object",
+   "detection": {
+    "score": 0.161,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2644,
+     "y": 0.1771,
+     "w": 0.4647,
+     "h": 0.7344
+    },
+    "aspect": 0.793
+   }
+  },
+  {
+   "id": "cma-123635",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-shaped Vase",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain with green glaze",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.204/1944.204_web.jpg",
+   "iiif": null,
+   "width": 727,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.204",
+   "kind": "object",
+   "detection": {
+    "score": 0.211,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2129,
+     "y": 0.1745,
+     "w": 0.55,
+     "h": 0.75
+    },
+    "aspect": 0.8073
+   }
+  },
+  {
+   "id": "cma-146836",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "jade",
+   "classification": "Jade",
+   "image": "https://openaccess-cdn.clevelandart.org/1972.253/1972.253_web.jpg",
+   "iiif": null,
+   "width": 698,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1972.253",
+   "kind": "object",
+   "detection": {
+    "score": 0.104,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2819,
+     "y": 0.1862,
+     "w": 0.4362,
+     "h": 0.7357
+    },
+    "aspect": 0.776
+   }
+  },
+  {
+   "id": "cma-144942",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "jade",
+   "classification": "Jade",
+   "image": "https://openaccess-cdn.clevelandart.org/1970.143/1970.143_web.jpg",
+   "iiif": null,
+   "width": 654,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1970.143",
+   "kind": "object",
+   "detection": {
+    "score": 0.567,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.267,
+     "y": 0.138,
+     "w": 0.4659,
+     "h": 0.819
+    },
+    "aspect": 0.7266
+   }
+  },
+  {
+   "id": "cma-123654",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.212/1944.212_web.jpg",
+   "iiif": null,
+   "width": 687,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.212",
+   "kind": "object",
+   "detection": {
+    "score": 0.433,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2935,
+     "y": 0.1068,
+     "w": 0.4044,
+     "h": 0.849
+    },
+    "aspect": 0.763
+   }
+  },
+  {
+   "id": "cma-123652",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.211.a/1944.211.a_web.jpg",
+   "iiif": null,
+   "width": 675,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.211.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.164,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2847,
+     "y": 0.1758,
+     "w": 0.4427,
+     "h": 0.7643
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "cma-125593",
+   "source": "Cleveland Museum of Art",
+   "title": "Double-gourd Shaped Bottle",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain with celadon glaze",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1947.514/1947.514_web.jpg",
+   "iiif": null,
+   "width": 647,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1947.514",
+   "kind": "object",
+   "detection": {
+    "score": 0.163,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.536,
+     "y": 0.2383,
+     "w": 0.1691,
+     "h": 0.3724
+    },
+    "aspect": 0.724
+   }
+  },
+  {
+   "id": "cma-125611",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1947.529.a/1947.529.a_web.jpg",
+   "iiif": null,
+   "width": 691,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1947.529.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.127,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1864,
+     "y": 0.2826,
+     "w": 0.5814,
+     "h": 0.6159
+    },
+    "aspect": 0.7682
+   }
+  },
+  {
+   "id": "cma-125610",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1947.529/1947.529_web.jpg",
+   "iiif": null,
+   "width": 659,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1947.529",
+   "kind": "object",
+   "detection": {
+    "score": 0.377,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1744,
+     "y": 0.1992,
+     "w": 0.6477,
+     "h": 0.6979
+    },
+    "aspect": 0.7318
+   }
+  },
+  {
+   "id": "cma-123578",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.158/1944.158_web.jpg",
+   "iiif": null,
+   "width": 697,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.158",
+   "kind": "object",
+   "detection": {
+    "score": 0.107,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2538,
+     "y": 0.1823,
+     "w": 0.4958,
+     "h": 0.7161
+    },
+    "aspect": 0.7747
+   }
+  },
+  {
+   "id": "cma-123651",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.211/1944.211_web.jpg",
+   "iiif": null,
+   "width": 684,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.211",
+   "kind": "object",
+   "detection": {
+    "score": 0.266,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2723,
+     "y": 0.1172,
+     "w": 0.4435,
+     "h": 0.8021
+    },
+    "aspect": 0.7604
+   }
+  },
+  {
+   "id": "cma-144943",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle with Stopper",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "jade",
+   "classification": "Jade",
+   "image": "https://openaccess-cdn.clevelandart.org/1970.143.a/1970.143.a_web.jpg",
+   "iiif": null,
+   "width": 667,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1970.143.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.324,
+    "label": "a flask",
+    "box": {
+     "x": 0.2179,
+     "y": 0.1615,
+     "w": 0.5641,
+     "h": 0.7617
+    },
+    "aspect": 0.7409
+   }
+  },
+  {
+   "id": "cma-123577",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.157/1944.157_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.157",
+   "kind": "object",
+   "detection": {
+    "score": 0.165,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2479,
+     "y": 0.194,
+     "w": 0.5059,
+     "h": 0.7188
+    },
+    "aspect": 0.7669
+   }
+  },
+  {
+   "id": "cma-123617",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle-shaped Vase",
+   "artist": "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",
+   "year": 1736,
+   "dateDisplay": "1736–95",
+   "medium": "porcelain with underglaze decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.191/1944.191_web.jpg",
+   "iiif": null,
+   "width": 700,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1944.191",
+   "kind": "object",
+   "detection": {
+    "score": 0.183,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2211,
+     "y": 0.1641,
+     "w": 0.5645,
+     "h": 0.7682
+    },
+    "aspect": 0.7773
+   }
+  },
+  {
+   "id": "aic-17990",
+   "source": "Art Institute of Chicago",
+   "title": "Gourd-Shaped Snuff Bottle",
+   "artist": "China",
+   "year": 1740,
+   "dateDisplay": "Qing dynasty (1644–1911), 1740–1800",
+   "medium": "White jade",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/b9294a3c-4dd9-20e8-df78-98d44f0b12ef/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/b9294a3c-4dd9-20e8-df78-98d44f0b12ef",
+   "width": 1735,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17990",
+   "kind": "object",
+   "detection": {
+    "score": 0.3,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2568,
+     "y": 0.1484,
+     "w": 0.4949,
+     "h": 0.6953
+    },
+    "aspect": 0.7708
+   }
+  },
+  {
+   "id": "aic-18014",
+   "source": "Art Institute of Chicago",
+   "title": "Gourd-Shaped Snuff Bottle with a Butterfly, Trailing Tendrils, and Fruit Branches",
+   "artist": "China",
+   "year": 1750,
+   "dateDisplay": "Qing dynasty (1644–1911), 1750–1800",
+   "medium": "Green jade (nephrite) with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/8b7b172e-f97e-9e15-4d0a-14f377c287c2/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/8b7b172e-f97e-9e15-4d0a-14f377c287c2",
+   "width": 1663,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/18014",
+   "kind": "object",
+   "detection": {
+    "score": 0.154,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2928,
+     "y": 0.1797,
+     "w": 0.4109,
+     "h": 0.6289
+    },
+    "aspect": 0.7383
+   }
+  },
+  {
+   "id": "aic-17327",
+   "source": "Art Institute of Chicago",
+   "title": "Cylindrical Snuff Bottle with Deer and Crane amidst Pine",
+   "artist": "China",
+   "year": 1750,
+   "dateDisplay": "Qing dynasty (1644–1911), 1750–1820",
+   "medium": "Glass; dark blue overlay on snowstorm ground",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/a5d4a9d1-f8d8-557a-6919-b42ba12d4b53/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a5d4a9d1-f8d8-557a-6919-b42ba12d4b53",
+   "width": 1174,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17327",
+   "kind": "object",
+   "detection": {
+    "score": 0.497,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3441,
+     "y": 0.1328,
+     "w": 0.3067,
+     "h": 0.7318
+    },
+    "aspect": 0.5221
+   }
+  },
+  {
+   "id": "aic-17926",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Scholar and Assistant on Rocky Promontory",
+   "artist": "China",
+   "year": 1750,
+   "dateDisplay": "Qing dynasty (1644–1911), 1750–1800",
+   "medium": "Suzhou agate with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/1684a6fb-f848-fdb8-5ceb-570f0cc6a44b/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/1684a6fb-f848-fdb8-5ceb-570f0cc6a44b",
+   "width": 1811,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17926",
+   "kind": "object",
+   "detection": {
+    "score": 0.392,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1877,
+     "y": 0.1549,
+     "w": 0.6214,
+     "h": 0.6888
+    },
+    "aspect": 0.8047
+   }
+  },
+  {
+   "id": "aic-17916",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Monkey on Rockwork",
+   "artist": "China",
+   "year": 1760,
+   "dateDisplay": "Qing dynasty (1644–1911), 1760–1830",
+   "medium": "Suzhou chalcedony with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/3fe86165-8b5b-c7df-a654-9ebb639c1df8/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/3fe86165-8b5b-c7df-a654-9ebb639c1df8",
+   "width": 1958,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17916",
+   "kind": "object",
+   "detection": {
+    "score": 0.115,
+    "label": "a flask",
+    "box": {
+     "x": 0.1811,
+     "y": 0.1667,
+     "w": 0.6422,
+     "h": 0.6628
+    },
+    "aspect": 0.8698
+   }
+  },
+  {
+   "id": "aic-87825",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Figure on Mule in Landscape",
+   "artist": "China",
+   "year": 1760,
+   "dateDisplay": "Qing dynasty (1644–1911), 1760–1820",
+   "medium": "Glass; lapis-like blue overlay on coffee ground",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/98c80f23-2d1d-0d79-2186-8a8d06399e30/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/98c80f23-2d1d-0d79-2186-8a8d06399e30",
+   "width": 1674,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87825",
+   "kind": "object",
+   "detection": {
+    "score": 0.475,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2189,
+     "y": 0.1393,
+     "w": 0.5622,
+     "h": 0.7357
+    },
+    "aspect": 0.7435
+   }
+  },
+  {
+   "id": "met-893680",
+   "source": "The Met",
+   "title": "Scent bottle with still life of fruit",
+   "artist": "Robert Hancock",
+   "year": 1760,
+   "dateDisplay": "ca. 1765–70",
+   "medium": "Enamel on copper",
+   "classification": "Enamels-Painted",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP-33514-002.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/893680",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.169,
+    "label": "a flask",
+    "box": {
+     "x": 0.2634,
+     "y": 0.1346,
+     "w": 0.4465,
+     "h": 0.7404
+    },
+    "aspect": 0.7788
+   }
+  },
+  {
+   "id": "cma-140310",
+   "source": "Cleveland Museum of Art",
+   "title": "Sake Bottle with Three Figures",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1760,
+   "dateDisplay": "late 1700s",
+   "medium": "porcelain with overglaze enamel and gold decoration (Hizen ware, Arita type)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.272/1964.272_web.jpg",
+   "iiif": null,
+   "width": 600,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1964.272",
+   "kind": "object",
+   "detection": {
+    "score": 0.214,
+    "label": "a flask",
+    "box": {
+     "x": 0.2285,
+     "y": 0.2018,
+     "w": 0.543,
+     "h": 0.6732
+    },
+    "aspect": 0.6667
+   }
+  },
+  {
+   "id": "cma-140311",
+   "source": "Cleveland Museum of Art",
+   "title": "Sake Bottle with Three Figures",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1760,
+   "dateDisplay": "late 1700s",
+   "medium": "porcelain with overglaze enamel and gold decoration (Hizen ware, Arita type)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.272.a/1964.272.a_web.jpg",
+   "iiif": null,
+   "width": 606,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1964.272.a",
+   "kind": "object",
+   "detection": {
+    "score": 0.147,
+    "label": "a flask",
+    "box": {
+     "x": 0.2398,
+     "y": 0.2331,
+     "w": 0.5358,
+     "h": 0.6094
+    },
+    "aspect": 0.6732
+   }
+  },
+  {
+   "id": "cma-140312",
+   "source": "Cleveland Museum of Art",
+   "title": "Sake Bottle with Three Figures (lid)",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1760,
+   "dateDisplay": "late 1700s",
+   "medium": "porcelain with overglaze enamel and gold decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.272.b/1964.272.b_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 731,
+   "url": "https://clevelandart.org/art/1964.272.b",
+   "kind": "object",
+   "detection": {
+    "score": 0.231,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3229,
+     "y": 0.3317,
+     "w": 0.3164,
+     "h": 0.4792
+    },
+    "aspect": 1.2308
+   }
+  },
+  {
+   "id": "aic-121352",
+   "source": "Art Institute of Chicago",
+   "title": "Rosewater Bottle",
+   "artist": "Worcester Porcelain Factory (Warmstry House Period, 1751–1783)",
+   "year": 1765,
+   "dateDisplay": "c. 1770",
+   "medium": "Soft-paste porcelain with polychrome enamels and gilding",
+   "classification": "porcelain",
+   "image": "https://www.artic.edu/iiif/2/1c89f484-d2b5-71db-1bd8-192d0a58b05f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/1c89f484-d2b5-71db-1bd8-192d0a58b05f",
+   "width": 1468,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/121352",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2355,
+     "y": 0.1445,
+     "w": 0.521,
+     "h": 0.7292
+    },
+    "aspect": 0.6523
+   }
+  },
+  {
+   "id": "aic-47573",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Tied Ribbons",
+   "artist": "India",
+   "year": 1765,
+   "dateDisplay": "Late 18th century",
+   "medium": "Jade with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/a1644d0d-b6e5-9e17-30e6-81d2c544ca7d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a1644d0d-b6e5-9e17-30e6-81d2c544ca7d",
+   "width": 1956,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/47573",
+   "kind": "object",
+   "detection": {
+    "score": 0.185,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1889,
+     "y": 0.168,
+     "w": 0.6402,
+     "h": 0.6602
+    },
+    "aspect": 0.8685
+   }
+  },
+  {
+   "id": "cma-151555",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life with Fish, Bread, and Kettle",
+   "artist": "Luis Meléndez",
+   "year": 1767,
+   "dateDisplay": "c. 1772",
+   "medium": "oil on canvas",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1983.97/1983.97_web.jpg",
+   "iiif": null,
+   "width": 1247,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1983.97",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.38,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.832,
+     "y": 0.0291,
+     "w": 0.1628,
+     "h": 0.7127
+    },
+    "aspect": 1.3964
+   }
+  },
+  {
+   "id": "aic-88127",
+   "source": "Art Institute of Chicago",
+   "title": "Spade-Shaped Snuff Bottle with Basketweave Patterns",
+   "artist": "China",
+   "year": 1770,
+   "dateDisplay": "Qing dynasty (1644–1911), 1770–1850",
+   "medium": "Spinach green nephrite with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/e7a068e0-bc6f-8306-48f2-fe6ccc4c1985/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/e7a068e0-bc6f-8306-48f2-fe6ccc4c1985",
+   "width": 1845,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/88127",
+   "kind": "object",
+   "detection": {
+    "score": 0.241,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1667,
+     "y": 0.1341,
+     "w": 0.6571,
+     "h": 0.7227
+    },
+    "aspect": 0.8203
+   }
+  },
+  {
+   "id": "cma-96570",
+   "source": "Cleveland Museum of Art",
+   "title": "Scent Bottle",
+   "artist": "France",
+   "year": 1770,
+   "dateDisplay": "c. 1775(?)",
+   "medium": "glass mounted in gold",
+   "classification": "Miscellaneous",
+   "image": "https://openaccess-cdn.clevelandart.org/1916.315/1916.315_web.jpg",
+   "iiif": null,
+   "width": 690,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1916.315",
+   "kind": "object",
+   "detection": {
+    "score": 0.146,
+    "label": "a flask",
+    "box": {
+     "x": 0.3238,
+     "y": 0.2201,
+     "w": 0.344,
+     "h": 0.6914
+    },
+    "aspect": 0.7721
+   }
+  },
+  {
+   "id": "aic-18312",
+   "source": "Art Institute of Chicago",
+   "title": "Spade-Shaped Snuff Bottle with Mock Ox-Head Handles",
+   "artist": "China",
+   "year": 1780,
+   "dateDisplay": "Qing dynasty (1644–1911), 1780–1880",
+   "medium": "Turquoise with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/a92fe324-6cd7-a8f0-57fa-b742065e5df1/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a92fe324-6cd7-a8f0-57fa-b742065e5df1",
+   "width": 1849,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/18312",
+   "kind": "object",
+   "detection": {
+    "score": 0.105,
+    "label": "a flask",
+    "box": {
+     "x": 0.1791,
+     "y": 0.1615,
+     "w": 0.6276,
+     "h": 0.6797
+    },
+    "aspect": 0.8216
+   }
+  },
+  {
+   "id": "aic-111041",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life with Eggs and a Leg of Mutton",
+   "artist": "Artist unknown (French, active 18th century)",
+   "year": 1780,
+   "dateDisplay": "1780–90",
+   "medium": "Oil on canvas",
+   "classification": "oil on canvas",
+   "image": "https://www.artic.edu/iiif/2/37981a95-ee40-e075-07dc-bc7399ed487c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/37981a95-ee40-e075-07dc-bc7399ed487c",
+   "width": 2651,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/111041",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.182,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2253,
+     "y": 0.6513,
+     "w": 0.0911,
+     "h": 0.1429
+    },
+    "aspect": 1.1797
+   }
+  },
+  {
+   "id": "aic-87822",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Two Five-Clawed Dragons above Waves",
+   "artist": "China",
+   "year": 1790,
+   "dateDisplay": "Qing dynasty (1644–1911), 1790–1850",
+   "medium": "Glass; blue overlay on misty snowstorm ground",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/135d5e35-62cc-60a4-fa1f-0447e5b55ac0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/135d5e35-62cc-60a4-fa1f-0447e5b55ac0",
+   "width": 1648,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87822",
+   "kind": "object",
+   "detection": {
+    "score": 0.354,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.242,
+     "y": 0.1406,
+     "w": 0.5356,
+     "h": 0.7161
+    },
+    "aspect": 0.7318
+   }
+  },
+  {
+   "id": "cma-95431",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644-1911)",
+   "year": 1795,
+   "dateDisplay": "c. 1800",
+   "medium": "bronze",
+   "classification": "Metalwork",
+   "image": "https://openaccess-cdn.clevelandart.org/1916.1177/1916.1177_web.jpg",
+   "iiif": null,
+   "width": 830,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1916.1177",
+   "kind": "object",
+   "detection": {
+    "score": 0.211,
+    "label": "a flask",
+    "box": {
+     "x": 0.1667,
+     "y": 0.1419,
+     "w": 0.6387,
+     "h": 0.7708
+    },
+    "aspect": 0.9297
+   }
+  },
+  {
+   "id": "aic-17780",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Scene from the Dream of the Red Chamber",
+   "artist": "China",
+   "year": 1796,
+   "dateDisplay": "Qing dynasty (1644–1911), Jiaqing reign mark and period (1796–1820)",
+   "medium": "Porcelain painted in overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/a007a75c-9892-6d42-7ce2-3e1f43aa72c4/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a007a75c-9892-6d42-7ce2-3e1f43aa72c4",
+   "width": 1584,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17780",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.381,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3161,
+     "y": 0.1563,
+     "w": 0.3697,
+     "h": 0.6836
+    },
+    "aspect": 0.7044
+   }
+  },
+  {
+   "id": "aic-87730",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Flowers and Rockwork",
+   "artist": "China",
+   "year": 1796,
+   "dateDisplay": "Qing dynasty (1644–1911), Jiaqing reign mark and period (1796–1820)",
+   "medium": "Porcelain painted in overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/be3883df-6699-cd36-e35e-ff5dad428b6b/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/be3883df-6699-cd36-e35e-ff5dad428b6b",
+   "width": 1773,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87730",
+   "kind": "object",
+   "detection": {
+    "score": 0.168,
+    "label": "a flask",
+    "box": {
+     "x": 0.2314,
+     "y": 0.2344,
+     "w": 0.5438,
+     "h": 0.5443
+    },
+    "aspect": 0.7878
+   }
+  },
+  {
+   "id": "cma-123660",
+   "source": "Cleveland Museum of Art",
+   "title": "Flattened Ovoid Snuff Bottle with Stopper (stopper)",
+   "artist": "China, Qing dynasty (1644-1911), Jiaqing reign (1796-1820)",
+   "year": 1796,
+   "dateDisplay": "1796–1820",
+   "medium": "porcelain",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.214.b/1944.214.b_web.jpg",
+   "iiif": null,
+   "width": 900,
+   "height": 607,
+   "url": "https://clevelandart.org/art/1944.214.b",
+   "kind": "object",
+   "detection": {
+    "score": 0.152,
+    "label": "a flask",
+    "box": {
+     "x": 0.2096,
+     "y": 0.3958,
+     "w": 0.5716,
+     "h": 0.39
+    },
+    "aspect": 1.4826
+   }
+  },
+  {
+   "id": "aic-17996",
+   "source": "Art Institute of Chicago",
+   "title": "Spade-Shaped Snuff Bottle",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 1800–1900",
+   "medium": "Emerald and apple green jadeite",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/850efdde-80ed-7a97-be5a-bab08b91c115/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/850efdde-80ed-7a97-be5a-bab08b91c115",
+   "width": 1963,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17996",
+   "kind": "object",
+   "detection": {
+    "score": 0.494,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.203,
+     "y": 0.151,
+     "w": 0.5851,
+     "h": 0.7214
+    },
+    "aspect": 0.8724
+   }
+  },
+  {
+   "id": "aic-17954",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Two Egrets Among Lotuses",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 1800–1900",
+   "medium": "Grey, brown, and black agate with carged decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/8ecf18c9-562b-cc7f-ea35-82c4d76823ea/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/8ecf18c9-562b-cc7f-ea35-82c4d76823ea",
+   "width": 1728,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17954",
+   "kind": "object",
+   "detection": {
+    "score": 0.333,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2051,
+     "y": 0.2122,
+     "w": 0.578,
+     "h": 0.6055
+    },
+    "aspect": 0.7682
+   }
+  },
+  {
+   "id": "aic-88092",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Horse",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 1800–1850",
+   "medium": "Shadow agate with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/604e9edd-8d27-6379-bffe-a2e7814ad83c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/604e9edd-8d27-6379-bffe-a2e7814ad83c",
+   "width": 1821,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/88092",
+   "kind": "object",
+   "detection": {
+    "score": 0.563,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1916,
+     "y": 0.1523,
+     "w": 0.6135,
+     "h": 0.7044
+    },
+    "aspect": 0.8086
+   }
+  },
+  {
+   "id": "aic-17935",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Equestrian Bannerman with Flag",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 1800–1900",
+   "medium": "Chalcedony with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/2a2b0190-0cfa-c1c4-51ac-fc325f839168/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/2a2b0190-0cfa-c1c4-51ac-fc325f839168",
+   "width": 1846,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17935",
+   "kind": "object",
+   "detection": {
+    "score": 0.414,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2095,
+     "y": 0.1523,
+     "w": 0.6048,
+     "h": 0.6888
+    },
+    "aspect": 0.8203
+   }
+  },
+  {
+   "id": "aic-87909",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Dragon and a Carp",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 19th century",
+   "medium": "Porcelain painted in underglaze cobalt blue and copper red",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/ee5632a0-26e5-d461-8c7b-759289a2a041/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/ee5632a0-26e5-d461-8c7b-759289a2a041",
+   "width": 1584,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87909",
+   "kind": "object",
+   "detection": {
+    "score": 0.432,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3161,
+     "y": 0.1966,
+     "w": 0.3771,
+     "h": 0.6185
+    },
+    "aspect": 0.7044
+   }
+  },
+  {
+   "id": "aic-87868",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Geese and Reeds",
+   "artist": "China",
+   "year": 1800,
+   "dateDisplay": "Qing dynasty (1644–1911), 1800–1900",
+   "medium": "Porcelain painted in underglaze copper red",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/69228dab-3ea9-0096-9228-fa91a581f9fb/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/69228dab-3ea9-0096-9228-fa91a581f9fb",
+   "width": 1803,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87868",
+   "kind": "object",
+   "detection": {
+    "score": 0.144,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1984,
+     "y": 0.1953,
+     "w": 0.6065,
+     "h": 0.6289
+    },
+    "aspect": 0.8008
+   }
+  },
+  {
+   "id": "cma-144804",
+   "source": "Cleveland Museum of Art",
+   "title": "Eight-faceted Bottle",
+   "artist": "Korea, Joseon dynasty (1392–1910)",
+   "year": 1800,
+   "dateDisplay": "1800s–1900s",
+   "medium": "stoneware",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.58/1969.58_web.jpg",
+   "iiif": null,
+   "width": 668,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1969.58",
+   "kind": "object",
+   "detection": {
+    "score": 0.185,
+    "label": "a flask",
+    "box": {
+     "x": 0.2091,
+     "y": 0.168,
+     "w": 0.5714,
+     "h": 0.7643
+    },
+    "aspect": 0.7474
+   }
+  },
+  {
+   "id": "cma-153402",
+   "source": "Cleveland Museum of Art",
+   "title": "Square-shaped Bottle with the Scenery of the Han River",
+   "artist": "Korea, Joseon dynasty (1392–1910)",
+   "year": 1800,
+   "dateDisplay": "1800s",
+   "medium": "porcelain with underglaze cobalt blue decoration",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1986.86/1986.86_web.jpg",
+   "iiif": null,
+   "width": 980,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1986.86",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.202,
+    "label": "a flask",
+    "box": {
+     "x": 0.237,
+     "y": 0.1929,
+     "w": 0.5143,
+     "h": 0.7114
+    },
+    "aspect": 1.0971
+   }
+  },
+  {
+   "id": "cma-100351",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle with Western Ships",
+   "artist": "Japan, Edo period (1615–1868)",
+   "year": 1800,
+   "dateDisplay": "c. 1800–1868",
+   "medium": "Porcelain with decoration in colored enamels and underglaze blue, overglaze enamels, and gold (Hizen ware, Arita type)",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1919.837/1919.837_web.jpg",
+   "iiif": null,
+   "width": 570,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1919.837",
+   "kind": "object",
+   "detection": {
+    "score": 0.189,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2224,
+     "y": 0.1029,
+     "w": 0.551,
+     "h": 0.8607
+    },
+    "aspect": 0.638
+   }
+  },
+  {
+   "id": "cma-96577",
+   "source": "Cleveland Museum of Art",
+   "title": "Scent Bottle",
+   "artist": "Continental, 19th century",
+   "year": 1800,
+   "dateDisplay": "1800s",
+   "medium": "lapis lazuli with gold and enameled mounts, enameled and jeweled stopper",
+   "classification": "Miscellaneous",
+   "image": "https://openaccess-cdn.clevelandart.org/1916.320/1916.320_web.jpg",
+   "iiif": null,
+   "width": 681,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1916.320",
+   "kind": "object",
+   "detection": {
+    "score": 0.247,
+    "label": "a flask",
+    "box": {
+     "x": 0.2167,
+     "y": 0.0898,
+     "w": 0.5137,
+     "h": 0.8646
+    },
+    "aspect": 0.763
+   }
+  },
+  {
+   "id": "cma-103645",
+   "source": "Cleveland Museum of Art",
+   "title": "Snuff Bottle",
+   "artist": "China, Qing dynasty (1644–1911)",
+   "year": 1800,
+   "dateDisplay": "1800s",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1921.590/1921.590_web.jpg",
+   "iiif": null,
+   "width": 737,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1921.590",
+   "kind": "object",
+   "detection": {
+    "score": 0.156,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2766,
+     "y": 0.2591,
+     "w": 0.4515,
+     "h": 0.5846
+    },
+    "aspect": 0.819
+   }
+  },
+  {
+   "id": "aic-42449",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle-Shaped Vase",
+   "artist": "China",
+   "year": 1801,
+   "dateDisplay": "Qing dynasty (1644–1911), 19th century",
+   "medium": "Porcelain with turquoise blue glaze splashed with cobalt",
+   "classification": "vase",
+   "image": "https://www.artic.edu/iiif/2/e50c9266-77d4-6313-cfbe-892b987ba621/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/e50c9266-77d4-6313-cfbe-892b987ba621",
+   "width": 1505,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/42449",
+   "kind": "object",
+   "detection": {
+    "score": 0.353,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2296,
+     "y": 0.1367,
+     "w": 0.5331,
+     "h": 0.7695
+    },
+    "aspect": 0.6693
+   }
+  },
+  {
+   "id": "aic-18007",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Hawk and a Bear beneath a Pine Tree",
+   "artist": "China",
+   "year": 1820,
+   "dateDisplay": "Qing dynasty (1644–1911), 1820–1900",
+   "medium": "Emerald and apple green jadeite with carved decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/80b950b1-b9df-ee88-5621-346402179922/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/80b950b1-b9df-ee88-5621-346402179922",
+   "width": 1928,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/18007",
+   "kind": "object",
+   "detection": {
+    "score": 0.504,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1854,
+     "y": 0.1393,
+     "w": 0.6246,
+     "h": 0.7135
+    },
+    "aspect": 0.8568
+   }
+  },
+  {
+   "id": "aic-87684",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Doves and Pekingese Dogs",
+   "artist": "China",
+   "year": 1820,
+   "dateDisplay": "Qing dynasty (1644–1911), 1820–1850",
+   "medium": "Yixing stoneware with slip decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/25edcb0f-cbf0-58ca-c594-5a58a1bc2f0b/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/25edcb0f-cbf0-58ca-c594-5a58a1bc2f0b",
+   "width": 1738,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87684",
+   "kind": "object",
+   "detection": {
+    "score": 0.136,
+    "label": "a flask",
+    "box": {
+     "x": 0.2057,
+     "y": 0.1966,
+     "w": 0.5902,
+     "h": 0.6211
+    },
+    "aspect": 0.7721
+   }
+  },
+  {
+   "id": "aic-17789",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Li Tieguai Leaning against a Rock",
+   "artist": "China",
+   "year": 1820,
+   "dateDisplay": "Qing dynasty (1644–1911), 1820–1880",
+   "medium": "Porcelain painted in overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/6b218740-9112-d8b8-e62b-534756fb7db1/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/6b218740-9112-d8b8-e62b-534756fb7db1",
+   "width": 1584,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17789",
+   "kind": "object",
+   "detection": {
+    "score": 0.141,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2699,
+     "y": 0.194,
+     "w": 0.4473,
+     "h": 0.6263
+    },
+    "aspect": 0.7044
+   }
+  },
+  {
+   "id": "aic-87724",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with a Boy, Gentleman, Buffalo, and Two Figures Playing Weiqi",
+   "artist": "China",
+   "year": 1820,
+   "dateDisplay": "Qing dynasty (1644–1911), Daoguang reign mark and period (1820–1850)",
+   "medium": "Porcelain painted in overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/f8a91541-1dc9-5d89-9bb1-7a5a60d8e70c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/f8a91541-1dc9-5d89-9bb1-7a5a60d8e70c",
+   "width": 1752,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87724",
+   "kind": "object",
+   "detection": {
+    "score": 0.154,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.214,
+     "y": 0.2227,
+     "w": 0.5719,
+     "h": 0.5781
+    },
+    "aspect": 0.7786
+   }
+  },
+  {
+   "id": "aic-87721",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Prunus, Bamboo, and Pine",
+   "artist": "China",
+   "year": 1820,
+   "dateDisplay": "Qing dynasty (1644–1911), Daoguang reign mark and period (1820–1850)",
+   "medium": "Porcelain painted in overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/9b2ff645-d5f0-8cb6-e8b5-f340ddd67fca/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/9b2ff645-d5f0-8cb6-e8b5-f340ddd67fca",
+   "width": 1626,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87721",
+   "kind": "object",
+   "detection": {
+    "score": 0.12,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2324,
+     "y": 0.2565,
+     "w": 0.5423,
+     "h": 0.5404
+    },
+    "aspect": 0.7227
+   }
+  },
+  {
+   "id": "aic-82625",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life with Bottles and Pail",
+   "artist": "School of Peter De Wint",
+   "year": 1820,
+   "dateDisplay": "n.d.",
+   "medium": "Black chalk, heightened with white chalk, with graphite, on blue wove paper",
+   "classification": "chalk",
+   "image": "https://www.artic.edu/iiif/2/2b11f3f6-d603-9978-7255-2c1d5cc2d6ec/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/2b11f3f6-d603-9978-7255-2c1d5cc2d6ec",
+   "width": 2106,
+   "height": 1816,
+   "url": "https://www.artic.edu/artworks/82625",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.198,
+    "label": "a flask",
+    "box": {
+     "x": 0.1719,
+     "y": 0.3157,
+     "w": 0.5221,
+     "h": 0.3852
+    },
+    "aspect": 1.1601
+   }
+  },
+  {
+   "id": "aic-59010",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle",
+   "artist": "Mantua Glass Works (American, 1821–29)",
+   "year": 1821,
+   "dateDisplay": "1821–29",
+   "medium": "Glass",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/bc7582b9-38bc-52e0-7361-7ef557d43837/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/bc7582b9-38bc-52e0-7361-7ef557d43837",
+   "width": 1693,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/59010",
+   "kind": "object",
+   "detection": {
+    "score": 0.166,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2059,
+     "y": 0.1471,
+     "w": 0.5986,
+     "h": 0.7161
+    },
+    "aspect": 0.7526
+   }
+  },
+  {
+   "id": "aic-36456",
+   "source": "Art Institute of Chicago",
+   "title": "Lithyalin Scent Bottle",
+   "artist": "Workshop of Friedrich Egerman",
+   "year": 1825,
+   "dateDisplay": "c. 1830",
+   "medium": "Glass; marbled opaque red and ochre, blown, cut, stained and gilded",
+   "classification": "glass",
+   "image": "https://www.artic.edu/iiif/2/d08b0898-b10e-c661-21fc-fd2ef73b8e93/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/d08b0898-b10e-c661-21fc-fd2ef73b8e93",
+   "width": 1852,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/36456",
+   "kind": "object",
+   "detection": {
+    "score": 0.256,
+    "label": "a flask",
+    "box": {
+     "x": 0.1899,
+     "y": 0.2096,
+     "w": 0.5886,
+     "h": 0.6198
+    },
+    "aspect": 0.8229
+   }
+  },
+  {
+   "id": "cma-137115",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "America, Massachusetts, possibly Sandwich, 19th century",
+   "year": 1825,
+   "dateDisplay": "1825–1850",
+   "medium": "glass",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1961.83/1961.83_web.jpg",
+   "iiif": null,
+   "width": 629,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1961.83",
+   "kind": "object",
+   "detection": {
+    "score": 0.448,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2458,
+     "y": 0.1276,
+     "w": 0.5121,
+     "h": 0.8281
+    },
+    "aspect": 0.6992
+   }
+  },
+  {
+   "id": "aic-72759",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "Attributed to Coffin & Hay",
+   "year": 1831,
+   "dateDisplay": "1831–40",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/14016ae7-8241-d9a3-dcf1-9a65f1cc43f2/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/14016ae7-8241-d9a3-dcf1-9a65f1cc43f2",
+   "width": 1668,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72759",
+   "kind": "object",
+   "detection": {
+    "score": 0.268,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1916,
+     "y": 0.1484,
+     "w": 0.5993,
+     "h": 0.7135
+    },
+    "aspect": 0.7409
+   }
+  },
+  {
+   "id": "aic-38991",
+   "source": "Art Institute of Chicago",
+   "title": "Articles of Glass on Three Shelves",
+   "artist": "William Henry Fox Talbot",
+   "year": 1839,
+   "dateDisplay": "c. 1844",
+   "medium": "Salted paper print",
+   "classification": "salted paper print",
+   "image": "https://www.artic.edu/iiif/2/baeefb42-6687-0d98-2f29-0bf726fd508c/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/baeefb42-6687-0d98-2f29-0bf726fd508c",
+   "width": 3000,
+   "height": 2455,
+   "url": "https://www.artic.edu/artworks/38991",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.221,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.4596,
+     "y": 0.6216,
+     "w": 0.0651,
+     "h": 0.1844
+    },
+    "aspect": 1.221
+   }
+  },
+  {
+   "id": "aic-30442",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "West Willington Glassworks (American, 1814–1872)",
+   "year": 1845,
+   "dateDisplay": "c. 1845–65",
+   "medium": "Mold blown glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/5a59ae59-0386-6279-c8a4-4e153ed4a914/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/5a59ae59-0386-6279-c8a4-4e153ed4a914",
+   "width": 1541,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/30442",
+   "kind": "object",
+   "detection": {
+    "score": 0.599,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2395,
+     "y": 0.1563,
+     "w": 0.5133,
+     "h": 0.6953
+    },
+    "aspect": 0.6849
+   }
+  },
+  {
+   "id": "met-644",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Daniel Greatbatch",
+   "year": 1846,
+   "dateDisplay": "ca. 1849–58",
+   "medium": "Mottled brown earthenware",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP252538.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/644",
+   "kind": "object",
+   "detection": {
+    "score": 0.189,
+    "label": "a flask",
+    "box": {
+     "x": 0.2941,
+     "y": 0.1811,
+     "w": 0.4031,
+     "h": 0.7484
+    },
+    "aspect": 0.7356
+   }
+  },
+  {
+   "id": "aic-119656",
+   "source": "Art Institute of Chicago",
+   "title": "Casting Bottle",
+   "artist": "Northern European",
+   "year": 1850,
+   "dateDisplay": "probably late 19th century",
+   "medium": "Gold, rock crystal, enamels, rubies, emeralds, and pearls",
+   "classification": "jewelry",
+   "image": "https://www.artic.edu/iiif/2/ee689961-82c3-b0c7-233d-4663505da763/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/ee689961-82c3-b0c7-233d-4663505da763",
+   "width": 1822,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/119656",
+   "kind": "object",
+   "detection": {
+    "score": 0.101,
+    "label": "a flask",
+    "box": {
+     "x": 0.1897,
+     "y": 0.1615,
+     "w": 0.627,
+     "h": 0.6641
+    },
+    "aspect": 0.8099
+   }
+  },
+  {
+   "id": "aic-50679",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "West Willington Glassworks (American, 1814–1872)",
+   "year": 1850,
+   "dateDisplay": "c. 1850",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/d386fe02-fc84-51de-7825-db8220a2907d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/d386fe02-fc84-51de-7825-db8220a2907d",
+   "width": 1510,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/50679",
+   "kind": "object",
+   "detection": {
+    "score": 0.594,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2388,
+     "y": 0.1497,
+     "w": 0.5146,
+     "h": 0.724
+    },
+    "aspect": 0.6706
+   }
+  },
+  {
+   "id": "aic-50651",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "Spring Garden Glass Works",
+   "year": 1850,
+   "dateDisplay": "1850–59",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/c35df6af-12e6-fa9f-7188-4ca8ebcf2031/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c35df6af-12e6-fa9f-7188-4ca8ebcf2031",
+   "width": 1568,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/50651",
+   "kind": "object",
+   "detection": {
+    "score": 0.383,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2505,
+     "y": 0.1328,
+     "w": 0.5047,
+     "h": 0.724
+    },
+    "aspect": 0.6966
+   }
+  },
+  {
+   "id": "aic-50667",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "Baltimore Glass Works",
+   "year": 1850,
+   "dateDisplay": "c. 1850",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/f2cc6372-5803-ff1e-bf63-af143d3e0950/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/f2cc6372-5803-ff1e-bf63-af143d3e0950",
+   "width": 1568,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/50667",
+   "kind": "object",
+   "detection": {
+    "score": 0.637,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2505,
+     "y": 0.1602,
+     "w": 0.4897,
+     "h": 0.6888
+    },
+    "aspect": 0.6966
+   }
+  },
+  {
+   "id": "aic-72758",
+   "source": "Art Institute of Chicago",
+   "title": "Pickle jar",
+   "artist": "Possibly Bulltown Glass Works",
+   "year": 1850,
+   "dateDisplay": "1850–70",
+   "medium": "Mold-blown glass",
+   "classification": "bottle",
+   "image": "https://www.artic.edu/iiif/2/ae05a7b5-4f9b-1d25-26ce-fef135731d3a/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/ae05a7b5-4f9b-1d25-26ce-fef135731d3a",
+   "width": 1464,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72758",
+   "kind": "object",
+   "detection": {
+    "score": 0.291,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.252,
+     "y": 0.1289,
+     "w": 0.484,
+     "h": 0.737
+    },
+    "aspect": 0.651
+   }
+  },
+  {
+   "id": "met-613",
+   "source": "The Met",
+   "title": "Bottle",
+   "artist": "Unknown maker",
+   "year": 1850,
+   "dateDisplay": "1850–1900",
+   "medium": "Pressed opaque white glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP244565.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/613",
+   "kind": "object",
+   "detection": {
+    "score": 0.39,
+    "label": "a flask",
+    "box": {
+     "x": 0.2756,
+     "y": 0.1699,
+     "w": 0.438,
+     "h": 0.6426
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "aic-87906",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Eight Foreign Figures Bearing Tribute",
+   "artist": "China",
+   "year": 1851,
+   "dateDisplay": "Qing dynasty (1644–1911), Xianfeng reign mark and period (1851–1861)",
+   "medium": "Porcelain painted in underglaze cobalt blue and overglaze enamels",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/a798207a-d131-0c87-119f-765b590d5f37/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a798207a-d131-0c87-119f-765b590d5f37",
+   "width": 1584,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/87906",
+   "kind": "object",
+   "detection": {
+    "score": 0.472,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3179,
+     "y": 0.1641,
+     "w": 0.3678,
+     "h": 0.6667
+    },
+    "aspect": 0.7044
+   }
+  },
+  {
+   "id": "met-3692",
+   "source": "The Met",
+   "title": "Figured bottle",
+   "artist": "Kensington Vial and Bottle Works of Sheets and Duffy",
+   "year": 1853,
+   "dateDisplay": "ca. 1853",
+   "medium": "Free-blown molded glass",
+   "classification": "Bottle",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP206712.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/3692",
+   "kind": "object",
+   "detection": {
+    "score": 0.671,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2286,
+     "y": 0.1522,
+     "w": 0.5449,
+     "h": 0.766
+    },
+    "aspect": 0.75
+   }
+  },
+  {
+   "id": "aic-131407",
+   "source": "Art Institute of Chicago",
+   "title": "Wine, Cheese, and Fruit",
+   "artist": "John F. Francis",
+   "year": 1857,
+   "dateDisplay": "1857",
+   "medium": "Oil on canvas",
+   "classification": "painting",
+   "image": "https://www.artic.edu/iiif/2/a2f4085a-6715-212a-c5fa-aa88a4692df0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/a2f4085a-6715-212a-c5fa-aa88a4692df0",
+   "width": 5820,
+   "height": 4815,
+   "url": "https://www.artic.edu/artworks/131407",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.616,
+    "label": "a painting of a bottle",
+    "box": {
+     "x": 0.2565,
+     "y": 0.3354,
+     "w": 0.1003,
+     "h": 0.4299
+    },
+    "aspect": 1.2094
+   }
+  },
+  {
+   "id": "cma-150043",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life with Herring, Bread, and Cheese",
+   "artist": "Alexandre-Gabriel Decamps",
+   "year": 1858,
+   "dateDisplay": "1858",
+   "medium": "oil on canvas",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1980.254.2/1980.254.2_web.jpg",
+   "iiif": null,
+   "width": 531,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1980.254.2",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.225,
+    "label": "a flask",
+    "box": {
+     "x": 0.0066,
+     "y": 0.2995,
+     "w": 0.3414,
+     "h": 0.418
+    },
+    "aspect": 0.5951
+   }
+  },
+  {
+   "id": "cma-150042",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life with Pipe and Matches",
+   "artist": "Alexandre-Gabriel Decamps",
+   "year": 1858,
+   "dateDisplay": "1858",
+   "medium": "oil on fabric",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1980.254.1/1980.254.1_web.jpg",
+   "iiif": null,
+   "width": 526,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1980.254.1",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.205,
+    "label": "a flask",
+    "box": {
+     "x": 0.3473,
+     "y": 0.0495,
+     "w": 0.365,
+     "h": 0.7773
+    },
+    "aspect": 0.5885
+   }
+  },
+  {
+   "id": "aic-19178",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "Alexander Chambers (American, 1819–1875) and/or David H. Chambers (American, 1822–1862)",
+   "year": 1860,
+   "dateDisplay": "1860–c. 1884",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/c4ddce73-fb9f-29d8-3027-628d1f6483fa/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/c4ddce73-fb9f-29d8-3027-628d1f6483fa",
+   "width": 1546,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/19178",
+   "kind": "object",
+   "detection": {
+    "score": 0.552,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2235,
+     "y": 0.1576,
+     "w": 0.5492,
+     "h": 0.7057
+    },
+    "aspect": 0.6875
+   }
+  },
+  {
+   "id": "aic-72769",
+   "source": "Art Institute of Chicago",
+   "title": "Flask",
+   "artist": "New London Glassworks",
+   "year": 1860,
+   "dateDisplay": "1860–66",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/0ec2db72-c227-68c6-64a2-52cf3548d757/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/0ec2db72-c227-68c6-64a2-52cf3548d757",
+   "width": 1459,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72769",
+   "kind": "object",
+   "detection": {
+    "score": 0.589,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2129,
+     "y": 0.1263,
+     "w": 0.5683,
+     "h": 0.7383
+    },
+    "aspect": 0.6484
+   }
+  },
+  {
+   "id": "aic-17743",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with the Immortal Magu Carrying a Basket of Flowers",
+   "artist": "Japan",
+   "year": 1860,
+   "dateDisplay": "c. 1880",
+   "medium": "Ivory with painted decoration in reserve",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/28250a6a-414e-d38f-e043-82f47c5971c0/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/28250a6a-414e-d38f-e043-82f47c5971c0",
+   "width": 1477,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/17743",
+   "kind": "object",
+   "detection": {
+    "score": 0.354,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2143,
+     "y": 0.1237,
+     "w": 0.5675,
+     "h": 0.7279
+    },
+    "aspect": 0.6563
+   }
+  },
+  {
+   "id": "aic-27170",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life",
+   "artist": "Eugène Carrière (French, 1849–1906)",
+   "year": 1870,
+   "dateDisplay": "c. 1875",
+   "medium": "Oil on canvas",
+   "classification": "oil on canvas",
+   "image": "https://www.artic.edu/iiif/2/19967481-f358-3d6d-781e-9aa9187d6007/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/19967481-f358-3d6d-781e-9aa9187d6007",
+   "width": 2766,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/27170",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.392,
+    "label": "a flask",
+    "box": {
+     "x": 0.1823,
+     "y": 0.16,
+     "w": 0.6042,
+     "h": 0.8192
+    },
+    "aspect": 1.2288
+   }
+  },
+  {
+   "id": "met-437513",
+   "source": "The Met",
+   "title": "Still Life with Ham",
+   "artist": "Philippe Rousseau",
+   "year": 1870,
+   "dateDisplay": "1870s",
+   "medium": "Oil on canvas",
+   "classification": "Paintings",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DT2130.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/437513",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.616,
+    "label": "a painting of a bottle",
+    "box": {
+     "x": 0.6511,
+     "y": 0.3015,
+     "w": 0.1402,
+     "h": 0.4096
+    },
+    "aspect": 1.2453
+   }
+  },
+  {
+   "id": "aic-75507",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life: Corner of a Table",
+   "artist": "Henri Fantin-Latour (French, 1836–1904)",
+   "year": 1873,
+   "dateDisplay": "1873",
+   "medium": "Oil on canvas",
+   "classification": "oil on canvas",
+   "image": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab",
+   "width": 2940,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/75507",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.19,
+    "label": "a flask",
+    "box": {
+     "x": 0.651,
+     "y": 0.2245,
+     "w": 0.1081,
+     "h": 0.2415
+    },
+    "aspect": 1.3061
+   }
+  },
+  {
+   "id": "cma-173658",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life with Fruit",
+   "artist": "Emilie Preyer",
+   "year": 1873,
+   "dateDisplay": "1873",
+   "medium": "oil on fabric",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1915.723/1915.723_web.jpg",
+   "iiif": null,
+   "width": 1204,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1915.723",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.212,
+    "label": "a flask",
+    "box": {
+     "x": 0.3125,
+     "y": 0.1211,
+     "w": 0.319,
+     "h": 0.5982
+    },
+    "aspect": 1.3474
+   }
+  },
+  {
+   "id": "met-239490",
+   "source": "The Met",
+   "title": "Charger with still life",
+   "artist": "François Laurin",
+   "year": 1875,
+   "dateDisplay": "ca. 1880",
+   "medium": "Earthenware",
+   "classification": "Ceramics-Pottery",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP-1725-009.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/239490",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.273,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.485,
+     "y": 0.2511,
+     "w": 0.1083,
+     "h": 0.32
+    },
+    "aspect": 1.3333
+   }
+  },
+  {
+   "id": "cma-123992",
+   "source": "Cleveland Museum of Art",
+   "title": "Bottle",
+   "artist": "Europe",
+   "year": 1875,
+   "dateDisplay": "c. 1900",
+   "medium": "glass with enameled and gilded decoration",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.488/1944.488_web.jpg",
+   "iiif": null,
+   "width": 668,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1944.488",
+   "kind": "object",
+   "detection": {
+    "score": 0.17,
+    "label": "a flask",
+    "box": {
+     "x": 0.2404,
+     "y": 0.2305,
+     "w": 0.5366,
+     "h": 0.6849
+    },
+    "aspect": 0.7474
+   }
+  },
+  {
+   "id": "aic-153797",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life: Wood Tankard and Metal Pitcher",
+   "artist": "Paul Gauguin (French, 1848–1903)",
+   "year": 1880,
+   "dateDisplay": "1880",
+   "medium": "Oil on linen canvas",
+   "classification": "oil on canvas",
+   "image": "https://www.artic.edu/iiif/2/9964135a-b3df-8af6-5af9-9e6eac7a041d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/9964135a-b3df-8af6-5af9-9e6eac7a041d",
+   "width": 2701,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/153797",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.309,
+    "label": "a flask",
+    "box": {
+     "x": 0.6849,
+     "y": 0.4984,
+     "w": 0.1523,
+     "h": 0.3719
+    },
+    "aspect": 1.2
+   }
+  },
+  {
+   "id": "met-10996",
+   "source": "The Met",
+   "title": "Still Life",
+   "artist": "William Michael Harnett",
+   "year": 1888,
+   "dateDisplay": "1888",
+   "medium": "Oil on canvas",
+   "classification": "Painting",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/ap67.155.1.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/10996",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.324,
+    "label": "a flask",
+    "box": {
+     "x": 0.5767,
+     "y": 0.1066,
+     "w": 0.1733,
+     "h": 0.4125
+    },
+    "aspect": 1.2072
+   }
+  },
+  {
+   "id": "aic-72767",
+   "source": "Art Institute of Chicago",
+   "title": "Bottle or Flask",
+   "artist": "Artist unknown (American, 19th century)",
+   "year": 1890,
+   "dateDisplay": "c. 1890",
+   "medium": "Glass",
+   "classification": "flask (bottle)",
+   "image": "https://www.artic.edu/iiif/2/76b9fecd-0ca0-a1dd-c06b-e01474c8e08b/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/76b9fecd-0ca0-a1dd-c06b-e01474c8e08b",
+   "width": 1895,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/72767",
+   "kind": "object",
+   "detection": {
+    "score": 0.338,
+    "label": "a flask",
+    "box": {
+     "x": 0.2117,
+     "y": 0.2174,
+     "w": 0.5719,
+     "h": 0.5938
+    },
+    "aspect": 0.8424
+   }
+  },
+  {
+   "id": "aic-44065",
+   "source": "Art Institute of Chicago",
+   "title": "Just Dessert",
+   "artist": "William Michael Harnett (American, born Ireland, 1848–1892)",
+   "year": 1891,
+   "dateDisplay": "1891",
+   "medium": "Oil on canvas",
+   "classification": "painting",
+   "image": "https://www.artic.edu/iiif/2/e49ad195-1f62-2fd4-f4df-61f0f0f4951f/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/e49ad195-1f62-2fd4-f4df-61f0f0f4951f",
+   "width": 5146,
+   "height": 4315,
+   "url": "https://www.artic.edu/artworks/44065",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.329,
+    "label": "a flask",
+    "box": {
+     "x": 0.1159,
+     "y": 0.2081,
+     "w": 0.1875,
+     "h": 0.5031
+    },
+    "aspect": 1.1925
+   }
+  },
+  {
+   "id": "cma-129165",
+   "source": "Cleveland Museum of Art",
+   "title": "The Cook",
+   "artist": "Édouard Vuillard",
+   "year": 1899,
+   "dateDisplay": "1899",
+   "medium": "color lithograph",
+   "classification": "Print",
+   "image": "https://openaccess-cdn.clevelandart.org/1951.65.12/1951.65.12_web.jpg",
+   "iiif": null,
+   "width": 672,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1951.65.12",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.162,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.1782,
+     "y": 0.2904,
+     "w": 0.0571,
+     "h": 0.125
+    },
+    "aspect": 0.7526
+   }
+  },
+  {
+   "id": "cma-142655",
+   "source": "Cleveland Museum of Art",
+   "title": "Perfume Bottle",
+   "artist": "Tiffany Studios",
+   "year": 1905,
+   "dateDisplay": "c. 1905–10",
+   "medium": "Favrile glass with gilt metal cover",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1966.379/1966.379_web.jpg",
+   "iiif": null,
+   "width": 531,
+   "height": 900,
+   "url": "https://clevelandart.org/art/1966.379",
+   "kind": "object",
+   "detection": {
+    "score": 0.657,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.3091,
+     "y": 0.1042,
+     "w": 0.3598,
+     "h": 0.8581
+    },
+    "aspect": 0.5898
+   }
+  },
+  {
+   "id": "cma-150519",
+   "source": "Cleveland Museum of Art",
+   "title": "Perfume Bottle",
+   "artist": "Tiffany Studios",
+   "year": 1905,
+   "dateDisplay": "c. 1905–10",
+   "medium": "favrile glass, gilt metal cover",
+   "classification": "Glass",
+   "image": "https://openaccess-cdn.clevelandart.org/1981.73/1981.73_web.jpg",
+   "iiif": null,
+   "width": 661,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1981.73",
+   "kind": "object",
+   "detection": {
+    "score": 0.436,
+    "label": "a photo of a bottle",
+    "box": {
+     "x": 0.2993,
+     "y": 0.1029,
+     "w": 0.3451,
+     "h": 0.8555
+    },
+    "aspect": 0.7396
+   }
+  },
+  {
+   "id": "aic-88110",
+   "source": "Art Institute of Chicago",
+   "title": "Snuff Bottle with Bug-Eyed Long-Tailed Fish and Fronds",
+   "artist": "Ye Zhongsan (Chinese, 1875-1945)",
+   "year": 1909,
+   "dateDisplay": "Qing dynasty (1644–1911), dated 1909",
+   "medium": "Banded agate with inside-painted decoration",
+   "classification": "snuff bottle",
+   "image": "https://www.artic.edu/iiif/2/2cfedc03-389b-46da-fc53-9be9088a1d5d/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/2cfedc03-389b-46da-fc53-9be9088a1d5d",
+   "width": 1672,
+   "height": 2250,
+   "url": "https://www.artic.edu/artworks/88110",
+   "kind": "object",
+   "detection": {
+    "score": 0.156,
+    "label": "a flask",
+    "box": {
+     "x": 0.2294,
+     "y": 0.2917,
+     "w": 0.5429,
+     "h": 0.5534
+    },
+    "aspect": 0.7435
+   }
+  },
+  {
+   "id": "cma-93239",
+   "source": "Cleveland Museum of Art",
+   "title": "Still Life",
+   "artist": "Preston Dickinson",
+   "year": 1919,
+   "dateDisplay": "c. 1924",
+   "medium": "oil on canvas",
+   "classification": "Painting",
+   "image": "https://openaccess-cdn.clevelandart.org/1926.1664/1926.1664_web.jpg",
+   "iiif": null,
+   "width": 1121,
+   "height": 893,
+   "url": "https://clevelandart.org/art/1926.1664",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.536,
+    "label": "a painting of a bottle",
+    "box": {
+     "x": 0.1523,
+     "y": 0.0735,
+     "w": 0.138,
+     "h": 0.7827
+    },
+    "aspect": 1.2549
+   }
+  },
+  {
+   "id": "aic-65940",
+   "source": "Art Institute of Chicago",
+   "title": "Still Life No. 3",
+   "artist": "Marsden Hartley (American, 1877–1943)",
+   "year": 1923,
+   "dateDisplay": "1923",
+   "medium": "Oil on canvas",
+   "classification": "painting",
+   "image": "https://www.artic.edu/iiif/2/77b96ea2-dbe8-49a1-6a50-507c477fa456/full/843,/0/default.jpg",
+   "iiif": "https://www.artic.edu/iiif/2/77b96ea2-dbe8-49a1-6a50-507c477fa456",
+   "width": 10523,
+   "height": 5750,
+   "url": "https://www.artic.edu/artworks/65940",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.156,
+    "label": "a flask",
+    "box": {
+     "x": 0.4518,
+     "y": 0.0381,
+     "w": 0.2487,
+     "h": 0.5976
+    },
+    "aspect": 1.8286
+   }
+  }
+ ]
+}

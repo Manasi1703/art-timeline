@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3eee4" />
+  <title>Time Lens — your object, through art history</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- 1. Intro -->
+    <section class="screen screen--intro is-active" data-screen="intro" aria-labelledby="intro-title">
+      <p class="eyebrow">Time Lens · prototype</p>
+      <h1 id="intro-title" class="display">Point at an object.<br /><em>See it through time.</em></h1>
+      <p class="lede">Take a photo of something near you. We find it hiding in artworks and museum collections, from ancient flasks to Dutch still lifes.</p>
+      <div class="intro-actions">
+        <label class="btn btn--primary">
+          <input id="file-input" type="file" accept="image/*" capture="environment" hidden />
+          <span>Take a photo</span>
+        </label>
+        <button class="btn btn--ghost" id="sample-btn" type="button">Try the sample bottle</button>
+      </div>
+      <p class="fineprint">Images and data come from the open-access APIs of The Met, the Art Institute of Chicago and the Cleveland Museum of Art. Public-domain works only.</p>
+    </section>
+
+    <!-- 2. Photo + tap to choose object -->
+    <section class="screen screen--photo" data-screen="photo" aria-label="Choose the object">
+      <header class="bar">
+        <button class="icon-btn" data-back="intro" aria-label="Back">←</button>
+        <p class="bar__title" id="photo-hint">Looking at your photo…</p>
+      </header>
+      <div class="photo-stage" id="photo-stage">
+        <img id="photo" alt="Your photo" />
+        <div class="boxes" id="boxes"></div>
+      </div>
+    </section>
+
+    <!-- 3. Verify sheet -->
+    <div class="sheet" id="verify" role="dialog" aria-modal="true" aria-labelledby="verify-title" hidden>
+      <div class="sheet__panel">
+        <div class="verify-crop" id="verify-crop"></div>
+        <h2 class="sheet__title" id="verify-title">Is this a <em id="verify-guess">bottle</em>?</h2>
+        <p class="sheet__sub" id="verify-sub">Pick the closest match.</p>
+        <div class="chips" id="verify-chips"></div>
+        <p class="sheet__note" id="verify-note" hidden></p>
+        <button class="btn btn--primary btn--block" id="verify-go" type="button">Yes, show me through time</button>
+        <button class="btn btn--text btn--block" id="verify-cancel" type="button">Choose a different object</button>
+      </div>
+    </div>
+
+    <!-- 4. Timeline -->
+    <section class="screen screen--time" data-screen="time" aria-label="Object through time">
+      <header class="bar">
+        <button class="icon-btn" data-back="photo" aria-label="Back">←</button>
+        <p class="bar__title"><span id="time-label">Bottle</span> through time</p>
+        <img class="bar__you" id="you-thumb" alt="Your object" />
+      </header>
+
+      <div class="filters" role="tablist" aria-label="Filter">
+        <button class="filter is-on" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter" data-filter="object" role="tab" aria-selected="false">Real objects</button>
+        <button class="filter" data-filter="depicted" role="tab" aria-selected="false">In artworks</button>
+      </div>
+
+      <div class="stage">
+        <p class="stage__year" id="stage-year" aria-live="polite">1650</p>
+        <button class="cutout" id="stage-cutout" type="button" aria-label="Open full artwork"></button>
+        <div class="stage__meta">
+          <p class="stage__title" id="stage-title"></p>
+          <p class="stage__by" id="stage-by"></p>
+          <p class="stage__tag" id="stage-tag"></p>
+        </div>
+        <button class="btn btn--ghost btn--small" id="stage-open" type="button">See full artwork</button>
+      </div>
+
+      <div class="scrubber">
+        <div class="strip" id="strip" aria-hidden="true"></div>
+        <input type="range" id="slider" min="0" max="0" value="0" step="1" aria-label="Year" />
+        <div class="scale" id="scale" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 5. Artwork detail -->
+    <div class="sheet sheet--full" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+      <div class="sheet__panel detail">
+        <button class="icon-btn detail__close" id="detail-close" aria-label="Close">✕</button>
+        <figure class="detail__fig">
+          <div class="detail__imgwrap">
+            <img id="detail-img" alt="" referrerpolicy="no-referrer" />
+            <span class="detail__box" id="detail-box"></span>
+          </div>
+        </figure>
+        <p class="eyebrow" id="detail-date"></p>
+        <h2 class="detail__title" id="detail-title"></h2>
+        <p class="detail__by" id="detail-by"></p>
+        <dl class="detail__facts">
+          <div><dt>Medium</dt><dd id="detail-medium"></dd></div>
+          <div><dt>Type</dt><dd id="detail-type"></dd></div>
+          <div><dt>Collection</dt><dd id="detail-source"></dd></div>
+          <div><dt>Match</dt><dd id="detail-score"></dd></div>
+        </dl>
+        <a class="btn btn--primary btn--block" id="detail-link" target="_blank" rel="noopener noreferrer">Read more at the museum ↗</a>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js" defer></script>
+  <script src="app.js?v=4" type="module"></script>
+</body>
+</html>
