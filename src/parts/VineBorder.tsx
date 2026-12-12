@@ -156,7 +156,7 @@ function CornerVines({ corner }: { corner: Corner }) {
 
 export function VineBorder({ className }: { className?: string }) {
   return (
-    <div aria-hidden className={cx('pointer-events-none absolute inset-0 overflow-hidden opacity-50 lg:opacity-100', className)}>
+    <div aria-hidden className={cx('pointer-events-none absolute inset-0 overflow-hidden [contain:strict] opacity-50 lg:opacity-100', className)}>
       {CORNERS.map((c) => <CornerVines key={c.id} corner={c} />)}
     </div>
   );

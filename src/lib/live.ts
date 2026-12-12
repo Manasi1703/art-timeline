@@ -159,6 +159,8 @@ export interface LiveOptions {
   skip?: ReadonlySet<string>;
   /** Most candidates taken from each museum. */
   perSource?: number;
+  /** Check paintings with CLIP (heavy on phones). Off: only titled object photos. */
+  paintings?: boolean;
 }
 
 /**
@@ -173,7 +175,7 @@ export async function liveSearch(
   onItem: (item: Artwork) => void,
   onProgress: (p: LiveProgress) => void,
   signal: AbortSignal,
-  { skip = new Set(), perSource = 15 }: LiveOptions = {},
+  { skip = new Set(), perSource = 15, paintings = true }: LiveOptions = {},
 ): Promise<void> {
   const words = new RegExp(`\\b${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i');
   const seen = new Set<string>(skip);
@@ -185,7 +187,7 @@ export async function liveSearch(
   report();
 
   // Start the CLIP model download now, in parallel with the museum requests.
-  warmVision().catch(() => null);
+  if (paintings) warmVision().catch(() => null);
 
   const check = (c: Candidate) => async () => {
     if (signal.aborted) return;
@@ -207,7 +209,7 @@ export async function liveSearch(
       (c) =>
         Number.isFinite(c.year) &&
         !seen.has(c.id) &&
-        (c.kind === 'depicted' || words.test(`${c.title} ${c.classification}`)),
+        (c.kind === 'depicted' ? paintings : words.test(`${c.title} ${c.classification}`)),
     );
     const picked = spreadAcrossTime(fresh, perSource);
     picked.forEach((c) => {

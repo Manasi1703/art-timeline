@@ -35,6 +35,17 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
   );
   const scale = useMemo(() => buildYearScale(shown), [shown]);
   const ticks = useMemo(() => yearTicks(scale), [scale]);
+  const marks = useMemo(
+    () =>
+      shown.map((it) => (
+        <span
+          key={it.id}
+          className={cx('absolute bottom-0 h-2/5 w-px -translate-x-1/2 opacity-40', it.kind === 'depicted' ? 'bg-chart-1' : 'bg-text-tertiary')}
+          style={{ left: `${(scale.toPos(it.year) / STEPS) * 100}%` }}
+        />
+      )),
+    [shown, scale],
+  );
 
   const currentYear = Math.min(Math.max(year ?? scale.minYear, scale.minYear), scale.maxYear);
   const index = shown.length ? scale.itemAt(currentYear) : -1;
@@ -166,19 +177,16 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="small" iconOnly leadingIcon={RiArrowLeftSLine} aria-label="Previous artwork" onClick={() => step(-1)} disabled={index <= 0} />
           <div className="relative flex-1">
-            {/* One mark per artwork, at its true place on the time axis. */}
+            {/* One mark per artwork, at its true place on the time axis. The strip is memoised so
+                dragging the slider only moves the single highlighted mark, not hundreds of ticks. */}
             <div className="pointer-events-none absolute inset-x-0 -top-7 h-6" aria-hidden>
-              {shown.map((it, i) => (
+              {marks}
+              {current && (
                 <span
-                  key={it.id}
-                  className={cx(
-                    'absolute bottom-0 w-px -translate-x-1/2 transition-all duration-200',
-                    it.kind === 'depicted' ? 'bg-chart-1' : 'bg-text-tertiary',
-                    i === index ? 'h-full w-0.5 opacity-100' : 'h-2/5 opacity-40',
-                  )}
-                  style={{ left: `${(scale.toPos(it.year) / STEPS) * 100}%` }}
+                  className={cx('absolute bottom-0 h-full w-0.5 -translate-x-1/2', current.kind === 'depicted' ? 'bg-chart-1' : 'bg-text-tertiary')}
+                  style={{ left: `${(scale.toPos(current.year) / STEPS) * 100}%` }}
                 />
-              ))}
+              )}
             </div>
             <Slider
               thumbLabel="Year"

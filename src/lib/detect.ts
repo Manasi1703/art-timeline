@@ -16,12 +16,34 @@ declare global {
 
 let modelPromise: Promise<CocoModel> | null = null;
 
-/** COCO-SSD is loaded from a CDN script tag; wait for it, then load the small model once. */
+// TensorFlow.js and COCO-SSD are ~1.5 MB of script. Loading them on every visit froze phones
+// for about a second, so they load only when a photo is about to be used.
+const SCRIPTS = [
+  'https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js',
+  'https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js',
+];
+
+function loadScript(src: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const el = document.createElement('script');
+    el.src = src;
+    el.async = true;
+    el.onload = () => resolve();
+    el.onerror = () => reject(new Error(`Could not load ${src}`));
+    document.head.appendChild(el);
+  });
+}
+
+/** Loads the scripts in order, then the small COCO-SSD model, once. Safe to call early to warm up. */
 export function loadModel(): Promise<CocoModel> {
   modelPromise ??= (async () => {
-    while (!window.cocoSsd) await new Promise((r) => setTimeout(r, 100));
+    for (const src of SCRIPTS) await loadScript(src);
+    if (!window.cocoSsd) throw new Error('COCO-SSD did not initialise');
     return window.cocoSsd.load({ base: 'lite_mobilenet_v2' });
-  })();
+  })().catch((err: unknown) => {
+    modelPromise = null; // let a later attempt retry
+    throw err;
+  });
   return modelPromise;
 }
 

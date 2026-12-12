@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Toaster, toast } from '@/components/base/toast/toast';
-import { cropToDataUrl, loadModel } from '@/src/lib/detect';
+import { cropToDataUrl } from '@/src/lib/detect';
+import { DESKTOP } from '@/src/lib/useMediaQuery';
 import { VineBorder } from '@/src/parts/VineBorder';
 import { liveSearch, type LiveProgress } from '@/src/lib/live';
 import { loadIndex, loadIndexList, type IndexEntry } from '@/src/lib/timeline';
@@ -15,7 +16,6 @@ import type { Artwork, PhotoDetection } from '@/src/types';
 
 type Screen = 'intro' | 'photo' | 'time';
 
-loadModel(); // warm the in-browser box detector while the user reads the intro
 
 /** CLIP's top guesses, with the box detector's label kept as a fallback option. */
 function mergeGuesses(clip: Guess[], coco: PhotoDetection): Guess[] {
@@ -77,30 +77,46 @@ export function App() {
     // and live finds are merged in on top (ids already shown are skipped).
     const controller = new AbortController();
     liveAbort.current = controller;
-    const addItem = (item: Artwork) =>
-      setItems((prev) => [...(prev ?? []), item].sort((a, b) => a.year - b.year));
-    const runLive = (skip: ReadonlySet<string>) =>
-      liveSearch(choice, addItem, setLive, controller.signal, { skip }).catch((err: unknown) => {
-        console.error('[time-lens] live search failed', err);
-        toast.error('Live search failed', { description: 'Check your connection and try again.' });
-      });
+    // Live finds arrive one by one; add them in batches so the timeline re-sorts and redraws
+    // a few times rather than once per artwork (that redraw is what made phones lag).
+    const pending: Artwork[] = [];
+    let flushTimer: number | undefined;
+    const flush = () => {
+      flushTimer = undefined;
+      if (controller.signal.aborted || !pending.length) return;
+      const batch = pending.splice(0);
+      setItems((prev) => [...(prev ?? []), ...batch].sort((a, b) => a.year - b.year));
+    };
+    const addItem = (item: Artwork) => {
+      pending.push(item);
+      flushTimer ??= window.setTimeout(flush, 600);
+    };
+    // Checking paintings runs CLIP on the device. Phones skip it when precomputed results exist.
+    const runLive = (skip: ReadonlySet<string>, paintings: boolean) =>
+      liveSearch(choice, addItem, setLive, controller.signal, { skip, paintings })
+        .then(flush)
+        .catch((err: unknown) => {
+          console.error('[time-lens] live search failed', err);
+          toast.error('Live search failed', { description: 'Check your connection and try again.' });
+        });
+    const roomy = window.matchMedia(DESKTOP).matches;
 
     if (!indexed.has(choice)) {
       setItems([]);
-      runLive(new Set());
+      runLive(new Set(), true);
       return;
     }
     loadIndex(choice)
       .then((list) => {
         if (controller.signal.aborted) return;
         setItems(list);
-        runLive(new Set(list.map((it) => it.id)));
+        runLive(new Set(list.map((it) => it.id)), roomy);
       })
       .catch((err: unknown) => {
         console.error('[time-lens] index load failed', err);
         setItems([]);
         toast.error('Could not load the museum index');
-        runLive(new Set());
+        runLive(new Set(), true);
       });
   };
 

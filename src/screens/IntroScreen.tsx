@@ -1,3 +1,4 @@
+import { loadModel } from '@/src/lib/detect';
 import { RiArrowRightUpLine, RiCameraLine, RiImageLine } from '@remixicon/react';
 import { useRef } from 'react';
 import { Button } from '@/components/base/buttons/button';
@@ -20,6 +21,10 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
   const desktop = useMediaQuery(DESKTOP);
   const cameraRef = useRef<HTMLInputElement>(null);
   const libraryRef = useRef<HTMLInputElement>(null);
+  // Start loading the photo detector while the person picks a photo.
+  const warm = () => void loadModel().catch(() => undefined);
+  const openCamera = () => { warm(); cameraRef.current?.click(); };
+  const openLibrary = () => { warm(); libraryRef.current?.click(); };
   const takeFile = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) onPhoto(URL.createObjectURL(file));
@@ -42,7 +47,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
             and painted it.
           </p>
         </header>
-        <PhotoActions className="hidden lg:flex" onCamera={() => cameraRef.current?.click()} onLibrary={() => libraryRef.current?.click()} />
+        <PhotoActions className="hidden lg:flex" onCamera={openCamera} onLibrary={openLibrary} />
         </div>
 
         <div className="flex flex-col gap-3">
@@ -94,7 +99,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
       <input ref={cameraRef} type="file" accept="image/*" capture="environment" hidden onChange={takeFile} />
       <input ref={libraryRef} type="file" accept="image/*" hidden onChange={takeFile} />
       <footer className="border-t border-separator-border p-4 pb-6 lg:hidden">
-        <PhotoActions onCamera={() => cameraRef.current?.click()} onLibrary={() => libraryRef.current?.click()} centered />
+        <PhotoActions onCamera={openCamera} onLibrary={openLibrary} centered />
       </footer>
     </section>
   );
