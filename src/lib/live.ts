@@ -96,7 +96,7 @@ async function fromWikidata(label: string): Promise<Candidate[]> {
       id: `wd-${b.w.value.split('/').pop()}`, source: b.collLabel?.value ? `${b.collLabel.value} (via Wikidata)` : 'Wikimedia Commons',
       title: b.wLabel?.value || 'Untitled', artist: b.creatorLabel?.value || 'Unknown artist', year, dateDisplay: String(year),
       medium: '', classification: 'painting', kind: 'depicted' as ArtworkKind,
-      image: `${b.img.value.replace('http://', 'https://')}?width=800`, url: b.w.value.replace('http://', 'https://'),
+      image: `${b.img.value.replace('http://', 'https://')}?width=960`, url: b.w.value.replace('http://', 'https://'),
     }));
 }
 /* eslint-enable @typescript-eslint/no-explicit-any */

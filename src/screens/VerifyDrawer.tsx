@@ -6,6 +6,7 @@ import { Input } from '@/components/base/input/input';
 import { Notification } from '@/components/base/notification/notification';
 import { Spinner } from '@/components/base/spinner/spinner';
 import { Tag, TagGroup } from '@/components/base/tag-group/tag-group';
+import { DESKTOP, useMediaQuery } from '@/src/lib/useMediaQuery';
 
 export interface Guess {
   label: string;
@@ -31,6 +32,7 @@ export function VerifyDrawer({ isOpen, guesses, thumbUrl, indexed, onClose, onCo
     setCustom('');
   }, [top, isOpen]);
 
+  const desktop = useMediaQuery(DESKTOP);
   const picked = custom.trim().toLowerCase() || choice;
   const isIndexed = picked !== null && indexed.has(picked);
   const title = guesses === null ? 'Looking closer…' : top ? `Is this a ${top}?` : 'What is this?';
@@ -42,7 +44,7 @@ export function VerifyDrawer({ isOpen, guesses, thumbUrl, indexed, onClose, onCo
         : 'Type what it is.';
 
   return (
-    <Drawer placement="bottom" isOpen={isOpen} onOpenChange={(open) => !open && onClose()}>
+    <Drawer placement={desktop ? 'end' : 'bottom'} isOpen={isOpen} onOpenChange={(open) => !open && onClose()}>
       {({ close }) => (
         <>
           <DrawerHeader title={title} description={description} />

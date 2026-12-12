@@ -1,4 +1,4 @@
-import type { Artwork, Box } from '@/src/types';
+import type { Artwork, Box, CutoutItem } from '@/src/types';
 
 export interface IndexEntry {
   label: string;
@@ -6,6 +6,7 @@ export interface IndexEntry {
   depicted: number;
   yearMin: number;
   yearMax: number;
+  preview?: CutoutItem;
 }
 
 /** Objects precomputed by scripts/build-all.mjs. Anything else goes through live search. */

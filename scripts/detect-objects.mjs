@@ -34,7 +34,9 @@ async function loadJson(url, fallback) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function loadImage(url) {
+async function loadImage(rawUrl) {
+  // Wikimedia only serves standard thumbnail widths from cache; others render on demand and get throttled.
+  const url = rawUrl.replace(/([?&]width=)\d+/, '$1960');
   // Wikimedia throttles bursts (HTTP 429): pace those requests and back off on 429.
   const isCommons = url.includes('wikimedia.org');
   let res;

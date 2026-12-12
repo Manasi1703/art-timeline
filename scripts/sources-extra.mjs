@@ -48,7 +48,7 @@ export async function fromWikidata(qid = 'Q80228') {
       OPTIONAL { ?w wdt:P195 ?coll }
       OPTIONAL { ?w wdt:P31 ?type }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
-    } LIMIT 400`;
+    } LIMIT 80`;
   const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`;
   const json = await getJson(url, { ...UA, Accept: 'application/sparql-results+json' });
   const seen = new Set();
@@ -65,7 +65,7 @@ export async function fromWikidata(qid = 'Q80228') {
       dateDisplay: String(b.year),
       medium: '',
       classification: b.typeLabel?.value || 'painting',
-      image: `${b.img.value.replace('http://', 'https://')}?width=900`,
+      image: `${b.img.value.replace('http://', 'https://')}?width=960`,
       iiif: null,
       width: null,
       height: null,

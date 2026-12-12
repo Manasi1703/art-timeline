@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Toaster, toast } from '@/components/base/toast/toast';
 import { cropToDataUrl, loadModel } from '@/src/lib/detect';
 import { liveSearch, type LiveProgress } from '@/src/lib/live';
-import { loadIndex, loadIndexList } from '@/src/lib/timeline';
+import { loadIndex, loadIndexList, type IndexEntry } from '@/src/lib/timeline';
 import { classify } from '@/src/lib/vision';
 import { VOCAB, topLabels } from '@/src/lib/vocab';
 import { ArtworkModal } from '@/src/screens/ArtworkModal';
@@ -13,7 +13,6 @@ import { VerifyDrawer, type Guess } from '@/src/screens/VerifyDrawer';
 import type { Artwork, PhotoDetection } from '@/src/types';
 
 type Screen = 'intro' | 'photo' | 'time';
-const SAMPLE = '/assets/sample-bottle.jpg';
 
 loadModel(); // warm the in-browser box detector while the user reads the intro
 
@@ -30,7 +29,8 @@ export function App() {
   const [verifyOpen, setVerifyOpen] = useState(false);
   const [guesses, setGuesses] = useState<Guess[] | null>(null);
   const [thumb, setThumb] = useState<string | null>(null);
-  const [indexed, setIndexed] = useState<Set<string>>(new Set());
+  const [indexList, setIndexList] = useState<IndexEntry[] | null>(null);
+  const indexed = new Set((indexList ?? []).map((e) => e.label));
   const [label, setLabel] = useState('bottle');
   const [items, setItems] = useState<Artwork[] | null>(null);
   const [live, setLive] = useState<LiveProgress | null>(null);
@@ -38,7 +38,7 @@ export function App() {
   const liveAbort = useRef<AbortController | null>(null);
 
   useEffect(() => {
-    loadIndexList().then((list) => setIndexed(new Set(list.map((e) => e.label))));
+    loadIndexList().then(setIndexList);
   }, []);
 
   const startWithPhoto = (url: string) => {
@@ -99,13 +99,22 @@ export function App() {
 
   const leaveTimeline = () => {
     liveAbort.current?.abort();
-    setScreen('photo');
+    setScreen(photoUrl && thumb ? 'photo' : 'intro');
   };
 
   return (
     <div className="min-h-dvh bg-background-full">
-      <main className="relative mx-auto h-dvh max-w-[460px] overflow-hidden bg-background-primary-default shadow-xl">
-        {screen === 'intro' && <IntroScreen onPhoto={startWithPhoto} sampleUrl={SAMPLE} />}
+      <main className="relative mx-auto h-dvh w-full max-w-[460px] overflow-hidden bg-background-primary-default shadow-xl lg:max-w-none lg:shadow-none">
+        {screen === 'intro' && (
+          <IntroScreen
+            objects={indexList}
+            onPhoto={startWithPhoto}
+            onExplore={(l) => {
+              setThumb(null);
+              confirm(l);
+            }}
+          />
+        )}
         {screen === 'photo' && photoUrl && (
           <PhotoScreen photoUrl={photoUrl} onBack={() => setScreen('intro')} onPick={pick} />
         )}

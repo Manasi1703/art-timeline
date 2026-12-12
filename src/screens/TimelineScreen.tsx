@@ -12,6 +12,7 @@ import { Cutout } from '@/src/parts/Cutout';
 import { plainYear } from '@/src/lib/timeline';
 import { STEPS, buildYearScale, yearTicks } from '@/src/lib/yearScale';
 import type { LiveProgress } from '@/src/lib/live';
+import { DESKTOP, useMediaQuery } from '@/src/lib/useMediaQuery';
 import type { Artwork, Filter } from '@/src/types';
 
 interface TimelineScreenProps {
@@ -65,18 +66,19 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
   }, [shown, index]);
 
   const title = label[0].toUpperCase() + label.slice(1);
+  const desktop = useMediaQuery(DESKTOP);
 
   return (
     <section className="flex h-full flex-col" aria-label={`${title} through time`}>
-      <header className="flex items-center gap-3 p-4">
+      <header className="mx-auto flex w-full max-w-6xl items-center gap-3 p-4 lg:px-10 lg:pt-8">
         <Button variant="secondary" iconOnly leadingIcon={RiArrowLeftLine} aria-label="Back" onClick={onBack} />
-        <p className="flex-1 text-headline-medium text-text-primary">{title} through time</p>
+        <p className="flex-1 text-headline-medium text-text-primary lg:text-title-2-semibold">{title} through time</p>
         {youThumb && (
           <img src={youThumb} alt="Your object" className="size-9 rounded-xl border border-border-button-default object-cover" />
         )}
       </header>
 
-      <div className="px-4">
+      <div className="mx-auto w-full max-w-6xl px-4 lg:px-10">
         <SegmentedControl
           aria-label="Filter"
           selectedKeys={[filter]}
@@ -84,7 +86,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
             const [k] = [...keys];
             if (k) setFilter(k as Filter);
           }}
-          className="w-full"
+          className="w-full lg:w-auto"
         >
           <SegmentedControlItem id="all" className="flex-1">All</SegmentedControlItem>
           <SegmentedControlItem id="object" className="flex-1">Real objects</SegmentedControlItem>
@@ -93,7 +95,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
       </div>
 
       {live && live.stage !== 'done' && (
-        <div className="mx-4 mt-3 flex items-center gap-2 rounded-xl bg-background-secondary-default px-3 py-2" role="status">
+        <div className="mx-4 mt-3 flex items-center gap-2 self-center rounded-xl lg:mx-auto lg:w-full lg:max-w-[calc(72rem-5rem)] bg-background-secondary-default px-3 py-2" role="status">
           <Spinner size="sm" />
           <p className="text-body-2-regular text-text-secondary">
             {live.stage === 'searching'
@@ -103,7 +105,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
         </div>
       )}
 
-      <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 px-6 text-center">
+      <div className="mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col items-center justify-center gap-3 px-6 text-center lg:flex-row lg:gap-16 lg:px-10 lg:pb-10">
         {!items ? (
           <>
             <Skeleton className="h-16 w-40 rounded-2xl" />
@@ -116,6 +118,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
           </p>
         ) : (
           <>
+            <div className="flex w-full flex-col items-center gap-3 lg:w-[min(55%,38rem)] lg:shrink-0">
             <p className="text-large-title-semibold tabular-nums text-text-primary" aria-live="polite">
               {plainYear(current.year)}
             </p>
@@ -127,6 +130,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
             >
               <Cutout
                 item={current}
+                maxHeight={desktop ? '50dvh' : '36dvh'}
                 className="shadow-lg"
                 onError={() => toast.error('Image failed to load', { description: current.source })}
               />
@@ -134,8 +138,9 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
                 <RiFullscreenLine size={16} aria-hidden />
               </span>
             </button>
-            <div className="flex max-w-xs flex-col items-center gap-1">
-              <p className="text-headline-medium text-text-primary">{current.title}</p>
+            </div>
+            <div className="flex max-w-xs flex-col items-center gap-1 lg:max-w-sm lg:flex-1 lg:items-start lg:gap-2 lg:pt-16 lg:text-start">
+              <p className="text-headline-medium text-text-primary lg:text-title-2-semibold">{current.title}</p>
               <p className="text-body-2-regular text-text-secondary">
                 {current.artist} · {current.dateDisplay}
               </p>
@@ -145,12 +150,15 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
                 </Chip>
                 <Chip variant="caption" color="soft">{current.source}</Chip>
               </div>
+              <Button variant="secondary" size="small" leadingIcon={RiFullscreenLine} className="mt-3 hidden lg:inline-flex" onClick={() => onOpen(current)}>
+                See full artwork
+              </Button>
             </div>
           </>
         )}
       </div>
 
-      <footer className="flex flex-col gap-1 px-4 pb-6">
+      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 pb-6 lg:px-10 lg:pb-10">
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="small" iconOnly leadingIcon={RiArrowLeftSLine} aria-label="Previous artwork" onClick={() => step(-1)} disabled={index <= 0} />
           <div className="relative flex-1">

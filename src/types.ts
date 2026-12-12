@@ -23,6 +23,9 @@ export interface Artwork {
   detection: { score: number; box: Box; aspect: number };
 }
 
+/** The fields a cutout needs; full artworks and index previews both satisfy it. */
+export type CutoutItem = Pick<Artwork, 'id' | 'title' | 'image' | 'detection'>;
+
 export interface PhotoDetection {
   label: string | null;
   score: number;

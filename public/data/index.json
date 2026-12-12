@@ -1,12 +1,125 @@
 {
- "builtAt": "2026-12-11T21:26:55.670Z",
+ "builtAt": "2026-12-12T00:25:30.733Z",
  "objects": [
   {
    "label": "bottle",
-   "count": 747,
-   "depicted": 133,
+   "count": 761,
+   "depicted": 147,
    "yearMin": -5000,
-   "yearMax": 2019
+   "yearMax": 2019,
+   "preview": {
+    "id": "vam-O113209",
+    "title": "Beck's beer bottle with label",
+    "year": 1992,
+    "image": "https://framemark.vam.ac.uk/collections/2008BT4355/full/!900,900/0/default.jpg",
+    "detection": {
+     "score": 0.831,
+     "label": "a photo of a bottle",
+     "box": {
+      "x": 0.3594,
+      "y": 0.0911,
+      "w": 0.2847,
+      "h": 0.8125
+     },
+     "aspect": 0.75
+    }
+   }
+  },
+  {
+   "label": "cup",
+   "count": 378,
+   "depicted": 23,
+   "yearMin": -4000,
+   "yearMax": 2012,
+   "preview": {
+    "id": "mia-20975",
+    "title": "Cup",
+    "year": 1700,
+    "image": "https://1.api.artsmia.org/800/20975.jpg",
+    "detection": {
+     "score": 0.716,
+     "label": "a photo of a cup",
+     "box": {
+      "x": 0.1745,
+      "y": 0.2758,
+      "w": 0.6563,
+      "h": 0.5762
+     },
+     "aspect": 1.1147
+    }
+   }
+  },
+  {
+   "label": "vase",
+   "count": 500,
+   "depicted": 77,
+   "yearMin": -7000,
+   "yearMax": 2018,
+   "preview": {
+    "id": "aic-9937",
+    "title": "Vase",
+    "year": 1,
+    "image": "https://www.artic.edu/iiif/2/7d187d7c-7699-68bb-315b-9969eaac7ef4/full/843,/0/default.jpg",
+    "detection": {
+     "score": 0.863,
+     "label": "a photo of a vase",
+     "box": {
+      "x": 0.1581,
+      "y": 0.1615,
+      "w": 0.6731,
+      "h": 0.7734
+     },
+     "aspect": 0.6094
+    }
+   }
+  },
+  {
+   "label": "book",
+   "count": 324,
+   "depicted": 57,
+   "yearMin": -1069,
+   "yearMax": 2018,
+   "preview": {
+    "id": "cma-664468",
+    "title": "Text, folio 58 (recto), from a Gospel Book with Commentaries",
+    "year": 1000,
+    "image": "https://openaccess-cdn.clevelandart.org/1942.152.58.a/1942.152.58.a_web.jpg",
+    "detection": {
+     "score": 0.93,
+     "label": "a painting of a book",
+     "box": {
+      "x": 0.0033,
+      "y": 0.013,
+      "w": 0.9655,
+      "h": 0.9766
+     },
+     "aspect": 0.793
+    }
+   }
+  },
+  {
+   "label": "chair",
+   "count": 327,
+   "depicted": 13,
+   "yearMin": 1300,
+   "yearMax": 2022,
+   "preview": {
+    "id": "cma-105716",
+    "title": "Side Chair (2 of 2)",
+    "year": 1700,
+    "image": "https://openaccess-cdn.clevelandart.org/1923.811.2/1923.811.2_web.jpg",
+    "detection": {
+     "score": 0.849,
+     "label": "a photo of a chair",
+     "box": {
+      "x": 0.0552,
+      "y": 0.0573,
+      "w": 0.8303,
+      "h": 0.9128
+     },
+     "aspect": 0.6367
+    }
+   }
   }
  ]
 }
