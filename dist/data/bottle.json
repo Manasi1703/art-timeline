@@ -21003,62 +21003,6 @@
     },
     "aspect": 0.75
    }
-  },
-  {
-   "id": "vam-O1811299",
-   "source": "Victoria and Albert Museum",
-   "title": "Roman bottle",
-   "artist": "Atelier Luma",
-   "year": 2017,
-   "dateDisplay": "2017",
-   "medium": "",
-   "classification": "Bottle",
-   "image": "https://framemark.vam.ac.uk/collections/2026PM5977/full/!900,900/0/default.jpg",
-   "iiif": "https://framemark.vam.ac.uk/collections/2026PM5977/",
-   "width": null,
-   "height": null,
-   "url": "https://collections.vam.ac.uk/item/O1811299/",
-   "license": "V&A images: non-commercial use",
-   "kind": "object",
-   "detection": {
-    "score": 0.244,
-    "label": "a photo of a bottle",
-    "box": {
-     "x": 0.5247,
-     "y": 0.1528,
-     "w": 0.2005,
-     "h": 0.5486
-    },
-    "aspect": 1.3333
-   }
-  },
-  {
-   "id": "vam-O1511668",
-   "source": "Victoria and Albert Museum",
-   "title": "Heinz Tomato Ketchup Bottle signed by Ed Sheeran",
-   "artist": "Paul, Kevin",
-   "year": 2019,
-   "dateDisplay": "2019",
-   "medium": "",
-   "classification": "Bottle",
-   "image": "https://framemark.vam.ac.uk/collections/2019MF6682/full/!900,900/0/default.jpg",
-   "iiif": "https://framemark.vam.ac.uk/collections/2019MF6682/",
-   "width": null,
-   "height": null,
-   "url": "https://collections.vam.ac.uk/item/O1511668/",
-   "license": "V&A images: non-commercial use",
-   "kind": "object",
-   "detection": {
-    "score": 0.486,
-    "label": "a photo of a bottle",
-    "box": {
-     "x": 0.5768,
-     "y": 0.3257,
-     "w": 0.1654,
-     "h": 0.601
-    },
-    "aspect": 1.2508
-   }
   }
  ]
 }

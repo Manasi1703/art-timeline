@@ -21,6 +21,9 @@ export async function loadIndexList(): Promise<IndexEntry[]> {
   }
 }
 
+/** Latest year shown on any timeline. Works made after it are left out. */
+export const MAX_YEAR = 2000;
+
 const slug = (label: string) => label.trim().toLowerCase().replace(/\s+/g, '-');
 
 export function plainYear(y: number): string {
@@ -63,5 +66,5 @@ export async function loadIndex(label: string): Promise<Artwork[]> {
   const res = await fetch(`${import.meta.env.BASE_URL}data/${slug(label)}.json`);
   if (!res.ok) throw new Error(`Index for "${label}" not found (HTTP ${res.status})`);
   const json: { items: Artwork[] } = await res.json();
-  return curate(json.items);
+  return curate(json.items.filter((it) => it.year <= MAX_YEAR));
 }

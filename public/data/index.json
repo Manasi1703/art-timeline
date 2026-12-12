@@ -1,12 +1,12 @@
 {
- "builtAt": "2026-12-12T00:25:30.733Z",
+ "builtAt": "2026-12-12T04:06:46.596Z",
  "objects": [
   {
    "label": "bottle",
-   "count": 761,
+   "count": 759,
    "depicted": 147,
    "yearMin": -5000,
-   "yearMax": 2019,
+   "yearMax": 1998,
    "preview": {
     "id": "vam-O113209",
     "title": "Beck's beer bottle with label",
@@ -27,10 +27,10 @@
   },
   {
    "label": "cup",
-   "count": 378,
-   "depicted": 23,
+   "count": 373,
+   "depicted": 22,
    "yearMin": -4000,
-   "yearMax": 2012,
+   "yearMax": 1987,
    "preview": {
     "id": "mia-20975",
     "title": "Cup",
@@ -51,10 +51,10 @@
   },
   {
    "label": "vase",
-   "count": 500,
+   "count": 486,
    "depicted": 77,
    "yearMin": -7000,
-   "yearMax": 2018,
+   "yearMax": 1997,
    "preview": {
     "id": "aic-9937",
     "title": "Vase",
@@ -75,10 +75,10 @@
   },
   {
    "label": "book",
-   "count": 324,
+   "count": 320,
    "depicted": 57,
    "yearMin": -1069,
-   "yearMax": 2018,
+   "yearMax": 2000,
    "preview": {
     "id": "cma-664468",
     "title": "Text, folio 58 (recto), from a Gospel Book with Commentaries",
@@ -99,10 +99,10 @@
   },
   {
    "label": "chair",
-   "count": 327,
-   "depicted": 13,
+   "count": 311,
+   "depicted": 12,
    "yearMin": 1300,
-   "yearMax": 2022,
+   "yearMax": 1998,
    "preview": {
     "id": "cma-105716",
     "title": "Side Chair (2 of 2)",

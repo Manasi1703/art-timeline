@@ -1,6 +1,7 @@
 // Live mode: for objects not precomputed, search open museum APIs from the browser and
 // locate the object in each image with CLIP crop search (in a worker). Results stream in as found.
 import { locateObject, warmVision } from '@/src/lib/vision';
+import { MAX_YEAR } from '@/src/lib/timeline';
 import { parseYear } from '@/src/lib/years';
 import type { Artwork, ArtworkKind } from '@/src/types';
 
@@ -208,6 +209,7 @@ export async function liveSearch(
     const fresh = list.filter(
       (c) =>
         Number.isFinite(c.year) &&
+        c.year <= MAX_YEAR &&
         !seen.has(c.id) &&
         (c.kind === 'depicted' ? paintings : words.test(`${c.title} ${c.classification}`)),
     );

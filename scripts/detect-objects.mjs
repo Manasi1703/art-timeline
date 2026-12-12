@@ -2,6 +2,9 @@
 // Stores the best bounding box (normalized 0..1) and score. Output: data/<query>.json
 // Results are cached per image in data/detections-cache.json so reruns are cheap.
 import { readFile, writeFile } from 'node:fs/promises';
+
+/** Latest year shown on any timeline (keep in step with src/lib/timeline.ts). */
+const MAX_YEAR = 2000;
 import { existsSync } from 'node:fs';
 import { pipeline, RawImage } from '@huggingface/transformers';
 
@@ -106,7 +109,8 @@ async function main() {
     .map((it) => ({ ...it, detection: cache[key(it)] }))
     .filter((it) => it.detection?.score >= MIN_SCORE && it.detection.box)
     .filter((it) => it.detection.box.w > 0.03 && it.detection.box.h > 0.03)
-    .filter((it) => isRelevant(it));
+    .filter((it) => isRelevant(it))
+    .filter((it) => it.year <= MAX_YEAR); // timelines end at 2000
 
   const out = new URL(`../public/data/${SLUG}.json`, import.meta.url);
   await writeFile(out, JSON.stringify({ query, builtAt: new Date().toISOString(), minScore: MIN_SCORE, items: kept }, null, 1));
