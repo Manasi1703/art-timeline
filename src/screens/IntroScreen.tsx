@@ -14,7 +14,7 @@ interface IntroScreenProps {
   onExplore: (label: string) => void;
 }
 
-const SOURCES = 'The Met · Art Institute of Chicago · Cleveland · V&A · Minneapolis · Europeana · Wikimedia Commons';
+const SOURCES = 'The Met · Art Institute of Chicago · Cleveland · Princeton · V&A · Minneapolis · Europeana · Wikimedia Commons';
 
 export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
   const desktop = useMediaQuery(DESKTOP);

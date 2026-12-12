@@ -104,6 +104,38 @@ async function fromWikidata(label: string): Promise<Candidate[]> {
       image: `${b.img.value.replace('http://', 'https://')}?width=960`, url: b.w.value.replace('http://', 'https://'),
     }));
 }
+async function fromCleveland(q: string): Promise<Candidate[]> {
+  const fields = 'id,title,creation_date,creation_date_earliest,creators,culture,images,url,type,technique';
+  const json = await getJson<any>(
+    `https://openaccess-api.clevelandart.org/api/artworks/?q=${encodeURIComponent(q)}&cc0=1&has_image=1&limit=60&fields=${fields}`,
+  );
+  return (json?.data ?? [])
+    .filter((a: any) => a.images?.web?.url && a.creation_date_earliest != null)
+    .map((a: any) => ({
+      id: `cma-${a.id}`, source: 'Cleveland Museum of Art', title: a.title || 'Untitled',
+      artist: a.creators?.[0]?.description?.split('(')[0].trim() || a.culture?.[0] || 'Unknown maker',
+      year: a.creation_date_earliest, dateDisplay: a.creation_date || String(a.creation_date_earliest),
+      medium: a.technique || '', classification: a.type || '', kind: kindOf(a.type || '', a.title || ''),
+      image: a.images.web.url, url: a.url,
+    }));
+}
+
+async function fromPrinceton(q: string): Promise<Candidate[]> {
+  // Search hits carry no rights field: each object's record says whether its image is restricted.
+  const search = await getJson<any>(`https://data.artmuseum.princeton.edu/search?q=${encodeURIComponent(q)}&size=40`);
+  const ids: number[] = (search?.hits?.hits ?? []).filter((h: any) => h._source?.primaryimage?.length).map((h: any) => h._source.objectid);
+  const objs = await Promise.all(ids.map((id) => getJson<any>(`https://data.artmuseum.princeton.edu/objects/${id}`)));
+  return objs
+    .map((o: any) => ({ o, media: o?.media?.find((m: any) => m.isprimary && m.restrictions == null && m.uri) }))
+    .filter(({ o, media }: any) => media && o.restrictions == null && o.nowebuse !== 'True' && o.datebegin != null)
+    .map(({ o, media }: any) => ({
+      id: `pua-${o.objectid}`, source: 'Princeton University Art Museum', title: o.displaytitle || 'Untitled',
+      artist: o.makers?.[0]?.displayname || o.displayculture || 'Unknown maker', year: o.datebegin,
+      dateDisplay: o.displaydate || String(o.datebegin), medium: o.medium || '',
+      classification: o.classification || '', kind: kindOf(o.classification || '', o.displaytitle || ''),
+      image: `${media.uri}/full/!900,900/0/default.jpg`, url: `https://artmuseum.princeton.edu/art/collections/objects/${o.objectid}`,
+    }));
+}
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
 /** Whole-image "box" for object photos; loads the image only to learn its aspect ratio. */
@@ -223,7 +255,10 @@ export async function liveSearch(
     report();
   };
 
-  const sources = [fromAIC(label), fromMet(label), fromVAM(label), fromMia(label), fromWikidata(label)];
+  const sources = [
+    fromAIC(label), fromMet(label), fromVAM(label), fromMia(label),
+    fromCleveland(label), fromPrinceton(label), fromWikidata(label),
+  ];
   await Promise.all(sources.map((p) => p.then(accept)));
   await Promise.all(tasks);
   state.stage = 'done';

@@ -1,4 +1,4 @@
-// Collects public-domain artworks that may show a bottle from three open museum APIs.
+// Collects public-domain artworks that may show a bottle from open museum APIs.
 // Output: data/candidates.json (normalized records, no detection yet).
 import { writeFile } from 'node:fs/promises';
 import { fromEuropeana, fromMia, fromVAM, fromWikidata } from './sources-extra.mjs';
@@ -133,6 +133,32 @@ async function fromCMA(q, limit) {
     }));
 }
 
+// ---------- Princeton University Art Museum ----------
+// Search hits carry no rights field: each object's record says whether its image is restricted.
+async function fromPrinceton(q, size) {
+  const json = await getJson(`https://data.artmuseum.princeton.edu/search?q=${encodeURIComponent(q)}&size=${size}`);
+  const ids = (json?.hits?.hits ?? []).filter((h) => h._source?.primaryimage?.length).map((h) => h._source.objectid);
+  const objs = await mapLimit(ids, 8, (id) => getJson(`https://data.artmuseum.princeton.edu/objects/${id}`));
+  return objs
+    .map((o) => ({ o, media: o?.media?.find((m) => m.isprimary && m.restrictions == null && m.uri) }))
+    .filter(({ o, media }) => media && o.restrictions == null && o.nowebuse !== 'True' && o.datebegin != null)
+    .map(({ o, media }) => ({
+      id: `pua-${o.objectid}`,
+      source: 'Princeton University Art Museum',
+      title: o.displaytitle || 'Untitled',
+      artist: o.makers?.[0]?.displayname || o.displayculture || 'Unknown maker',
+      year: o.datebegin,
+      dateDisplay: o.displaydate || String(o.datebegin),
+      medium: o.medium || '',
+      classification: o.classification || '',
+      image: `${media.uri}/full/!900,900/0/default.jpg`,
+      iiif: media.uri,
+      width: null,
+      height: null,
+      url: `https://artmuseum.princeton.edu/art/collections/objects/${o.objectid}`,
+    }));
+}
+
 const PAINTING_HINT = /paint|drawing|print|watercolor|etching|engraving|lithograph|photograph|woodblock|textile/i;
 
 function tagKind(r) {
@@ -161,6 +187,7 @@ async function main() {
     aicStill: fromAIC(`still life ${QUERY}`, 1),
     met: fromMet(QUERY, 120),
     cma: fromCMA(QUERY, 120),
+    princeton: fromPrinceton(QUERY, 150),
     vam: fromVAM(QUERY, 1),
     mia: fromMia(QUERY, 150),
     europeana: fromEuropeana(QUERY, 1),
