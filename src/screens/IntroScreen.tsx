@@ -1,6 +1,5 @@
 import { loadModel } from '@/src/lib/detect';
 import { RiArrowRightUpLine, RiCameraLine, RiImageLine } from '@remixicon/react';
-import { useRef } from 'react';
 import { Button } from '@/components/base/buttons/button';
 import { Chip } from '@/components/base/badges/chip';
 import { Skeleton } from '@/components/base/skeleton/skeleton';
@@ -19,12 +18,8 @@ const SOURCES = 'The Met · Art Institute of Chicago · Cleveland · V&A · Minn
 
 export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
   const desktop = useMediaQuery(DESKTOP);
-  const cameraRef = useRef<HTMLInputElement>(null);
-  const libraryRef = useRef<HTMLInputElement>(null);
   // Start loading the photo detector while the person picks a photo.
   const warm = () => void loadModel().catch(() => undefined);
-  const openCamera = () => { warm(); cameraRef.current?.click(); };
-  const openLibrary = () => { warm(); libraryRef.current?.click(); };
   const takeFile = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) onPhoto(URL.createObjectURL(file));
@@ -47,7 +42,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
             and painted it.
           </p>
         </header>
-        <PhotoActions className="hidden lg:flex" onCamera={openCamera} onLibrary={openLibrary} />
+        <PhotoActions className="hidden lg:flex" onFile={takeFile} onPick={warm} />
         </div>
 
         <div className="flex flex-col gap-3">
@@ -96,33 +91,60 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
         </div>
       </div>
 
-      <input ref={cameraRef} type="file" accept="image/*" capture="environment" hidden onChange={takeFile} />
-      <input ref={libraryRef} type="file" accept="image/*" hidden onChange={takeFile} />
       <footer className="border-t border-separator-border p-4 pb-6 lg:hidden">
-        <PhotoActions onCamera={openCamera} onLibrary={openLibrary} centered />
+        <PhotoActions onFile={takeFile} onPick={warm} centered />
       </footer>
     </section>
   );
 }
 
 interface PhotoActionsProps {
-  onCamera: () => void;
-  onLibrary: () => void;
+  onFile: (e: React.ChangeEvent<HTMLInputElement>) => void;
+  /** Called when a picker is opened, to start loading the detector. */
+  onPick: () => void;
   centered?: boolean;
   className?: string;
 }
 
-/** Camera + library buttons and the source credit: bottom bar on phones, under the headline on desktop. */
-function PhotoActions({ onCamera, onLibrary, centered, className }: PhotoActionsProps) {
+interface PickButtonProps {
+  label: string;
+  icon: typeof RiCameraLine;
+  variant: 'primary' | 'secondary';
+  capture?: 'environment';
+  onFile: PhotoActionsProps['onFile'];
+  onPick: () => void;
+}
+
+/**
+ * A BoardUI button with the real file input laid invisibly on top, so the tap lands on the input
+ * itself. Phones (iOS Safari, in-app browsers) can refuse to open a picker from a scripted
+ * input.click(), which left "Take a photo" doing nothing.
+ */
+function PickButton({ label, icon, variant, capture, onFile, onPick }: PickButtonProps) {
+  return (
+    <div className="relative rounded-xl has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-border-focus-ring">
+      <Button variant={variant} leadingIcon={icon} tabIndex={-1} aria-hidden className="pointer-events-none w-full">
+        {label}
+      </Button>
+      <input
+        type="file"
+        accept="image/*"
+        capture={capture}
+        aria-label={label}
+        onClick={onPick}
+        onChange={onFile}
+        className="absolute inset-0 size-full cursor-pointer opacity-0 outline-none"
+      />
+    </div>
+  );
+}
+
+function PhotoActions({ onFile, onPick, centered, className }: PhotoActionsProps) {
   return (
     <div className={cx('flex flex-col gap-2', className)}>
       <div className="grid grid-cols-2 gap-2 lg:max-w-sm">
-        <Button leadingIcon={RiCameraLine} onClick={onCamera}>
-          Take a photo
-        </Button>
-        <Button variant="secondary" leadingIcon={RiImageLine} onClick={onLibrary}>
-          From library
-        </Button>
+        <PickButton label="Take a photo" icon={RiCameraLine} variant="primary" capture="environment" onFile={onFile} onPick={onPick} />
+        <PickButton label="From library" icon={RiImageLine} variant="secondary" onFile={onFile} onPick={onPick} />
       </div>
       <p className={cx('text-caption-2-regular text-text-tertiary', centered && 'text-center')}>{SOURCES}</p>
     </div>
