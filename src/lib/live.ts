@@ -194,6 +194,8 @@ export interface LiveOptions {
   perSource?: number;
   /** Check paintings with CLIP (heavy on phones). Off: only titled object photos. */
   paintings?: boolean;
+  /** Most paintings sent to CLIP across all museums. Keeps phones responsive. */
+  maxPaintings?: number;
 }
 
 /**
@@ -208,13 +210,14 @@ export async function liveSearch(
   onItem: (item: Artwork) => void,
   onProgress: (p: LiveProgress) => void,
   signal: AbortSignal,
-  { skip = new Set(), perSource = 15, paintings = true }: LiveOptions = {},
+  { skip = new Set(), perSource = 15, paintings = true, maxPaintings = Infinity }: LiveOptions = {},
 ): Promise<void> {
   const words = new RegExp(`\\b${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i');
   const seen = new Set<string>(skip);
   const fast = createPool(6);
   const slow = createPool(2);
   const tasks: Promise<void>[] = [];
+  let paintingBudget = maxPaintings;
   const state: LiveProgress = { stage: 'searching', checked: 0, total: 0, found: 0 };
   const report = () => !signal.aborted && onProgress({ ...state });
   report();
@@ -245,7 +248,7 @@ export async function liveSearch(
         !seen.has(c.id) &&
         (c.kind === 'depicted' ? paintings : words.test(`${c.title} ${c.classification}`)),
     );
-    const picked = spreadAcrossTime(fresh, perSource);
+    const picked = spreadAcrossTime(fresh, perSource).filter((c) => c.kind === 'object' || paintingBudget-- > 0);
     picked.forEach((c) => {
       seen.add(c.id);
       tasks.push((c.kind === 'object' ? fast : slow)(check(c)));

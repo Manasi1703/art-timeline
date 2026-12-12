@@ -14,6 +14,9 @@ import { TimelineScreen } from '@/src/screens/TimelineScreen';
 import { VerifyDrawer, type Guess } from '@/src/screens/VerifyDrawer';
 import type { Artwork, PhotoDetection } from '@/src/types';
 
+/** Paintings checked live on phones for precomputed objects (each one runs CLIP on the device). */
+const PHONE_PAINTINGS = 8;
+
 type Screen = 'intro' | 'photo' | 'time';
 
 
@@ -91,9 +94,9 @@ export function App() {
       pending.push(item);
       flushTimer ??= window.setTimeout(flush, 600);
     };
-    // Checking paintings runs CLIP on the device. Phones skip it when precomputed results exist.
-    const runLive = (skip: ReadonlySet<string>, paintings: boolean) =>
-      liveSearch(choice, addItem, setLive, controller.signal, { skip, paintings })
+    // Checking paintings runs CLIP on the device. Phones with precomputed results check only a few.
+    const runLive = (skip: ReadonlySet<string>, maxPaintings: number) =>
+      liveSearch(choice, addItem, setLive, controller.signal, { skip, maxPaintings })
         .then(flush)
         .catch((err: unknown) => {
           console.error('[time-lens] live search failed', err);
@@ -103,20 +106,20 @@ export function App() {
 
     if (!indexed.has(choice)) {
       setItems([]);
-      runLive(new Set(), true);
+      runLive(new Set(), Infinity);
       return;
     }
     loadIndex(choice)
       .then((list) => {
         if (controller.signal.aborted) return;
         setItems(list);
-        runLive(new Set(list.map((it) => it.id)), roomy);
+        runLive(new Set(list.map((it) => it.id)), roomy ? Infinity : PHONE_PAINTINGS);
       })
       .catch((err: unknown) => {
         console.error('[time-lens] index load failed', err);
         setItems([]);
         toast.error('Could not load the museum index');
-        runLive(new Set(), true);
+        runLive(new Set(), Infinity);
       });
   };
 
