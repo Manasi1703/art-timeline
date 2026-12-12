@@ -12,7 +12,7 @@ export interface IndexEntry {
 /** Objects precomputed by scripts/build-all.mjs. Anything else goes through live search. */
 export async function loadIndexList(): Promise<IndexEntry[]> {
   try {
-    const res = await fetch('/data/index.json');
+    const res = await fetch(`${import.meta.env.BASE_URL}data/index.json`);
     if (!res.ok) return [];
     const json: { objects: IndexEntry[] } = await res.json();
     return json.objects;
@@ -60,7 +60,7 @@ export function paddedBox({ x, y, w, h }: Box, pad = 0.12): Box {
 }
 
 export async function loadIndex(label: string): Promise<Artwork[]> {
-  const res = await fetch(`/data/${slug(label)}.json`);
+  const res = await fetch(`${import.meta.env.BASE_URL}data/${slug(label)}.json`);
   if (!res.ok) throw new Error(`Index for "${label}" not found (HTTP ${res.status})`);
   const json: { items: Artwork[] } = await res.json();
   return curate(json.items);
