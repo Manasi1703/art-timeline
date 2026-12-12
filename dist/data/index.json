@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-11T23:57:41.822Z",
+ "builtAt": "2026-12-12T00:25:30.733Z",
  "objects": [
   {
    "label": "bottle",
@@ -94,6 +94,30 @@
       "h": 0.9766
      },
      "aspect": 0.793
+    }
+   }
+  },
+  {
+   "label": "chair",
+   "count": 327,
+   "depicted": 13,
+   "yearMin": 1300,
+   "yearMax": 2022,
+   "preview": {
+    "id": "cma-105716",
+    "title": "Side Chair (2 of 2)",
+    "year": 1700,
+    "image": "https://openaccess-cdn.clevelandart.org/1923.811.2/1923.811.2_web.jpg",
+    "detection": {
+     "score": 0.849,
+     "label": "a photo of a chair",
+     "box": {
+      "x": 0.0552,
+      "y": 0.0573,
+      "w": 0.8303,
+      "h": 0.9128
+     },
+     "aspect": 0.6367
     }
    }
   }

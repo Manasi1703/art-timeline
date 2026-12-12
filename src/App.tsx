@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Toaster, toast } from '@/components/base/toast/toast';
 import { cropToDataUrl, loadModel } from '@/src/lib/detect';
+import { VineBorder } from '@/src/parts/VineBorder';
 import { liveSearch, type LiveProgress } from '@/src/lib/live';
 import { loadIndex, loadIndexList, type IndexEntry } from '@/src/lib/timeline';
 import { classify } from '@/src/lib/vision';
@@ -72,29 +73,35 @@ export function App() {
     setLive(null);
     setScreen('time');
 
-    if (indexed.has(choice)) {
-      loadIndex(choice)
-        .then(setItems)
-        .catch((err: unknown) => {
-          console.error('[time-lens] index load failed', err);
-          setItems([]);
-          toast.error('Could not load the museum index');
-        });
-      return;
-    }
-
+    // Every object searches the museums live. Precomputed objects show their index first,
+    // and live finds are merged in on top (ids already shown are skipped).
     const controller = new AbortController();
     liveAbort.current = controller;
-    setItems([]);
-    liveSearch(
-      choice,
-      (item) => setItems((prev) => [...(prev ?? []), item].sort((a, b) => a.year - b.year)),
-      setLive,
-      controller.signal,
-    ).catch((err: unknown) => {
-      console.error('[time-lens] live search failed', err);
-      toast.error('Live search failed', { description: 'Check your connection and try again.' });
-    });
+    const addItem = (item: Artwork) =>
+      setItems((prev) => [...(prev ?? []), item].sort((a, b) => a.year - b.year));
+    const runLive = (skip: ReadonlySet<string>) =>
+      liveSearch(choice, addItem, setLive, controller.signal, { skip }).catch((err: unknown) => {
+        console.error('[time-lens] live search failed', err);
+        toast.error('Live search failed', { description: 'Check your connection and try again.' });
+      });
+
+    if (!indexed.has(choice)) {
+      setItems([]);
+      runLive(new Set());
+      return;
+    }
+    loadIndex(choice)
+      .then((list) => {
+        if (controller.signal.aborted) return;
+        setItems(list);
+        runLive(new Set(list.map((it) => it.id)));
+      })
+      .catch((err: unknown) => {
+        console.error('[time-lens] index load failed', err);
+        setItems([]);
+        toast.error('Could not load the museum index');
+        runLive(new Set());
+      });
   };
 
   const leaveTimeline = () => {
@@ -105,6 +112,9 @@ export function App() {
   return (
     <div className="min-h-dvh bg-background-full">
       <main className="relative mx-auto h-dvh w-full max-w-[460px] overflow-hidden bg-background-primary-default shadow-xl lg:max-w-none lg:shadow-none">
+        {/* Mounted once for the whole session, so the vines grow on first load and then stay put. */}
+        <VineBorder />
+        <div className="relative z-10 h-full">
         {screen === 'intro' && (
           <IntroScreen
             objects={indexList}
@@ -121,6 +131,7 @@ export function App() {
         {screen === 'time' && (
           <TimelineScreen label={label} items={items} live={live} youThumb={thumb} onBack={leaveTimeline} onOpen={setOpen} />
         )}
+        </div>
       </main>
       <VerifyDrawer
         isOpen={verifyOpen}

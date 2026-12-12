@@ -1,4 +1,74 @@
-/* BoardUI's theme reads its typeface from --font-inter (styles/theme.css). Inter loads in index.html. */
+/* Aspekta (SIL OFL 1.1, see public/fonts/Aspekta-OFL.txt), one variable file for every weight.
+   BoardUI's theme reads its typeface from --font-inter (styles/theme.css), so point that at Aspekta. */
+@font-face {
+  font-family: 'Aspekta';
+  src: url('/fonts/AspektaVF.woff2') format('woff2-variations'), url('/fonts/AspektaVF.woff2') format('woff2');
+  font-weight: 50 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --font-inter: 'Inter';
+  --font-inter: 'Aspekta';
+}
+
+/* Accent ramp: BoardUI's rebrand hook (styles/theme.css maps it to blue). Forest green built
+   around #003e1f (accent-600); buttons, slider fill, focus rings and selections all follow it. */
+:root {
+  --color-accent-50: oklch(97% 0.015 154);
+  --color-accent-100: oklch(93% 0.035 154);
+  --color-accent-200: oklch(84% 0.06 154);
+  --color-accent-300: oklch(70% 0.09 154);
+  --color-accent-400: oklch(52% 0.1 154);
+  --color-accent-500: oklch(37% 0.088 154);
+  --color-accent-600: oklch(31.9% 0.08 154.3);
+  --color-accent-700: oklch(27% 0.07 154);
+  --color-accent-800: oklch(22% 0.058 154);
+  --color-accent-900: oklch(17% 0.045 154);
+  --color-accent-950: oklch(12% 0.03 154);
+}
+
+/* Rug palette for the border vines only: dark-brown branches, cream, pink and sky blossoms,
+   tan and brown leaves. No BoardUI token covers illustration colours, so they live here,
+   with a dark-mode set. */
+:root {
+  --vine-ink: oklch(32% 0.035 30);
+  --vine-cream: oklch(95% 0.025 85);
+  --vine-pink: oklch(84% 0.055 30);
+  --vine-sky: oklch(81% 0.05 245);
+  --vine-blue: oklch(56% 0.1 255);
+  --vine-tan: oklch(76% 0.07 65);
+  --vine-brown: oklch(55% 0.07 45);
+}
+.dark {
+  --vine-ink: oklch(82% 0.03 60);
+  --vine-cream: oklch(88% 0.03 85);
+  --vine-brown: oklch(62% 0.07 45);
+}
+
+/* Border vines (src/parts/VineBorder.tsx): branches grow once, then leaves, blossoms and buds
+   open where the stem has reached. Everything holds its final frame afterwards. */
+.vine-stem {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation-name: vine-draw;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+.vine-bloom {
+  transform-box: view-box;
+  transform: scale(0);
+  opacity: 0;
+  animation: vine-bloom 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes vine-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes vine-bloom {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vine-stem { animation: none; stroke-dashoffset: 0; }
+  .vine-bloom { animation: none; transform: none; opacity: 1; }
 }

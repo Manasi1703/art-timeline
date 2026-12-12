@@ -46,3 +46,8 @@ export function classify(url: string, labels: readonly string[]) {
 export function locateObject(url: string, label: string) {
   return call<{ score: number; aspect: number; box: Box } | null>({ type: 'locate', url, label });
 }
+
+/** Starts the CLIP download early (cached by the browser after the first visit). */
+export function warmVision(): Promise<void> {
+  return call<void>({ type: 'warm' });
+}

@@ -32,7 +32,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
         <div className="flex flex-col gap-6">
         <header className="flex flex-col gap-3">
           <Chip variant="caption" color="soft" className="self-start">Time Lens</Chip>
-          <h1 id="intro-title" className="text-title-1-semibold text-text-primary lg:text-large-title-semibold">
+          <h1 id="intro-title" className="text-title-1-semibold leading-[1.1] text-text-primary lg:text-large-title-semibold lg:leading-[1.05]">
             Any object,
             <br />
             <span className="text-text-tertiary">through 7,000 years of art.</span>
@@ -47,7 +47,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
 
         <div className="flex flex-col gap-3">
           <div className="flex items-baseline justify-between">
-            <h2 className="text-headline-semibold text-text-primary">Explore now</h2>
+            <h2 className="text-title-3-semibold text-text-primary">Explore now</h2>
             <p className="text-caption-1-regular text-text-tertiary">Ready instantly</p>
           </div>
           <ul className="grid grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4">

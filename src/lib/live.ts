@@ -1,6 +1,6 @@
 // Live mode: for objects not precomputed, search open museum APIs from the browser and
 // locate the object in each image with CLIP crop search (in a worker). Results stream in as found.
-import { locateObject } from '@/src/lib/vision';
+import { locateObject, warmVision } from '@/src/lib/vision';
 import { parseYear } from '@/src/lib/years';
 import type { Artwork, ArtworkKind } from '@/src/types';
 
@@ -10,14 +10,18 @@ const PAINTING = /paint|drawing|print|watercolor|etching|engraving|lithograph|ph
 const kindOf = (classification: string, title: string): ArtworkKind =>
   /still life|interior|scene/i.test(title) || PAINTING.test(classification) ? 'depicted' : 'object';
 
-async function getJson<T>(url: string): Promise<T | null> {
+async function getJson<T>(url: string, retries = 1): Promise<T | null> {
   try {
     // No Referer: AIC's CDN rejects cross-site requests that carry one.
     const res = await fetch(url, { signal: AbortSignal.timeout(20000), referrerPolicy: 'no-referrer' });
-    return res.ok ? ((await res.json()) as T) : null;
+    if (res.ok) return (await res.json()) as T;
+    if (res.status < 500 && res.status !== 429) return null;
   } catch {
-    return null;
+    // Network or CORS failure: museum error responses often lack CORS headers. Retry below.
   }
+  if (retries <= 0) return null;
+  await new Promise((resolve) => setTimeout(resolve, 800));
+  return getJson<T>(url, retries - 1);
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- museum API payloads are untyped JSON */
@@ -127,6 +131,22 @@ function spreadAcrossTime(items: Candidate[], limit: number): Candidate[] {
   return out;
 }
 
+/** Runs at most `size` tasks at once; the rest wait their turn. */
+function createPool(size: number) {
+  let active = 0;
+  const waiting: (() => void)[] = [];
+  return async function run<T>(task: () => Promise<T>): Promise<T> {
+    if (active >= size) await new Promise<void>((resolve) => waiting.push(resolve));
+    active++;
+    try {
+      return await task();
+    } finally {
+      active--;
+      waiting.shift()?.();
+    }
+  };
+}
+
 export interface LiveProgress {
   stage: 'searching' | 'detecting' | 'done';
   checked: number;
@@ -134,8 +154,18 @@ export interface LiveProgress {
   found: number;
 }
 
+export interface LiveOptions {
+  /** Artwork ids already on screen (e.g. from the precomputed index): never re-checked or re-sent. */
+  skip?: ReadonlySet<string>;
+  /** Most candidates taken from each museum. */
+  perSource?: number;
+}
+
 /**
  * Streams matches for any object name. Calls onItem for each artwork where the object was found.
+ * Each museum is handled as soon as it answers, so a slow source never holds up the others.
+ * Titled object photos only need their image's size (fast, run 6 at a time); paintings go through
+ * CLIP in the worker (slow, 2 at a time so one image downloads while the other is scored).
  * Stops early when `signal` aborts (e.g. the user leaves the timeline).
  */
 export async function liveSearch(
@@ -143,28 +173,55 @@ export async function liveSearch(
   onItem: (item: Artwork) => void,
   onProgress: (p: LiveProgress) => void,
   signal: AbortSignal,
-  limit = 40,
+  { skip = new Set(), perSource = 15 }: LiveOptions = {},
 ): Promise<void> {
-  onProgress({ stage: 'searching', checked: 0, total: 0, found: 0 });
-  const lists = await Promise.all([fromAIC(label), fromMet(label), fromVAM(label), fromMia(label), fromWikidata(label)]);
-  const seen = new Set<string>();
-  const all = lists.flat().filter((c) => Number.isFinite(c.year) && !seen.has(c.id) && seen.add(c.id));
   const words = new RegExp(`\\b${label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i');
-  const todo = spreadAcrossTime(all, limit);
+  const seen = new Set<string>(skip);
+  const fast = createPool(6);
+  const slow = createPool(2);
+  const tasks: Promise<void>[] = [];
+  const state: LiveProgress = { stage: 'searching', checked: 0, total: 0, found: 0 };
+  const report = () => !signal.aborted && onProgress({ ...state });
+  report();
 
-  let found = 0;
-  for (const [i, c] of todo.entries()) {
+  // Start the CLIP model download now, in parallel with the museum requests.
+  warmVision().catch(() => null);
+
+  const check = (c: Candidate) => async () => {
     if (signal.aborted) return;
-    onProgress({ stage: 'detecting', checked: i, total: todo.length, found });
-    // Real objects are photographed alone and their title names them: trust it, show the whole photo.
-    // Paintings need CLIP to confirm the object is there and find roughly where.
     const titled = c.kind === 'object' && words.test(`${c.title} ${c.classification}`);
-    if (c.kind === 'object' && !titled) continue;
     const det = titled ? await fullFrame(c.image) : await locateObject(c.image, label).catch(() => null);
+    state.checked++;
     if (det && !signal.aborted) {
-      found++;
+      state.found++;
       onItem({ ...c, detection: det });
     }
-  }
-  onProgress({ stage: 'done', checked: todo.length, total: todo.length, found });
+    report();
+  };
+
+  const accept = (list: Candidate[]) => {
+    if (signal.aborted) return;
+    // Real objects are photographed alone and their title names them: trust it, show the whole photo.
+    // Untitled objects are skipped; paintings need CLIP to confirm the object is there.
+    const fresh = list.filter(
+      (c) =>
+        Number.isFinite(c.year) &&
+        !seen.has(c.id) &&
+        (c.kind === 'depicted' || words.test(`${c.title} ${c.classification}`)),
+    );
+    const picked = spreadAcrossTime(fresh, perSource);
+    picked.forEach((c) => {
+      seen.add(c.id);
+      tasks.push((c.kind === 'object' ? fast : slow)(check(c)));
+    });
+    state.stage = 'detecting';
+    state.total += picked.length;
+    report();
+  };
+
+  const sources = [fromAIC(label), fromMet(label), fromVAM(label), fromMia(label), fromWikidata(label)];
+  await Promise.all(sources.map((p) => p.then(accept)));
+  await Promise.all(tasks);
+  state.stage = 'done';
+  report();
 }

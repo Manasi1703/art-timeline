@@ -72,7 +72,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
     <section className="flex h-full flex-col" aria-label={`${title} through time`}>
       <header className="mx-auto flex w-full max-w-6xl items-center gap-3 p-4 lg:px-10 lg:pt-8">
         <Button variant="secondary" iconOnly leadingIcon={RiArrowLeftLine} aria-label="Back" onClick={onBack} />
-        <p className="flex-1 text-headline-medium text-text-primary lg:text-title-2-semibold">{title} through time</p>
+        <p className="flex-1 text-title-3-semibold text-text-primary lg:text-title-2-semibold">{title} through time</p>
         {youThumb && (
           <img src={youThumb} alt="Your object" className="size-9 rounded-xl border border-border-button-default object-cover" />
         )}
@@ -99,13 +99,13 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
           <Spinner size="sm" />
           <p className="text-body-2-regular text-text-secondary">
             {live.stage === 'searching'
-              ? 'Searching seven open collections…'
-              : `Checking artworks ${live.checked} of ${live.total} · ${live.found} found`}
+              ? 'Searching five open collections live…'
+              : `Live: checked ${live.checked} of ${live.total} · ${live.found} new`}
           </p>
         </div>
       )}
 
-      <div className="mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col items-center justify-center gap-3 px-6 text-center lg:flex-row lg:gap-16 lg:px-10 lg:pb-10">
+      <div className="mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col items-center justify-center-safe gap-3 overflow-y-auto px-6 text-center lg:flex-row lg:gap-16 lg:px-10 lg:pb-6">
         {!items ? (
           <>
             <Skeleton className="h-16 w-40 rounded-2xl" />
@@ -119,7 +119,8 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
         ) : (
           <>
             <div className="flex w-full flex-col items-center gap-3 lg:w-[min(55%,38rem)] lg:shrink-0">
-            <p className="text-large-title-semibold tabular-nums text-text-primary" aria-live="polite">
+            {/* Phones: the year sits above the cutout. Desktop: it moves above the title (below). */}
+            <p className="text-large-title-semibold tabular-nums text-text-primary lg:hidden" aria-live="polite">
               {plainYear(current.year)}
             </p>
             <button
@@ -130,17 +131,20 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
             >
               <Cutout
                 item={current}
-                maxHeight={desktop ? '50dvh' : '36dvh'}
+                maxHeight={desktop ? 'min(50dvh, 100dvh - 25rem)' : 'min(36dvh, 100dvh - 26rem)'}
                 className="shadow-lg"
                 onError={() => toast.error('Image failed to load', { description: current.source })}
               />
-              <span className="absolute end-3 bottom-3 grid size-8 place-items-center rounded-full bg-background-primary-default/90 text-foreground-icon-primary opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="absolute end-3 bottom-3 grid size-8 lg:hidden place-items-center rounded-full bg-background-primary-default/90 text-foreground-icon-primary opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                 <RiFullscreenLine size={16} aria-hidden />
               </span>
             </button>
             </div>
-            <div className="flex max-w-xs flex-col items-center gap-1 lg:max-w-sm lg:flex-1 lg:items-start lg:gap-2 lg:pt-16 lg:text-start">
-              <p className="text-headline-medium text-text-primary lg:text-title-2-semibold">{current.title}</p>
+            <div className="flex max-w-xs flex-col items-center gap-1 lg:max-w-sm lg:flex-1 lg:items-start lg:gap-2 lg:text-start">
+              <p className="hidden text-large-title-semibold tabular-nums text-text-primary lg:mb-1 lg:block lg:text-[3rem] lg:leading-[1.1]" aria-live="polite">
+                {plainYear(current.year)}
+              </p>
+              <p className="text-title-3-semibold text-text-primary lg:text-title-2-semibold">{current.title}</p>
               <p className="text-body-2-regular text-text-secondary">
                 {current.artist} · {current.dateDisplay}
               </p>
@@ -158,7 +162,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
         )}
       </div>
 
-      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 pb-6 lg:px-10 lg:pb-10">
+      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 pb-6 lg:px-10 lg:pb-6">
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="small" iconOnly leadingIcon={RiArrowLeftSLine} aria-label="Previous artwork" onClick={() => step(-1)} disabled={index <= 0} />
           <div className="relative flex-1">

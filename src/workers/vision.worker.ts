@@ -76,16 +76,17 @@ async function locate(run: Classifier, img: RawImage, label: string) {
 self.onmessage = async (e: MessageEvent) => {
   const { id, type } = e.data;
   try {
-    if (type === 'classify') {
-      const run = await getClassifier();
-      const img = await loadImage(e.data.url);
+    if (type === 'warm') {
+      await getClassifier();
+      self.postMessage({ id, ok: true, result: null });
+    } else if (type === 'classify') {
+      const [run, img] = await Promise.all([getClassifier(), loadImage(e.data.url)]);
       const labels: string[] = e.data.labels;
       const scores = await run(img, labels.map((l) => `a photo of a ${l}`));
       const result = scores.map((s) => ({ label: s.label.replace(/^a photo of an? /, ''), score: s.score }));
       self.postMessage({ id, ok: true, result });
     } else if (type === 'locate') {
-      const run = await getClassifier();
-      const img = await loadImage(e.data.url);
+      const [run, img] = await Promise.all([getClassifier(), loadImage(e.data.url)]);
       self.postMessage({ id, ok: true, result: await locate(run, img, e.data.label) });
     }
   } catch (err) {
