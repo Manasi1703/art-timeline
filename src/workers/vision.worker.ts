@@ -5,6 +5,10 @@
 import { pipeline, RawImage, env } from '@huggingface/transformers';
 
 env.allowLocalModels = false;
+// Load ONNX Runtime's wasm (~26 MB) from jsdelivr, not our own host: Cloudflare Pages rejects files over 25 MiB.
+// Keep the version in step with node_modules/onnxruntime-web.
+const ORT_VERSION = '1.31.0-dev.20260914-8d85527a0';
+if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = `https://cdn.jsdelivr.net/npm/onnxruntime-web@${ORT_VERSION}/dist/`;
 
 type Classifier = (img: RawImage, labels: string[], opts?: object) => Promise<{ label: string; score: number }[]>;
 

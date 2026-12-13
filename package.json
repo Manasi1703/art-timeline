@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",
     "preview": "vite preview --port 5179",
-    "build-index": "node scripts/build-all.mjs"
+    "build-index": "node scripts/build-all.mjs",
+    "deploy:cf": "BASE=/ vite build --outDir dist-cf --emptyOutDir && rm -f dist-cf/assets/*.wasm && npx -y wrangler@4.40.0 pages deploy dist-cf --project-name art-timeline --branch main --commit-dirty=true"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",
