@@ -221,7 +221,8 @@ async function main() {
     met: fromMet(QUERY, 120),
     cma: fromCMA(QUERY, 120),
     princeton: fromPrinceton(QUERY, 150),
-    loc: fromLoC(QUERY, 60),
+    // SKIP_LOC=1 leaves LoC out, e.g. while it has this machine locked out for an hour.
+    loc: process.env.SKIP_LOC ? Promise.resolve([]) : fromLoC(QUERY, 60),
     nga: fromNGA(OBJECT.words, 200),
     vam: fromVAM(QUERY, 1),
     mia: fromMia(QUERY, 150),
@@ -234,8 +235,11 @@ async function main() {
   );
   console.log(Object.fromEntries(Object.entries(results).map(([k, v]) => [k, v.length])));
 
+  // Keep works from earlier runs: a refetch can come back short (rate limits, changed search ranking),
+  // and replacing the list would drop works already on the site. Fresh records win for the same id.
+  const previous = await readFile(OUT, 'utf8').then((t) => JSON.parse(t).items, () => []);
   const seen = new Set();
-  const all = Object.values(results).flat()
+  const all = [...Object.values(results).flat(), ...previous]
     .filter((r) => Number.isFinite(r.year) && !seen.has(r.id) && seen.add(r.id))
     .map(tagKind)
     .sort((a, b) => a.year - b.year);

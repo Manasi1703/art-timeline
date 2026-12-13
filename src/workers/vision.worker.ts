@@ -46,6 +46,23 @@ const RIVALS = [
   'chair', 'book', 'coin', 'textile', 'landscape', 'jewelry', 'sword', 'plate', 'statue',
 ];
 
+// Explicit-photo check for uploads. CLIP picks among nudity labels and many everyday rivals; the nudity
+// labels' summed share is the score. Swimwear and clothing are rivals, so ordinary photos of people pass.
+// Measured: everyday photos 0.02–0.10, nudes 0.47–0.79 (even as drawings).
+const NUDITY = ['naked person', 'nude body'];
+const EVERYDAY = [
+  'person wearing clothes', 'person in swimwear', 'bottle', 'cup', 'household object', 'room', 'food',
+  'animal', 'plant', 'street', 'painting', 'drawing', 'book', 'furniture',
+];
+
+/** Share (0–1) of CLIP's belief that goes to nudity rather than everyday subjects. */
+async function explicitScore(run: Classifier, img: RawImage): Promise<number> {
+  const scores = await run(img, [...NUDITY, ...EVERYDAY].map((l) => `a photo of a ${l}`));
+  return scores
+    .filter((s) => NUDITY.some((n) => s.label.endsWith(n)))
+    .reduce((sum, s) => sum + s.score, 0);
+}
+
 /**
  * Scores each window for "a {label}" against rival objects; the best window is the cutout box.
  * Returns null when the object never clearly wins, so unrelated artworks are skipped.
@@ -92,6 +109,9 @@ self.onmessage = async (e: MessageEvent) => {
     } else if (type === 'locate') {
       const [run, img] = await Promise.all([getClassifier(), loadImage(e.data.url)]);
       self.postMessage({ id, ok: true, result: await locate(run, img, e.data.label) });
+    } else if (type === 'explicit') {
+      const [run, img] = await Promise.all([getClassifier(), loadImage(e.data.url)]);
+      self.postMessage({ id, ok: true, result: await explicitScore(run, img) });
     }
   } catch (err) {
     self.postMessage({ id, ok: false, error: err instanceof Error ? err.message : String(err) });

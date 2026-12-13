@@ -5,7 +5,7 @@ import { DESKTOP } from '@/src/lib/useMediaQuery';
 import { VineBorder } from '@/src/parts/VineBorder';
 import { liveSearch, type LiveProgress } from '@/src/lib/live';
 import { loadIndex, loadIndexList, type IndexEntry } from '@/src/lib/timeline';
-import { classify } from '@/src/lib/vision';
+import { classify, explicitScore } from '@/src/lib/vision';
 import { VOCAB, topLabels } from '@/src/lib/vocab';
 import { ArtworkModal } from '@/src/screens/ArtworkModal';
 import { IntroScreen } from '@/src/screens/IntroScreen';
@@ -16,6 +16,9 @@ import type { Artwork, PhotoDetection } from '@/src/types';
 
 /** Paintings checked live on phones for precomputed objects (each one runs CLIP on the device). */
 const PHONE_PAINTINGS = 8;
+
+/** CLIP nudity share at or above which an uploaded photo is refused (everyday photos 0.02–0.10, nudes 0.47–0.79). */
+const EXPLICIT_LIMIT = 0.35;
 
 type Screen = 'intro' | 'photo' | 'time';
 
@@ -45,9 +48,34 @@ export function App() {
     loadIndexList().then(setIndexList);
   }, []);
 
+  // Uploaded photos are checked for nudity before they can be used. The photo never leaves the device,
+  // but an explicit one must not reach the museum search. Fails closed: an unchecked photo is not used.
+  const photoCheck = useRef<Promise<boolean> | null>(null);
+
+  const rejectPhoto = (description: string) => {
+    setVerifyOpen(false);
+    setPhotoUrl(null);
+    setScreen('intro');
+    toast.error('This photo can’t be used', { description });
+  };
+
   const startWithPhoto = (url: string) => {
     setPhotoUrl(url);
     setScreen('photo');
+    const check = explicitScore(url).then(
+      (score) => score < EXPLICIT_LIMIT,
+      (err: unknown) => {
+        console.error('[time-lens] photo check failed', err);
+        return null;
+      },
+    );
+    const verdict = check.then((ok) => ok === true);
+    photoCheck.current = verdict;
+    check.then((ok) => {
+      if (photoCheck.current !== verdict) return; // A newer photo replaced this one.
+      if (ok === false) rejectPhoto('It looks like it may contain nudity. Try a photo of an everyday object.');
+      if (ok === null) rejectPhoto('We couldn’t check it. Check your connection and try again.');
+    });
   };
 
   const pick = useCallback(
@@ -55,6 +83,7 @@ export function App() {
       if (!photoUrl) return;
       setVerifyOpen(true);
       setGuesses(null);
+      if (!(await photoCheck.current)) return;
       try {
         const crop = await cropToDataUrl(photoUrl, d.box);
         setThumb(crop);

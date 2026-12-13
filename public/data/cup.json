@@ -1,6 +1,6 @@
 {
  "query": "cup",
- "builtAt": "2026-12-11T23:22:53.628Z",
+ "builtAt": "2026-12-13T17:38:04.812Z",
  "minScore": 0.1,
  "items": [
   {
@@ -113,6 +113,195 @@
    }
   },
   {
+   "id": "pua-31142",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42816/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42816",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31142",
+   "kind": "object",
+   "detection": {
+    "score": 0.339,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1642,
+     "y": 0.263,
+     "w": 0.6932,
+     "h": 0.5495
+    },
+    "aspect": 0.7852
+   }
+  },
+  {
+   "id": "pua-31222",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42303/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42303",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31222",
+   "kind": "object",
+   "detection": {
+    "score": 0.337,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2201,
+     "y": 0.2399,
+     "w": 0.526,
+     "h": 0.5664
+    },
+    "aspect": 1.417
+   }
+  },
+  {
+   "id": "pua-31594",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42296/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42296",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31594",
+   "kind": "object",
+   "detection": {
+    "score": 0.172,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2227,
+     "y": 0.1368,
+     "w": 0.5807,
+     "h": 0.6821
+    },
+    "aspect": 1.3641
+   }
+  },
+  {
+   "id": "pua-31675",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42826/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42826",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31675",
+   "kind": "object",
+   "detection": {
+    "score": 0.222,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.194,
+     "y": 0.2474,
+     "w": 0.5299,
+     "h": 0.6053
+    },
+    "aspect": 1.5706
+   }
+  },
+  {
+   "id": "pua-31564",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42299/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42299",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31564",
+   "kind": "object",
+   "detection": {
+    "score": 0.236,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2435,
+     "y": 0.2053,
+     "w": 0.5833,
+     "h": 0.5659
+    },
+    "aspect": 1.2821
+   }
+  },
+  {
+   "id": "pua-31080",
+   "source": "Princeton University Art Museum",
+   "title": "Feeding Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42860/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42860",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/31080",
+   "kind": "object",
+   "detection": {
+    "score": 0.225,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1966,
+     "y": 0.3181,
+     "w": 0.569,
+     "h": 0.4427
+    },
+    "aspect": 1.9542
+   }
+  },
+  {
+   "id": "pua-25005",
+   "source": "Princeton University Art Museum",
+   "title": "Tripod Cup",
+   "artist": "Persian",
+   "year": -3000,
+   "dateDisplay": "-3000",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42926/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42926",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/25005",
+   "kind": "object",
+   "detection": {
+    "score": 0.178,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1992,
+     "y": 0.1725,
+     "w": 0.5794,
+     "h": 0.6776
+    },
+    "aspect": 1.577
+   }
+  },
+  {
    "id": "mia-4724",
    "source": "Minneapolis Institute of Art",
    "title": "Ceremonial stem cup",
@@ -169,6 +358,33 @@
    }
   },
   {
+   "id": "pua-19786",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Egyptian",
+   "year": -2008,
+   "dateDisplay": "-2008",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003451/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003451",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/19786",
+   "kind": "object",
+   "detection": {
+    "score": 0.259,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1693,
+     "y": 0.2306,
+     "w": 0.6667,
+     "h": 0.6303
+    },
+    "aspect": 1.2133
+   }
+  },
+  {
    "id": "met-323959",
    "source": "The Met",
    "title": "Cup",
@@ -221,6 +437,60 @@
      "h": 0.3945
     },
     "aspect": 0.75
+   }
+  },
+  {
+   "id": "pua-27250",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Iranian, Giyan II",
+   "year": -1700,
+   "dateDisplay": "mid 2nd millenium BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002081/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002081",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/27250",
+   "kind": "object",
+   "detection": {
+    "score": 0.294,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2358,
+     "y": 0.1797,
+     "w": 0.5151,
+     "h": 0.6979
+    },
+    "aspect": 0.7786
+   }
+  },
+  {
+   "id": "pua-24962",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Egyptian",
+   "year": -1291,
+   "dateDisplay": "1291–1075 BCE",
+   "medium": "Faience",
+   "classification": "Faience",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002381/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002381",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/24962",
+   "kind": "object",
+   "detection": {
+    "score": 0.349,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2429,
+     "y": 0.2396,
+     "w": 0.4968,
+     "h": 0.6484
+    },
+    "aspect": 0.8255
    }
   },
   {
@@ -329,6 +599,33 @@
      "h": 0.656
     },
     "aspect": 1.2951
+   }
+  },
+  {
+   "id": "pua-27280",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Iranian",
+   "year": -1000,
+   "dateDisplay": "10th–9th century BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002080/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002080",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/27280",
+   "kind": "object",
+   "detection": {
+    "score": 0.436,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1536,
+     "y": 0.2582,
+     "w": 0.6393,
+     "h": 0.5623
+    },
+    "aspect": 1.0066
    }
   },
   {
@@ -468,6 +765,114 @@
    }
   },
   {
+   "id": "pua-30509",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Egyptian",
+   "year": -800,
+   "dateDisplay": "-800",
+   "medium": "Alabaster",
+   "classification": "Vessels",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV005100/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV005100",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30509",
+   "kind": "object",
+   "detection": {
+    "score": 0.408,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1966,
+     "y": 0.2633,
+     "w": 0.6081,
+     "h": 0.5703
+    },
+    "aspect": 1.0477
+   }
+  },
+  {
+   "id": "pua-19211",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Greek, Attic",
+   "year": -770,
+   "dateDisplay": "ca. 720–700 BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003267/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003267",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/19211",
+   "kind": "object",
+   "detection": {
+    "score": 0.366,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1862,
+     "y": 0.3027,
+     "w": 0.6354,
+     "h": 0.4949
+    },
+    "aspect": 1.3061
+   }
+  },
+  {
+   "id": "pua-28996",
+   "source": "Princeton University Art Museum",
+   "title": "Wine cup",
+   "artist": "Greek",
+   "year": -700,
+   "dateDisplay": "early 7th century BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002546/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002546",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/28996",
+   "kind": "object",
+   "detection": {
+    "score": 0.427,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1393,
+     "y": 0.3252,
+     "w": 0.7266,
+     "h": 0.5044
+    },
+    "aspect": 1.6991
+   }
+  },
+  {
+   "id": "pua-22589",
+   "source": "Princeton University Art Museum",
+   "title": "Plain cup",
+   "artist": "Etruscan",
+   "year": -700,
+   "dateDisplay": "-700",
+   "medium": "Black-glazed ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV001857/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV001857",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22589",
+   "kind": "object",
+   "detection": {
+    "score": 0.244,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1467,
+     "y": 0.1497,
+     "w": 0.6138,
+     "h": 0.724
+    },
+    "aspect": 0.8698
+   }
+  },
+  {
    "id": "cma-106856",
    "source": "Cleveland Museum of Art",
    "title": "Black-Figure Kotyle (Drinking Cup): Animal Friezes",
@@ -522,6 +927,60 @@
    }
   },
   {
+   "id": "pua-34459",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "possibly East Greek",
+   "year": -600,
+   "dateDisplay": "6th–5th century BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42543/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42543",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34459",
+   "kind": "object",
+   "detection": {
+    "score": 0.178,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1328,
+     "y": 0.4044,
+     "w": 0.7214,
+     "h": 0.3734
+    },
+    "aspect": 1.3989
+   }
+  },
+  {
+   "id": "pua-34432",
+   "source": "Princeton University Art Museum",
+   "title": "Feeding Cup",
+   "artist": "Possibly East Greek",
+   "year": -600,
+   "dateDisplay": "6th–5th century BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002313/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002313",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34432",
+   "kind": "object",
+   "detection": {
+    "score": 0.205,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1875,
+     "y": 0.279,
+     "w": 0.6341,
+     "h": 0.4968
+    },
+    "aspect": 1.2387
+   }
+  },
+  {
    "id": "cma-104992",
    "source": "Cleveland Museum of Art",
    "title": "Black-Figure Kotyle (Drinking Cup): Chain of Women",
@@ -549,6 +1008,33 @@
    }
   },
   {
+   "id": "pua-34333",
+   "source": "Princeton University Art Museum",
+   "title": "Ionian Cup",
+   "artist": "East Greek",
+   "year": -580,
+   "dateDisplay": "ca. 575–525 BCE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002270/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV002270",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34333",
+   "kind": "object",
+   "detection": {
+    "score": 0.262,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0938,
+     "y": 0.3129,
+     "w": 0.8333,
+     "h": 0.5051
+    },
+    "aspect": 1.5706
+   }
+  },
+  {
    "id": "cma-142227",
    "source": "Cleveland Museum of Art",
    "title": "Siana Cup (Black-Figure Kylix [Drinking Cup]): Horseman and Warriors",
@@ -573,6 +1059,60 @@
      "h": 0.5456
     },
     "aspect": 1.5934
+   }
+  },
+  {
+   "id": "met-246728",
+   "source": "The Met",
+   "title": "Terracotta kylix: band-cup (drinking cup)",
+   "artist": "Tleson Painter",
+   "year": -550,
+   "dateDisplay": "ca. 550–540 BCE",
+   "medium": "Terracotta",
+   "classification": "Vases",
+   "image": "https://images.metmuseum.org/CRDImages/gr/web-large/DP142291.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/246728",
+   "kind": "object",
+   "detection": {
+    "score": 0.168,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1117,
+     "y": 0.2967,
+     "w": 0.7617,
+     "h": 0.4017
+    },
+    "aspect": 1
+   }
+  },
+  {
+   "id": "met-253033",
+   "source": "The Met",
+   "title": "Terracotta kylix: band-cup (drinking cup)",
+   "artist": "Hischylos",
+   "year": -550,
+   "dateDisplay": "ca. 550–540 BCE",
+   "medium": "Terracotta",
+   "classification": "Vases",
+   "image": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-16975-047.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/253033",
+   "kind": "object",
+   "detection": {
+    "score": 0.302,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1018,
+     "y": 0.3669,
+     "w": 0.773,
+     "h": 0.4988
+    },
+    "aspect": 1.4365
    }
   },
   {
@@ -1197,6 +1737,87 @@
    }
   },
   {
+   "id": "pua-42828",
+   "source": "Princeton University Art Museum",
+   "title": "Calyx-cup",
+   "artist": "Greek, Attic",
+   "year": -375,
+   "dateDisplay": "mid–4th century BCE",
+   "medium": "Black-glazed ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/2005-113/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/2005-113",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/42828",
+   "kind": "object",
+   "detection": {
+    "score": 0.148,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1068,
+     "y": 0.1515,
+     "w": 0.7982,
+     "h": 0.7077
+    },
+    "aspect": 1.369
+   }
+  },
+  {
+   "id": "met-255470",
+   "source": "The Met",
+   "title": "Silver cup",
+   "artist": "Greek",
+   "year": -330,
+   "dateDisplay": "late 4th century BCE",
+   "medium": "Silver, gold",
+   "classification": "Gold and Silver",
+   "image": "https://images.metmuseum.org/CRDImages/gr/web-large/SF1972_118_159.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/255470",
+   "kind": "object",
+   "detection": {
+    "score": 0.21,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1703,
+     "y": 0.1556,
+     "w": 0.6962,
+     "h": 0.751
+    },
+    "aspect": 1.2427
+   }
+  },
+  {
+   "id": "pua-33349",
+   "source": "Princeton University Art Museum",
+   "title": "Stemless kylix (drinking cup)",
+   "artist": "South Italian, Campanian",
+   "year": -325,
+   "dateDisplay": "ca. 325–300 BCE",
+   "medium": "Teano ware ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003323/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV003323",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/33349",
+   "kind": "object",
+   "detection": {
+    "score": 0.3,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1367,
+     "y": 0.1914,
+     "w": 0.7487,
+     "h": 0.6369
+    },
+    "aspect": 1.3739
+   }
+  },
+  {
    "id": "aic-183",
    "source": "Art Institute of Chicago",
    "title": "Kantharos (Wine Cup)",
@@ -1360,6 +1981,33 @@
    }
   },
   {
+   "id": "pua-17253",
+   "source": "Princeton University Art Museum",
+   "title": "Eared cup",
+   "artist": "Chinese",
+   "year": -206,
+   "dateDisplay": "-206",
+   "medium": "Earthenware with green glaze",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV023377/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV023377",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/17253",
+   "kind": "object",
+   "detection": {
+    "score": 0.206,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1211,
+     "y": 0.1731,
+     "w": 0.7513,
+     "h": 0.6556
+    },
+    "aspect": 1.3427
+   }
+  },
+  {
    "id": "aic-4718",
    "source": "Art Institute of Chicago",
    "title": "Cup Depicting Costumed Ritual Performer",
@@ -1496,6 +2144,2112 @@
    }
   },
   {
+   "id": "met-247416",
+   "source": "The Met",
+   "title": "Terracotta cup",
+   "artist": "Roman",
+   "year": -20,
+   "dateDisplay": "20 BCE–CE 20",
+   "medium": "Terracotta",
+   "classification": "Vases",
+   "image": "https://images.metmuseum.org/CRDImages/gr/web-large/DP117137.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/247416",
+   "kind": "object",
+   "detection": {
+    "score": 0.421,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1983,
+     "y": 0.2267,
+     "w": 0.6683,
+     "h": 0.535
+    },
+    "aspect": 1
+   }
+  },
+  {
+   "id": "pua-30069",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58556/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58556",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30069",
+   "kind": "object",
+   "detection": {
+    "score": 0.454,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2148,
+     "y": 0.2682,
+     "w": 0.5195,
+     "h": 0.504
+    },
+    "aspect": 1.035
+   }
+  },
+  {
+   "id": "pua-30143",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58541/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58541",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30143",
+   "kind": "object",
+   "detection": {
+    "score": 0.601,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2031,
+     "y": 0.2619,
+     "w": 0.5794,
+     "h": 0.5389
+    },
+    "aspect": 1.4573
+   }
+  },
+  {
+   "id": "pua-30062",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58539/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58539",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30062",
+   "kind": "object",
+   "detection": {
+    "score": 0.578,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2044,
+     "y": 0.2698,
+     "w": 0.5911,
+     "h": 0.5453
+    },
+    "aspect": 1.4491
+   }
+  },
+  {
+   "id": "pua-30145",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58736/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58736",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30145",
+   "kind": "object",
+   "detection": {
+    "score": 0.478,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.194,
+     "y": 0.2551,
+     "w": 0.599,
+     "h": 0.5268
+    },
+    "aspect": 1.4196
+   }
+  },
+  {
+   "id": "pua-30022",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58561/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58561",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30022",
+   "kind": "object",
+   "detection": {
+    "score": 0.419,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2448,
+     "y": 0.2794,
+     "w": 0.4609,
+     "h": 0.4599
+    },
+    "aspect": 1.0267
+   }
+  },
+  {
+   "id": "pua-20950",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "British",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Earthenware",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58949/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58949",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/20950",
+   "kind": "object",
+   "detection": {
+    "score": 0.461,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1458,
+     "y": 0.1579,
+     "w": 0.7057,
+     "h": 0.7397
+    },
+    "aspect": 1.0925
+   }
+  },
+  {
+   "id": "pua-30000",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58562/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58562",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30000",
+   "kind": "object",
+   "detection": {
+    "score": 0.282,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1667,
+     "y": 0.2594,
+     "w": 0.6719,
+     "h": 0.5546
+    },
+    "aspect": 1.3106
+   }
+  },
+  {
+   "id": "pua-30036",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58528/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58528",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30036",
+   "kind": "object",
+   "detection": {
+    "score": 0.646,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2461,
+     "y": 0.3067,
+     "w": 0.526,
+     "h": 0.4851
+    },
+    "aspect": 1.4275
+   }
+  },
+  {
+   "id": "pua-30073",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58574/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58574",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30073",
+   "kind": "object",
+   "detection": {
+    "score": 0.406,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2057,
+     "y": 0.2301,
+     "w": 0.5299,
+     "h": 0.5593
+    },
+    "aspect": 1.0711
+   }
+  },
+  {
+   "id": "pua-30278",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60630/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60630",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30278",
+   "kind": "object",
+   "detection": {
+    "score": 0.715,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1602,
+     "y": 0.2562,
+     "w": 0.6315,
+     "h": 0.5742
+    },
+    "aspect": 1.3569
+   }
+  },
+  {
+   "id": "pua-30263",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60632/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60632",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30263",
+   "kind": "object",
+   "detection": {
+    "score": 0.719,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2057,
+     "y": 0.2592,
+     "w": 0.5977,
+     "h": 0.5478
+    },
+    "aspect": 1.4118
+   }
+  },
+  {
+   "id": "pua-30135",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60638/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60638",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30135",
+   "kind": "object",
+   "detection": {
+    "score": 0.723,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1836,
+     "y": 0.2862,
+     "w": 0.6198,
+     "h": 0.5616
+    },
+    "aspect": 1.3913
+   }
+  },
+  {
+   "id": "pua-18691",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Chinese",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Clay",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV023291/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV023291",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/18691",
+   "kind": "object",
+   "detection": {
+    "score": 0.548,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.122,
+     "y": 0.1745,
+     "w": 0.7626,
+     "h": 0.6979
+    },
+    "aspect": 0.9818
+   }
+  },
+  {
+   "id": "pua-34785",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Japanese",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV022665/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV022665",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34785",
+   "kind": "object",
+   "detection": {
+    "score": 0.34,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2065,
+     "y": 0.1901,
+     "w": 0.6106,
+     "h": 0.6849
+    },
+    "aspect": 0.8828
+   }
+  },
+  {
+   "id": "pua-30038",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58730/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58730",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30038",
+   "kind": "object",
+   "detection": {
+    "score": 0.621,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1966,
+     "y": 0.2451,
+     "w": 0.5924,
+     "h": 0.5327
+    },
+    "aspect": 1.2549
+   }
+  },
+  {
+   "id": "pua-29997",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58534/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58534",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29997",
+   "kind": "object",
+   "detection": {
+    "score": 0.557,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2214,
+     "y": 0.2808,
+     "w": 0.5651,
+     "h": 0.518
+    },
+    "aspect": 1.4573
+   }
+  },
+  {
+   "id": "pua-30021",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58530/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58530",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30021",
+   "kind": "object",
+   "detection": {
+    "score": 0.652,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2435,
+     "y": 0.2673,
+     "w": 0.5586,
+     "h": 0.529
+    },
+    "aspect": 1.4355
+   }
+  },
+  {
+   "id": "pua-30421",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Chinese",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58737/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58737",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30421",
+   "kind": "object",
+   "detection": {
+    "score": 0.412,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.207,
+     "y": 0.2048,
+     "w": 0.5469,
+     "h": 0.5934
+    },
+    "aspect": 1.148
+   }
+  },
+  {
+   "id": "pua-30100",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58524/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58524",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30100",
+   "kind": "object",
+   "detection": {
+    "score": 0.621,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2474,
+     "y": 0.2868,
+     "w": 0.5273,
+     "h": 0.4774
+    },
+    "aspect": 1.4491
+   }
+  },
+  {
+   "id": "pua-30213",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Chinese",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58740/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58740",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30213",
+   "kind": "object",
+   "detection": {
+    "score": 0.378,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2135,
+     "y": 0.2019,
+     "w": 0.5391,
+     "h": 0.6138
+    },
+    "aspect": 1.2308
+   }
+  },
+  {
+   "id": "pua-30220",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60634/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60634",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30220",
+   "kind": "object",
+   "detection": {
+    "score": 0.67,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1758,
+     "y": 0.25,
+     "w": 0.6328,
+     "h": 0.5762
+    },
+    "aspect": 1.3617
+   }
+  },
+  {
+   "id": "pua-30159",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58732/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58732",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30159",
+   "kind": "object",
+   "detection": {
+    "score": 0.666,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2253,
+     "y": 0.247,
+     "w": 0.5586,
+     "h": 0.5383
+    },
+    "aspect": 1.3083
+   }
+  },
+  {
+   "id": "pua-30119",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58536/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58536",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30119",
+   "kind": "object",
+   "detection": {
+    "score": 0.618,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2122,
+     "y": 0.2684,
+     "w": 0.5794,
+     "h": 0.5425
+    },
+    "aspect": 1.4518
+   }
+  },
+  {
+   "id": "pua-30194",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60636/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60636",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30194",
+   "kind": "object",
+   "detection": {
+    "score": 0.628,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1888,
+     "y": 0.309,
+     "w": 0.582,
+     "h": 0.5127
+    },
+    "aspect": 1.3039
+   }
+  },
+  {
+   "id": "pua-30174",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58575/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58575",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30174",
+   "kind": "object",
+   "detection": {
+    "score": 0.441,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1862,
+     "y": 0.2402,
+     "w": 0.5703,
+     "h": 0.5522
+    },
+    "aspect": 1.0421
+   }
+  },
+  {
+   "id": "pua-30279",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60640/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60640",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30279",
+   "kind": "object",
+   "detection": {
+    "score": 0.635,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1862,
+     "y": 0.3215,
+     "w": 0.5938,
+     "h": 0.511
+    },
+    "aspect": 1.2995
+   }
+  },
+  {
+   "id": "pua-30144",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58543/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58543",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30144",
+   "kind": "object",
+   "detection": {
+    "score": 0.531,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2161,
+     "y": 0.266,
+     "w": 0.5703,
+     "h": 0.5094
+    },
+    "aspect": 1.4491
+   }
+  },
+  {
+   "id": "pua-29953",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60849/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60849",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29953",
+   "kind": "object",
+   "detection": {
+    "score": 0.574,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2539,
+     "y": 0.2353,
+     "w": 0.4883,
+     "h": 0.549
+    },
+    "aspect": 1.0756
+   }
+  },
+  {
+   "id": "pua-29207",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61354/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61354",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29207",
+   "kind": "object",
+   "detection": {
+    "score": 0.492,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1862,
+     "y": 0.3503,
+     "w": 0.5938,
+     "h": 0.4836
+    },
+    "aspect": 1.2632
+   }
+  },
+  {
+   "id": "pua-30063",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60896/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60896",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30063",
+   "kind": "object",
+   "detection": {
+    "score": 0.565,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2031,
+     "y": 0.2781,
+     "w": 0.6016,
+     "h": 0.4922
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29875",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60879/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60879",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29875",
+   "kind": "object",
+   "detection": {
+    "score": 0.57,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1979,
+     "y": 0.2901,
+     "w": 0.6016,
+     "h": 0.4608
+    },
+    "aspect": 1.3106
+   }
+  },
+  {
+   "id": "pua-29267",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61366/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61366",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29267",
+   "kind": "object",
+   "detection": {
+    "score": 0.513,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1745,
+     "y": 0.3219,
+     "w": 0.6523,
+     "h": 0.537
+    },
+    "aspect": 1.3219
+   }
+  },
+  {
+   "id": "pua-29672",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61398/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61398",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29672",
+   "kind": "object",
+   "detection": {
+    "score": 0.549,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1979,
+     "y": 0.3262,
+     "w": 0.5716,
+     "h": 0.4947
+    },
+    "aspect": 1.3617
+   }
+  },
+  {
+   "id": "pua-29890",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60856/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60856",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29890",
+   "kind": "object",
+   "detection": {
+    "score": 0.619,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2734,
+     "y": 0.2431,
+     "w": 0.4557,
+     "h": 0.5508
+    },
+    "aspect": 1.0549
+   }
+  },
+  {
+   "id": "pua-29117",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61367/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61367",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29117",
+   "kind": "object",
+   "detection": {
+    "score": 0.6,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1927,
+     "y": 0.2947,
+     "w": 0.6185,
+     "h": 0.5532
+    },
+    "aspect": 1.4601
+   }
+  },
+  {
+   "id": "pua-29787",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61403/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61403",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29787",
+   "kind": "object",
+   "detection": {
+    "score": 0.578,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2096,
+     "y": 0.3271,
+     "w": 0.5755,
+     "h": 0.5093
+    },
+    "aspect": 1.4275
+   }
+  },
+  {
+   "id": "pua-30018",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60877/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60877",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30018",
+   "kind": "object",
+   "detection": {
+    "score": 0.624,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2214,
+     "y": 0.2792,
+     "w": 0.5703,
+     "h": 0.4939
+    },
+    "aspect": 1.3403
+   }
+  },
+  {
+   "id": "pua-29735",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58471/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58471",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29735",
+   "kind": "object",
+   "detection": {
+    "score": 0.502,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2201,
+     "y": 0.2867,
+     "w": 0.5703,
+     "h": 0.4888
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29629",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58487/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58487",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29629",
+   "kind": "object",
+   "detection": {
+    "score": 0.664,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2148,
+     "y": 0.2953,
+     "w": 0.5456,
+     "h": 0.4888
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29764",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58463/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58463",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29764",
+   "kind": "object",
+   "detection": {
+    "score": 0.523,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2266,
+     "y": 0.3005,
+     "w": 0.5612,
+     "h": 0.4594
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29668",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58474/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58474",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29668",
+   "kind": "object",
+   "detection": {
+    "score": 0.64,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2083,
+     "y": 0.2879,
+     "w": 0.5742,
+     "h": 0.4845
+    },
+    "aspect": 1.3241
+   }
+  },
+  {
+   "id": "pua-30017",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60866/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60866",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30017",
+   "kind": "object",
+   "detection": {
+    "score": 0.617,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2839,
+     "y": 0.2652,
+     "w": 0.4596,
+     "h": 0.5185
+    },
+    "aspect": 1.0132
+   }
+  },
+  {
+   "id": "pua-30008",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60872/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60872",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30008",
+   "kind": "object",
+   "detection": {
+    "score": 0.66,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2057,
+     "y": 0.2565,
+     "w": 0.5911,
+     "h": 0.5267
+    },
+    "aspect": 1.1725
+   }
+  },
+  {
+   "id": "pua-29282",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61363/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61363",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29282",
+   "kind": "object",
+   "detection": {
+    "score": 0.494,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.224,
+     "y": 0.3458,
+     "w": 0.5586,
+     "h": 0.4736
+    },
+    "aspect": 1.3083
+   }
+  },
+  {
+   "id": "pua-29832",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60886/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60886",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29832",
+   "kind": "object",
+   "detection": {
+    "score": 0.396,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1966,
+     "y": 0.2738,
+     "w": 0.6146,
+     "h": 0.5033
+    },
+    "aspect": 1.259
+   }
+  },
+  {
+   "id": "pua-29670",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61386/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61386",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29670",
+   "kind": "object",
+   "detection": {
+    "score": 0.563,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1927,
+     "y": 0.3142,
+     "w": 0.6029,
+     "h": 0.5084
+    },
+    "aspect": 1.2973
+   }
+  },
+  {
+   "id": "pua-29729",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58485/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58485",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29729",
+   "kind": "object",
+   "detection": {
+    "score": 0.596,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2318,
+     "y": 0.3022,
+     "w": 0.5391,
+     "h": 0.4767
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29767",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61383/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61383",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29767",
+   "kind": "object",
+   "detection": {
+    "score": 0.554,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2357,
+     "y": 0.3636,
+     "w": 0.5456,
+     "h": 0.4697
+    },
+    "aspect": 1.2929
+   }
+  },
+  {
+   "id": "pua-29863",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61352/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61352",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29863",
+   "kind": "object",
+   "detection": {
+    "score": 0.474,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1875,
+     "y": 0.2823,
+     "w": 0.6497,
+     "h": 0.5766
+    },
+    "aspect": 1.3219
+   }
+  },
+  {
+   "id": "pua-29765",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58465/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58465",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29765",
+   "kind": "object",
+   "detection": {
+    "score": 0.512,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2057,
+     "y": 0.2712,
+     "w": 0.6042,
+     "h": 0.506
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29750",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60834/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60834",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29750",
+   "kind": "object",
+   "detection": {
+    "score": 0.515,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1979,
+     "y": 0.2746,
+     "w": 0.6094,
+     "h": 0.4915
+    },
+    "aspect": 1.3017
+   }
+  },
+  {
+   "id": "pua-30007",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60869/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60869",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30007",
+   "kind": "object",
+   "detection": {
+    "score": 0.446,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2721,
+     "y": 0.2523,
+     "w": 0.4492,
+     "h": 0.5339
+    },
+    "aspect": 1.0199
+   }
+  },
+  {
+   "id": "pua-29878",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61400/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61400",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29878",
+   "kind": "object",
+   "detection": {
+    "score": 0.553,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2135,
+     "y": 0.3179,
+     "w": 0.6003,
+     "h": 0.5265
+    },
+    "aspect": 1.3128
+   }
+  },
+  {
+   "id": "pua-29883",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60840/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60840",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29883",
+   "kind": "object",
+   "detection": {
+    "score": 0.441,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1979,
+     "y": 0.2893,
+     "w": 0.599,
+     "h": 0.5033
+    },
+    "aspect": 1.2843
+   }
+  },
+  {
+   "id": "pua-29266",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61361/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61361",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29266",
+   "kind": "object",
+   "detection": {
+    "score": 0.554,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1875,
+     "y": 0.3191,
+     "w": 0.6172,
+     "h": 0.533
+    },
+    "aspect": 1.369
+   }
+  },
+  {
+   "id": "pua-29779",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61396/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61396",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29779",
+   "kind": "object",
+   "detection": {
+    "score": 0.57,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2253,
+     "y": 0.3203,
+     "w": 0.5221,
+     "h": 0.4751
+    },
+    "aspect": 1.3665
+   }
+  },
+  {
+   "id": "pua-29141",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61380/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61380",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29141",
+   "kind": "object",
+   "detection": {
+    "score": 0.531,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1901,
+     "y": 0.3474,
+     "w": 0.6211,
+     "h": 0.4851
+    },
+    "aspect": 1.2019
+   }
+  },
+  {
+   "id": "pua-29862",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60858/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60858",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29862",
+   "kind": "object",
+   "detection": {
+    "score": 0.554,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2891,
+     "y": 0.2749,
+     "w": 0.4466,
+     "h": 0.511
+    },
+    "aspect": 1.0608
+   }
+  },
+  {
+   "id": "pua-29900",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60864/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60864",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29900",
+   "kind": "object",
+   "detection": {
+    "score": 0.476,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2627,
+     "y": 0.2591,
+     "w": 0.476,
+     "h": 0.543
+    },
+    "aspect": 0.9766
+   }
+  },
+  {
+   "id": "pua-29089",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61375/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61375",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29089",
+   "kind": "object",
+   "detection": {
+    "score": 0.475,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1953,
+     "y": 0.3384,
+     "w": 0.6302,
+     "h": 0.5119
+    },
+    "aspect": 1.3061
+   }
+  },
+  {
+   "id": "pua-29090",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61382/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61382",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29090",
+   "kind": "object",
+   "detection": {
+    "score": 0.447,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2214,
+     "y": 0.3472,
+     "w": 0.5729,
+     "h": 0.4611
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29946",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60881/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60881",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29946",
+   "kind": "object",
+   "detection": {
+    "score": 0.324,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2031,
+     "y": 0.2825,
+     "w": 0.5924,
+     "h": 0.4805
+    },
+    "aspect": 1.2468
+   }
+  },
+  {
+   "id": "pua-29939",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60844/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60844",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29939",
+   "kind": "object",
+   "detection": {
+    "score": 0.56,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2109,
+     "y": 0.2951,
+     "w": 0.5755,
+     "h": 0.4443
+    },
+    "aspect": 1.2057
+   }
+  },
+  {
+   "id": "pua-29982",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60895/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60895",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29982",
+   "kind": "object",
+   "detection": {
+    "score": 0.45,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2096,
+     "y": 0.3,
+     "w": 0.5846,
+     "h": 0.4492
+    },
+    "aspect": 1.219
+   }
+  },
+  {
+   "id": "pua-21231",
+   "source": "Princeton University Art Museum",
+   "title": "Cup and Saucer",
+   "artist": "German",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59347/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59347",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/21231",
+   "kind": "object",
+   "detection": {
+    "score": 0.421,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1237,
+     "y": 0.4936,
+     "w": 0.2435,
+     "h": 0.3412
+    },
+    "aspect": 1.3938
+   }
+  },
+  {
+   "id": "pua-29265",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61358/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61358",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29265",
+   "kind": "object",
+   "detection": {
+    "score": 0.43,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2161,
+     "y": 0.3882,
+     "w": 0.5352,
+     "h": 0.4541
+    },
+    "aspect": 1.331
+   }
+  },
+  {
+   "id": "pua-29766",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58478/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58478",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29766",
+   "kind": "object",
+   "detection": {
+    "score": 0.64,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2161,
+     "y": 0.2936,
+     "w": 0.5469,
+     "h": 0.506
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29669",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58481/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58481",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29669",
+   "kind": "object",
+   "detection": {
+    "score": 0.616,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2409,
+     "y": 0.2763,
+     "w": 0.5404,
+     "h": 0.4853
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29899",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60853/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60853",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29899",
+   "kind": "object",
+   "detection": {
+    "score": 0.663,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2708,
+     "y": 0.2507,
+     "w": 0.4596,
+     "h": 0.5322
+    },
+    "aspect": 1.0756
+   }
+  },
+  {
+   "id": "pua-30042",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60890/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60890",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30042",
+   "kind": "object",
+   "detection": {
+    "score": 0.535,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1914,
+     "y": 0.2831,
+     "w": 0.599,
+     "h": 0.4917
+    },
+    "aspect": 1.2715
+   }
+  },
+  {
+   "id": "pua-29775",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58468/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58468",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29775",
+   "kind": "object",
+   "detection": {
+    "score": 0.583,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2201,
+     "y": 0.3074,
+     "w": 0.5625,
+     "h": 0.4594
+    },
+    "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-29118",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61371/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61371",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29118",
+   "kind": "object",
+   "detection": {
+    "score": 0.475,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2018,
+     "y": 0.3138,
+     "w": 0.6029,
+     "h": 0.5319
+    },
+    "aspect": 1.3617
+   }
+  },
+  {
+   "id": "pua-29980",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60883/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60883",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29980",
+   "kind": "object",
+   "detection": {
+    "score": 0.501,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1992,
+     "y": 0.2848,
+     "w": 0.5964,
+     "h": 0.4868
+    },
+    "aspect": 1.2715
+   }
+  },
+  {
+   "id": "pua-29708",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60838/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60838",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29708",
+   "kind": "object",
+   "detection": {
+    "score": 0.388,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2135,
+     "y": 0.2825,
+     "w": 0.5703,
+     "h": 0.4932
+    },
+    "aspect": 1.3151
+   }
+  },
+  {
+   "id": "pua-29873",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60860/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60860",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29873",
+   "kind": "object",
+   "detection": {
+    "score": 0.609,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2786,
+     "y": 0.2543,
+     "w": 0.4518,
+     "h": 0.5286
+    },
+    "aspect": 1.0226
+   }
+  },
+  {
+   "id": "pua-29876",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60892/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60892",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29876",
+   "kind": "object",
+   "detection": {
+    "score": 0.614,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2279,
+     "y": 0.2718,
+     "w": 0.5391,
+     "h": 0.5043
+    },
+    "aspect": 1.3128
+   }
+  },
+  {
+   "id": "pua-29778",
+   "source": "Princeton University Art Museum",
+   "title": "Small Cup",
+   "artist": "Unknown maker",
+   "year": 0,
+   "dateDisplay": "0",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61392/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV61392",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/29778",
+   "kind": "object",
+   "detection": {
+    "score": 0.631,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1862,
+     "y": 0.2983,
+     "w": 0.6042,
+     "h": 0.5685
+    },
+    "aspect": 1.4409
+   }
+  },
+  {
    "id": "mia-3851",
    "source": "Minneapolis Institute of Art",
    "title": "Wine cup",
@@ -1578,6 +4332,195 @@
    }
   },
   {
+   "id": "pua-22934",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 1,
+   "dateDisplay": "1st–2nd century CE",
+   "medium": "Opaque white glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-239/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-239",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22934",
+   "kind": "object",
+   "detection": {
+    "score": 0.297,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2352,
+     "y": 0.3555,
+     "w": 0.5264,
+     "h": 0.3216
+    },
+    "aspect": 0.8138
+   }
+  },
+  {
+   "id": "pua-22932",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 1,
+   "dateDisplay": "1st century CE",
+   "medium": "Transparent bluish glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-236/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-236",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22932",
+   "kind": "object",
+   "detection": {
+    "score": 0.462,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2053,
+     "y": 0.2917,
+     "w": 0.5376,
+     "h": 0.3815
+    },
+    "aspect": 0.8307
+   }
+  },
+  {
+   "id": "pua-22965",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Roman",
+   "year": 1,
+   "dateDisplay": "1st century CE",
+   "medium": "Transparent light green glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-241/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-241",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22965",
+   "kind": "object",
+   "detection": {
+    "score": 0.208,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2256,
+     "y": 0.3633,
+     "w": 0.5777,
+     "h": 0.3971
+    },
+    "aspect": 0.8542
+   }
+  },
+  {
+   "id": "pua-22969",
+   "source": "Princeton University Art Museum",
+   "title": "Cup (Modiolus)",
+   "artist": "Unknown maker",
+   "year": 1,
+   "dateDisplay": "1st century CE",
+   "medium": "Transparent light green glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-252/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-252",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22969",
+   "kind": "object",
+   "detection": {
+    "score": 0.38,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1341,
+     "y": 0.2904,
+     "w": 0.7088,
+     "h": 0.5299
+    },
+    "aspect": 0.8451
+   }
+  },
+  {
+   "id": "pua-38924",
+   "source": "Princeton University Art Museum",
+   "title": "Cup with Dionysian scene",
+   "artist": "Roman",
+   "year": 1,
+   "dateDisplay": "early 1st century CE",
+   "medium": "Gilt silver",
+   "classification": "Metal",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/2000-356_A2/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/2000-356_A2",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/38924",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.423,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1992,
+     "y": 0.2195,
+     "w": 0.5612,
+     "h": 0.6568
+    },
+    "aspect": 1.2673
+   }
+  },
+  {
+   "id": "pua-19506",
+   "source": "Princeton University Art Museum",
+   "title": "“Hofheim” Cup",
+   "artist": "Unknown maker",
+   "year": 1,
+   "dateDisplay": "1st century CE",
+   "medium": "Transparent light blue glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1930-338/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1930-338",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/19506",
+   "kind": "object",
+   "detection": {
+    "score": 0.354,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2409,
+     "y": 0.2294,
+     "w": 0.5026,
+     "h": 0.5073
+    },
+    "aspect": 1.2407
+   }
+  },
+  {
+   "id": "pua-30096",
+   "source": "Princeton University Art Museum",
+   "title": "“Hofheim” cup",
+   "artist": "Unknown maker",
+   "year": 1,
+   "dateDisplay": "1st century CE",
+   "medium": "Transparent blue glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1966-118/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1966-118",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30096",
+   "kind": "object",
+   "detection": {
+    "score": 0.238,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2706,
+     "y": 0.3542,
+     "w": 0.4211,
+     "h": 0.3359
+    },
+    "aspect": 0.8997
+   }
+  },
+  {
    "id": "aic-61921",
    "source": "Art Institute of Chicago",
    "title": "Bowl or Cup",
@@ -1633,6 +4576,33 @@
    }
   },
   {
+   "id": "pua-30312",
+   "source": "Princeton University Art Museum",
+   "title": "Miniature Cup",
+   "artist": "Roman",
+   "year": 200,
+   "dateDisplay": "3rd–4th century CE",
+   "medium": "Yellow-green glass",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV004562/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV004562",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30312",
+   "kind": "object",
+   "detection": {
+    "score": 0.279,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2487,
+     "y": 0.3095,
+     "w": 0.4896,
+     "h": 0.4594
+    },
+    "aspect": 1.0564
+   }
+  },
+  {
    "id": "aic-59699",
    "source": "Art Institute of Chicago",
    "title": "Beaker or Cup",
@@ -1657,6 +4627,33 @@
      "h": 0.7513
     },
     "aspect": 0.8359
+   }
+  },
+  {
+   "id": "pua-22937",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Roman",
+   "year": 271,
+   "dateDisplay": "late 3rd–5th century CE",
+   "medium": "Transparent light yellow-green glass; few sandy impurities",
+   "classification": "Glass",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-242/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/y1946-242",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/22937",
+   "kind": "object",
+   "detection": {
+    "score": 0.462,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2625,
+     "y": 0.362,
+     "w": 0.4601,
+     "h": 0.3581
+    },
+    "aspect": 0.7839
    }
   },
   {
@@ -1687,6 +4684,33 @@
    }
   },
   {
+   "id": "pua-37663",
+   "source": "Princeton University Art Museum",
+   "title": "Deep cup",
+   "artist": "Nasca",
+   "year": 330,
+   "dateDisplay": "330–430 CE",
+   "medium": "Ceramic with polychrome slip",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV014365/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV014365",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/37663",
+   "kind": "object",
+   "detection": {
+    "score": 0.313,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1966,
+     "y": 0.2982,
+     "w": 0.6212,
+     "h": 0.5117
+    },
+    "aspect": 0.9076
+   }
+  },
+  {
    "id": "cma-139699",
    "source": "Cleveland Museum of Art",
    "title": "Kero (Waisted Cup)",
@@ -1714,6 +4738,60 @@
    }
   },
   {
+   "id": "pua-32307",
+   "source": "Princeton University Art Museum",
+   "title": "Kero cup",
+   "artist": "Wari",
+   "year": 500,
+   "dateDisplay": "500–1000 CE",
+   "medium": "Ceramic with polychrome slip",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV015988/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV015988",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/32307",
+   "kind": "object",
+   "detection": {
+    "score": 0.335,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1548,
+     "y": 0.168,
+     "w": 0.7086,
+     "h": 0.7188
+    },
+    "aspect": 0.8581
+   }
+  },
+  {
+   "id": "pua-32350",
+   "source": "Princeton University Art Museum",
+   "title": "Kero cup",
+   "artist": "Wari",
+   "year": 500,
+   "dateDisplay": "500–1000 CE",
+   "medium": "Ceramic with polychrome slip",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV015987/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV015987",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/32350",
+   "kind": "object",
+   "detection": {
+    "score": 0.27,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1596,
+     "y": 0.1706,
+     "w": 0.7042,
+     "h": 0.724
+    },
+    "aspect": 0.832
+   }
+  },
+  {
    "id": "cma-361651",
    "source": "Cleveland Museum of Art",
    "title": "Cup with Four Faces",
@@ -1738,6 +4816,60 @@
      "h": 0.5533
     },
     "aspect": 1.0622
+   }
+  },
+  {
+   "id": "pua-33451",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Avar",
+   "year": 600,
+   "dateDisplay": "7th century CE",
+   "medium": "Ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42569/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42569",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/33451",
+   "kind": "object",
+   "detection": {
+    "score": 0.213,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2083,
+     "y": 0.3211,
+     "w": 0.5365,
+     "h": 0.4593
+    },
+    "aspect": 1.0407
+   }
+  },
+  {
+   "id": "pua-16677",
+   "source": "Princeton University Art Museum",
+   "title": "Drinking cup",
+   "artist": "Maya (Chocholá style)",
+   "year": 600,
+   "dateDisplay": "600–900",
+   "medium": "Orangeware with buff slip",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMANX25_250421_20917/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMANX25_250421_20917",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/16677",
+   "kind": "object",
+   "detection": {
+    "score": 0.272,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2344,
+     "y": 0.2882,
+     "w": 0.5247,
+     "h": 0.5122
+    },
+    "aspect": 1.3333
    }
   },
   {
@@ -2096,6 +5228,33 @@
    }
   },
   {
+   "id": "met-449745",
+   "source": "The Met",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 800,
+   "dateDisplay": "9th–10th century",
+   "medium": "Earthenware; unglazed",
+   "classification": "Ceramics",
+   "image": "https://images.metmuseum.org/CRDImages/is/web-large/LC-40_170_50.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/449745",
+   "kind": "object",
+   "detection": {
+    "score": 0.297,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2333,
+     "y": 0.265,
+     "w": 0.5833,
+     "h": 0.565
+    },
+    "aspect": 1
+   }
+  },
+  {
    "id": "met-452796",
    "source": "The Met",
    "title": "Cup",
@@ -2392,6 +5551,60 @@
      "h": 0.4389
     },
     "aspect": 1.4222
+   }
+  },
+  {
+   "id": "pua-134530",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Chinese",
+   "year": 960,
+   "dateDisplay": "960",
+   "medium": "Dehua ware, porcelain with clear glaze",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMSTU2018_50389/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMSTU2018_50389",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/134530",
+   "kind": "object",
+   "detection": {
+    "score": 0.462,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2083,
+     "y": 0.3478,
+     "w": 0.5885,
+     "h": 0.5217
+    },
+    "aspect": 1.3357
+   }
+  },
+  {
+   "id": "pua-134531",
+   "source": "Princeton University Art Museum",
+   "title": "Small cup",
+   "artist": "Chinese",
+   "year": 960,
+   "dateDisplay": "960",
+   "medium": "Ceramic with qinbai glaze",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMSTU2018_50407/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMSTU2018_50407",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/134531",
+   "kind": "object",
+   "detection": {
+    "score": 0.699,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.263,
+     "y": 0.408,
+     "w": 0.4766,
+     "h": 0.4774
+    },
+    "aspect": 1.3333
    }
   },
   {
@@ -2771,6 +5984,60 @@
      "h": 0.6225
     },
     "aspect": 1.1834
+   }
+  },
+  {
+   "id": "pua-36393",
+   "source": "Princeton University Art Museum",
+   "title": "Incised cup and inlaid cupstand",
+   "artist": "Korean",
+   "year": 1100,
+   "dateDisplay": "12th–13th century",
+   "medium": "Ceramic with inlaid and incised designs under celadon glaze",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/1998-254_GS/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/1998-254_GS",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/36393",
+   "kind": "object",
+   "detection": {
+    "score": 0.151,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2253,
+     "y": 0.0878,
+     "w": 0.5586,
+     "h": 0.5978
+    },
+    "aspect": 1.1834
+   }
+  },
+  {
+   "id": "pua-30335",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Korean",
+   "year": 1100,
+   "dateDisplay": "12th century",
+   "medium": "Ceramic with incised floral designs under celadon glaze",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV022971/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV022971",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30335",
+   "kind": "object",
+   "detection": {
+    "score": 0.44,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1602,
+     "y": 0.2644,
+     "w": 0.6836,
+     "h": 0.5848
+    },
+    "aspect": 1.1944
    }
   },
   {
@@ -3486,6 +6753,33 @@
    }
   },
   {
+   "id": "pua-21254",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "German",
+   "year": 1500,
+   "dateDisplay": "1500",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59655/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59655",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/21254",
+   "kind": "object",
+   "detection": {
+    "score": 0.395,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2201,
+     "y": 0.2383,
+     "w": 0.4909,
+     "h": 0.5514
+    },
+    "aspect": 1.1963
+   }
+  },
+  {
    "id": "vam-O128862",
    "source": "Victoria and Albert Museum",
    "title": "Font Cup",
@@ -3539,6 +6833,33 @@
      "h": 0.6111
     },
     "aspect": 1.3333
+   }
+  },
+  {
+   "id": "nga-30263",
+   "source": "National Gallery of Art",
+   "title": "Cup",
+   "artist": "Wenzel Jamnitzer I",
+   "year": 1508,
+   "dateDisplay": "1508",
+   "medium": "etching",
+   "classification": "Print",
+   "image": "https://api.nga.gov/iiif/94204d1f-616e-4b84-ae29-9d24271d1ccb/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/94204d1f-616e-4b84-ae29-9d24271d1ccb",
+   "width": 3477,
+   "height": 3978,
+   "url": "https://www.nga.gov/collection/art-object-page.30263.html",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.245,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0179,
+     "y": 0.0247,
+     "w": 0.9702,
+     "h": 0.9727
+    },
+    "aspect": 0.875
    }
   },
   {
@@ -3596,6 +6917,33 @@
    }
   },
   {
+   "id": "nga-53313",
+   "source": "National Gallery of Art",
+   "title": "Stem Cup",
+   "artist": "Chinese Ming Dynasty",
+   "year": 1522,
+   "dateDisplay": "Jiajing period, 1522/1566",
+   "medium": "porcelain with enamels on the biscuit",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/93579da2-6b3d-4e1c-9433-f456fbf3172a/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/93579da2-6b3d-4e1c-9433-f456fbf3172a",
+   "width": 1564,
+   "height": 1200,
+   "url": "https://www.nga.gov/collection/art-object-page.53313.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.413,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.0859,
+     "y": 0.1339,
+     "w": 0.806,
+     "h": 0.8
+    },
+    "aspect": 1.3017
+   }
+  },
+  {
    "id": "cma-128062",
    "source": "Cleveland Museum of Art",
    "title": "Double Cup (Mazer)",
@@ -3620,6 +6968,60 @@
      "h": 0.6576
     },
     "aspect": 0.901
+   }
+  },
+  {
+   "id": "pua-18085",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Italian",
+   "year": 1530,
+   "dateDisplay": "1530–5",
+   "medium": "Lustreware",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60097/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60097",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/18085",
+   "kind": "object",
+   "detection": {
+    "score": 0.176,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2044,
+     "y": 0.0979,
+     "w": 0.5625,
+     "h": 0.7608
+    },
+    "aspect": 1.0741
+   }
+  },
+  {
+   "id": "nga-229508",
+   "source": "National Gallery of Art",
+   "title": "Coconut Cup with Silver Gilt Mounts",
+   "artist": "Netherlandish 16th Century",
+   "year": 1540,
+   "dateDisplay": "c. 1540",
+   "medium": "coconut mounted in gilded silver",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/54b4abef-e48c-47d3-9d70-930a505a2050/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/54b4abef-e48c-47d3-9d70-930a505a2050",
+   "width": 9232,
+   "height": 13314,
+   "url": "https://www.nga.gov/collection/art-object-page.229508.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.221,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2274,
+     "y": 0.1862,
+     "w": 0.5207,
+     "h": 0.7578
+    },
+    "aspect": 0.6927
    }
   },
   {
@@ -4176,6 +7578,33 @@
    }
   },
   {
+   "id": "met-436636",
+   "source": "The Met",
+   "title": "Still Life with a Glass and Oysters",
+   "artist": "Jan Davidsz de Heem",
+   "year": 1635,
+   "dateDisplay": "ca. 1640",
+   "medium": "Oil on wood",
+   "classification": "Paintings",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP147903.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/436636",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.159,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2453,
+     "y": 0.1584,
+     "w": 0.5346,
+     "h": 0.5008
+    },
+    "aspect": 0.7632
+   }
+  },
+  {
    "id": "met-193573",
    "source": "The Met",
    "title": "Cup",
@@ -4477,6 +7906,60 @@
      "h": 0.5331
     },
     "aspect": 1.5391
+   }
+  },
+  {
+   "id": "nga-1747",
+   "source": "National Gallery of Art",
+   "title": "Wine Cup",
+   "artist": "Chinese Qing Dynasty",
+   "year": 1662,
+   "dateDisplay": "Kangxi period, 1662/1722",
+   "medium": "porcelain with famille verte and famille jaune enamels on the biscuit",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/9f6484a2-7933-4398-85fa-1ca086168766/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/9f6484a2-7933-4398-85fa-1ca086168766",
+   "width": 1533,
+   "height": 1200,
+   "url": "https://www.nga.gov/collection/art-object-page.1747.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.458,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.0768,
+     "y": 0.1678,
+     "w": 0.7813,
+     "h": 0.6894
+    },
+    "aspect": 1.2757
+   }
+  },
+  {
+   "id": "nga-1755",
+   "source": "National Gallery of Art",
+   "title": "Wine Cup",
+   "artist": "Chinese Qing Dynasty",
+   "year": 1662,
+   "dateDisplay": "Kangxi period, 1662/1722",
+   "medium": "porcelain with famille verte and famille jaune enamels on the biscuit",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/be2e7d18-c775-4ae4-a4f1-3a8bab24a4c6/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/be2e7d18-c775-4ae4-a4f1-3a8bab24a4c6",
+   "width": 1539,
+   "height": 1200,
+   "url": "https://www.nga.gov/collection/art-object-page.1755.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.53,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.0898,
+     "y": 0.1285,
+     "w": 0.7435,
+     "h": 0.7479
+    },
+    "aspect": 1.2821
    }
   },
   {
@@ -5364,34 +8847,6 @@
    }
   },
   {
-   "id": "mia-20975",
-   "source": "Minneapolis Institute of Art",
-   "title": "Cup",
-   "artist": "Switzerland",
-   "year": 1700,
-   "dateDisplay": "18th century",
-   "medium": "Glass",
-   "classification": "Glass",
-   "image": "https://1.api.artsmia.org/800/20975.jpg",
-   "iiif": null,
-   "width": 2399,
-   "height": 2152,
-   "url": "https://collections.artsmia.org/art/20975",
-   "license": "Public domain",
-   "kind": "object",
-   "detection": {
-    "score": 0.716,
-    "label": "a photo of a cup",
-    "box": {
-     "x": 0.1745,
-     "y": 0.2758,
-     "w": 0.6563,
-     "h": 0.5762
-    },
-    "aspect": 1.1147
-   }
-  },
-  {
    "id": "mia-20977",
    "source": "Minneapolis Institute of Art",
    "title": "Cup",
@@ -5415,6 +8870,34 @@
      "y": 0.2046,
      "w": 0.6771,
      "h": 0.611
+    },
+    "aspect": 1.1147
+   }
+  },
+  {
+   "id": "mia-20975",
+   "source": "Minneapolis Institute of Art",
+   "title": "Cup",
+   "artist": "Switzerland",
+   "year": 1700,
+   "dateDisplay": "18th century",
+   "medium": "Glass",
+   "classification": "Glass",
+   "image": "https://1.api.artsmia.org/800/20975.jpg",
+   "iiif": null,
+   "width": 2399,
+   "height": 2152,
+   "url": "https://collections.artsmia.org/art/20975",
+   "license": "Public domain",
+   "kind": "object",
+   "detection": {
+    "score": 0.716,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1745,
+     "y": 0.2758,
+     "w": 0.6563,
+     "h": 0.5762
     },
     "aspect": 1.1147
    }
@@ -5917,6 +9400,33 @@
    }
   },
   {
+   "id": "nga-53355",
+   "source": "National Gallery of Art",
+   "title": "Cup",
+   "artist": "Chinese Qing Dynasty",
+   "year": 1723,
+   "dateDisplay": "Yongzheng period, 1723/1735",
+   "medium": "porcelain with overglaze famille rose enamels",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/4a8215cf-ad42-4ff1-bb75-65bb07f97994/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/4a8215cf-ad42-4ff1-bb75-65bb07f97994",
+   "width": 1600,
+   "height": 1040,
+   "url": "https://www.nga.gov/collection/art-object-page.53355.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.613,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.0807,
+     "y": 0.1002,
+     "w": 0.8346,
+     "h": 0.7956
+    },
+    "aspect": 1.5391
+   }
+  },
+  {
    "id": "mia-21325",
    "source": "Minneapolis Institute of Art",
    "title": "Presentation cup",
@@ -6109,6 +9619,33 @@
    }
   },
   {
+   "id": "pua-34648",
+   "source": "Princeton University Art Museum",
+   "title": "Large Cup",
+   "artist": "German",
+   "year": 1735,
+   "dateDisplay": "ca. 1740–50",
+   "medium": "Red porcelaneous stoneware",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60077/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60077",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34648",
+   "kind": "object",
+   "detection": {
+    "score": 0.437,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0924,
+     "y": 0.2373,
+     "w": 0.7409,
+     "h": 0.6102
+    },
+    "aspect": 1.6271
+   }
+  },
+  {
    "id": "cma-130130",
    "source": "Cleveland Museum of Art",
    "title": "Cup with Daoist Figures",
@@ -6191,6 +9728,33 @@
    }
   },
   {
+   "id": "pua-35031",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Meissen Porcelain Manufactory",
+   "year": 1740,
+   "dateDisplay": "ca. 1745–50",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/inv0234/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/inv0234",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/35031",
+   "kind": "object",
+   "detection": {
+    "score": 0.469,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2839,
+     "y": 0.3288,
+     "w": 0.4609,
+     "h": 0.4736
+    },
+    "aspect": 1.5029
+   }
+  },
+  {
    "id": "mia-14358",
    "source": "Minneapolis Institute of Art",
    "title": "Cup and saucer",
@@ -6244,6 +9808,33 @@
      "h": 0.7503
     },
     "aspect": 1.0145
+   }
+  },
+  {
+   "id": "nga-1578",
+   "source": "National Gallery of Art",
+   "title": "Corner-Cupboard (encoignure)",
+   "artist": "Jean Desforges",
+   "year": 1745,
+   "dateDisplay": "probably 1745/1749",
+   "medium": "veneered on oak, stained black, with ebonized wood, sycamore and kingwood veneers; japanned on each door with _vernis Martin_; gilded bronze mounts; black and gold Portor marble top",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/d494b2b9-c428-4cc3-a38e-ffc3a1b36659/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/d494b2b9-c428-4cc3-a38e-ffc3a1b36659",
+   "width": 1070,
+   "height": 1200,
+   "url": "https://www.nga.gov/collection/art-object-page.1578.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.16,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1168,
+     "y": 0.1172,
+     "w": 0.7562,
+     "h": 0.7904
+    },
+    "aspect": 0.8919
    }
   },
   {
@@ -6468,6 +10059,60 @@
    }
   },
   {
+   "id": "pua-18785",
+   "source": "Princeton University Art Museum",
+   "title": "Cup and Saucer",
+   "artist": "Lowestoft Porcelain Factory",
+   "year": 1757,
+   "dateDisplay": "1757",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58411/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58411",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/18785",
+   "kind": "object",
+   "detection": {
+    "score": 0.599,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.0716,
+     "y": 0.5702,
+     "w": 0.2786,
+     "h": 0.2809
+    },
+    "aspect": 1.6101
+   }
+  },
+  {
+   "id": "pua-34773",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Josiah Wedgwood and Sons",
+   "year": 1759,
+   "dateDisplay": "1759",
+   "medium": "Jasperware",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58826/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58826",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34773",
+   "kind": "object",
+   "detection": {
+    "score": 0.472,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.194,
+     "y": 0.1662,
+     "w": 0.6016,
+     "h": 0.65
+    },
+    "aspect": 1.0378
+   }
+  },
+  {
    "id": "mia-14320",
    "source": "Minneapolis Institute of Art",
    "title": "Cup and saucer",
@@ -6603,6 +10248,33 @@
      "h": 0.3071
     },
     "aspect": 1.5515
+   }
+  },
+  {
+   "id": "met-203000",
+   "source": "The Met",
+   "title": "Cup (gobelet)",
+   "artist": "Sèvres Manufactory",
+   "year": 1765,
+   "dateDisplay": "1765",
+   "medium": "Soft-paste porcelain",
+   "classification": "Ceramics-Porcelain",
+   "image": "https://images.metmuseum.org/CRDImages/es/web-large/ES1912.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/203000",
+   "kind": "object",
+   "detection": {
+    "score": 0.547,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.6017,
+     "y": 0.4095,
+     "w": 0.3417,
+     "h": 0.5543
+    },
+    "aspect": 1.6713
    }
   },
   {
@@ -6743,6 +10415,33 @@
    }
   },
   {
+   "id": "pua-21239",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Ludwigsburg Pottery & Porcelain Factory",
+   "year": 1771,
+   "dateDisplay": "late 18th century",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59356/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59356",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/21239",
+   "kind": "object",
+   "detection": {
+    "score": 0.317,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.151,
+     "y": 0.1808,
+     "w": 0.6758,
+     "h": 0.671
+    },
+    "aspect": 1.2508
+   }
+  },
+  {
    "id": "aic-22443",
    "source": "Art Institute of Chicago",
    "title": "Cup and Saucer",
@@ -6797,6 +10496,60 @@
    }
   },
   {
+   "id": "pua-17449",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Caughley Porcelain Factory",
+   "year": 1775,
+   "dateDisplay": "1775–90",
+   "medium": "Soapstone porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58886/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58886",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/17449",
+   "kind": "object",
+   "detection": {
+    "score": 0.655,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1979,
+     "y": 0.2047,
+     "w": 0.582,
+     "h": 0.5654
+    },
+    "aspect": 1.2886
+   }
+  },
+  {
+   "id": "pua-34720",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Spode Ceramic Works",
+   "year": 1776,
+   "dateDisplay": "1776",
+   "medium": "Earthenware",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59710/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59710",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34720",
+   "kind": "object",
+   "detection": {
+    "score": 0.483,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.224,
+     "y": 0.2303,
+     "w": 0.5195,
+     "h": 0.5781
+    },
+    "aspect": 1.187
+   }
+  },
+  {
    "id": "aic-135743",
    "source": "Art Institute of Chicago",
    "title": "Cup and Saucer",
@@ -6821,6 +10574,33 @@
      "h": 0.38
     },
     "aspect": 1.3264
+   }
+  },
+  {
+   "id": "pua-35032",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "German",
+   "year": 1780,
+   "dateDisplay": "1780s",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59487/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV59487",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/35032",
+   "kind": "object",
+   "detection": {
+    "score": 0.554,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.207,
+     "y": 0.2758,
+     "w": 0.5716,
+     "h": 0.4597
+    },
+    "aspect": 1.2387
    }
   },
   {
@@ -6877,6 +10657,33 @@
      "h": 0.2379
     },
     "aspect": 1.6916
+   }
+  },
+  {
+   "id": "pua-34788",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Lowestoft Porcelain Factory",
+   "year": 1783,
+   "dateDisplay": "1783",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58612/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV58612",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/34788",
+   "kind": "object",
+   "detection": {
+    "score": 0.377,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1641,
+     "y": 0.2508,
+     "w": 0.6693,
+     "h": 0.577
+    },
+    "aspect": 1.259
    }
   },
   {
@@ -7371,6 +11178,87 @@
    }
   },
   {
+   "id": "pua-24287",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Unknown maker",
+   "year": 1800,
+   "dateDisplay": "19th century",
+   "medium": "Alloy",
+   "classification": "Metal",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV91181/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV91181",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/24287",
+   "kind": "object",
+   "detection": {
+    "score": 0.494,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.194,
+     "y": 0.2492,
+     "w": 0.6172,
+     "h": 0.5604
+    },
+    "aspect": 1.1601
+   }
+  },
+  {
+   "id": "pua-24038",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Artist unrecorded",
+   "year": 1800,
+   "dateDisplay": "before 1924",
+   "medium": "Wood and stain or paint",
+   "classification": "Vessels",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV008287/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV008287",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/24038",
+   "kind": "object",
+   "detection": {
+    "score": 0.377,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1739,
+     "y": 0.2565,
+     "w": 0.6118,
+     "h": 0.5482
+    },
+    "aspect": 0.8385
+   }
+  },
+  {
+   "id": "nga-53366",
+   "source": "National Gallery of Art",
+   "title": "Raku Tea Bowl",
+   "artist": "Japanese Edo Period",
+   "year": 1800,
+   "dateDisplay": "late Edo period, 19th century",
+   "medium": "glazed earthenware",
+   "classification": "Decorative Art",
+   "image": "https://api.nga.gov/iiif/1d065abf-043d-4f31-ae38-ee4155ce0668/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/1d065abf-043d-4f31-ae38-ee4155ce0668",
+   "width": 1548,
+   "height": 1200,
+   "url": "https://www.nga.gov/collection/art-object-page.53366.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.138,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.0664,
+     "y": 0.0839,
+     "w": 0.8555,
+     "h": 0.8322
+    },
+    "aspect": 1.2886
+   }
+  },
+  {
    "id": "vam-O234969",
    "source": "Victoria and Albert Museum",
    "title": "Cup (choku)",
@@ -7732,6 +11620,33 @@
      "h": 0.6536
     },
     "aspect": 0.7995
+   }
+  },
+  {
+   "id": "met-2784",
+   "source": "The Met",
+   "title": "Cup",
+   "artist": "British (American market)",
+   "year": 1801,
+   "dateDisplay": "ca. 1804–ca. 1835",
+   "medium": "Porcelain, transfer-printed",
+   "classification": "Cup",
+   "image": "https://images.metmuseum.org/CRDImages/ad/web-large/200937.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/2784",
+   "kind": "object",
+   "detection": {
+    "score": 0.507,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1653,
+     "y": 0.1464,
+     "w": 0.6912,
+     "h": 0.749
+    },
+    "aspect": 1.2531
    }
   },
   {
@@ -8178,6 +12093,33 @@
    }
   },
   {
+   "id": "pua-21257",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Kornilov Brothers Porcelain Factory",
+   "year": 1835,
+   "dateDisplay": "1835",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60589/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60589",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/21257",
+   "kind": "object",
+   "detection": {
+    "score": 0.471,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2083,
+     "y": 0.2845,
+     "w": 0.5573,
+     "h": 0.5451
+    },
+    "aspect": 1.3083
+   }
+  },
+  {
    "id": "aic-38985",
    "source": "Art Institute of Chicago",
    "title": "Articles of China on Four Shelves",
@@ -8419,6 +12361,60 @@
      "h": 0.4231
     },
     "aspect": 0.75
+   }
+  },
+  {
+   "id": "pua-27909",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Nicephorus Perenni",
+   "year": 1850,
+   "dateDisplay": "Modern era",
+   "medium": "Glazed ceramic",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42574/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV42574",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/27909",
+   "kind": "object",
+   "detection": {
+    "score": 0.18,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2099,
+     "y": 0.2904,
+     "w": 0.5769,
+     "h": 0.4766
+    },
+    "aspect": 0.8125
+   }
+  },
+  {
+   "id": "pua-62548",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Dakota",
+   "year": 1850,
+   "dateDisplay": "before 1882",
+   "medium": "Wood",
+   "classification": "Vessels",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV009971/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV009971",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/62548",
+   "kind": "object",
+   "detection": {
+    "score": 0.145,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1198,
+     "y": 0.2657,
+     "w": 0.763,
+     "h": 0.5161
+    },
+    "aspect": 1.4573
    }
   },
   {
@@ -8722,6 +12718,33 @@
    }
   },
   {
+   "id": "nga-46621",
+   "source": "National Gallery of Art",
+   "title": "Still Life",
+   "artist": "Henri Fantin-Latour",
+   "year": 1866,
+   "dateDisplay": "1866",
+   "medium": "oil on canvas",
+   "classification": "Painting",
+   "image": "https://api.nga.gov/iiif/d038e9a3-c6f1-459c-9662-522288a2f720/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/d038e9a3-c6f1-459c-9662-522288a2f720",
+   "width": 5848,
+   "height": 4755,
+   "url": "https://www.nga.gov/collection/art-object-page.46621.html",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.228,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.6654,
+     "y": 0.6912,
+     "w": 0.1354,
+     "h": 0.1168
+    },
+    "aspect": 1.2288
+   }
+  },
+  {
    "id": "vam-O228533",
    "source": "Victoria and Albert Museum",
    "title": "Cup",
@@ -8747,6 +12770,33 @@
      "h": 0.3785
     },
     "aspect": 1.3333
+   }
+  },
+  {
+   "id": "pua-35156",
+   "source": "Princeton University Art Museum",
+   "title": "Basketry cup",
+   "artist": "Lingít",
+   "year": 1870,
+   "dateDisplay": "before 1883",
+   "medium": "Spruce root twining with grass false embroidery",
+   "classification": "Textiles",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV009784/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV009784",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/35156",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.119,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1628,
+     "y": 0.2044,
+     "w": 0.6852,
+     "h": 0.625
+    },
+    "aspect": 0.9596
    }
   },
   {
@@ -8805,6 +12855,33 @@
    }
   },
   {
+   "id": "pua-30114",
+   "source": "Princeton University Art Museum",
+   "title": "Coffee Cup",
+   "artist": "Willets Pottery",
+   "year": 1871,
+   "dateDisplay": "late 19th century",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60643/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60643",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/30114",
+   "kind": "object",
+   "detection": {
+    "score": 0.547,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2096,
+     "y": 0.2384,
+     "w": 0.6133,
+     "h": 0.6124
+    },
+    "aspect": 1.4884
+   }
+  },
+  {
    "id": "vam-O376423",
    "source": "Victoria and Albert Museum",
    "title": "Cup",
@@ -8858,6 +12935,33 @@
      "h": 0.8984
     },
     "aspect": 0.6667
+   }
+  },
+  {
+   "id": "met-435884",
+   "source": "The Met",
+   "title": "Still Life with Jar, Cup, and Apples",
+   "artist": "Paul Cézanne",
+   "year": 1872,
+   "dateDisplay": "ca. 1877",
+   "medium": "Oil on canvas",
+   "classification": "Paintings",
+   "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130322.jpg",
+   "iiif": null,
+   "width": null,
+   "height": null,
+   "url": "https://www.metmuseum.org/art/collection/search/435884",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.207,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.3967,
+     "y": 0.2982,
+     "w": 0.1933,
+     "h": 0.1785
+    },
+    "aspect": 1.217
    }
   },
   {
@@ -8942,6 +13046,60 @@
    }
   },
   {
+   "id": "pua-140308",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Korean",
+   "year": 1875,
+   "dateDisplay": "late 19th–early 20th century",
+   "medium": "Turned brass",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMANX23_7633/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/PUAMANX23_7633",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/140308",
+   "kind": "object",
+   "detection": {
+    "score": 0.356,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2591,
+     "y": 0.327,
+     "w": 0.4857,
+     "h": 0.4504
+    },
+    "aspect": 1.3357
+   }
+  },
+  {
+   "id": "pua-36449",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Artist unrecorded",
+   "year": 1875,
+   "dateDisplay": "late 19th-20th century",
+   "medium": "Wood and metal",
+   "classification": "Containers",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/1998-549/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/1998-549",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/36449",
+   "kind": "object",
+   "detection": {
+    "score": 0.458,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0785,
+     "y": 0.0742,
+     "w": 0.8402,
+     "h": 0.8372
+    },
+    "aspect": 0.9128
+   }
+  },
+  {
    "id": "vam-O248775",
    "source": "Victoria and Albert Museum",
    "title": "Cup",
@@ -8967,6 +13125,33 @@
      "h": 0.6341
     },
     "aspect": 0.7331
+   }
+  },
+  {
+   "id": "pua-21023",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "John Moses & Sons",
+   "year": 1879,
+   "dateDisplay": "1879",
+   "medium": "Porcelain",
+   "classification": "Ceramics",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60576/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV60576",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/21023",
+   "kind": "object",
+   "detection": {
+    "score": 0.312,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1914,
+     "y": 0.281,
+     "w": 0.6094,
+     "h": 0.5835
+    },
+    "aspect": 1.2694
    }
   },
   {
@@ -9214,33 +13399,6 @@
    }
   },
   {
-   "id": "cma-519501",
-   "source": "Cleveland Museum of Art",
-   "title": "Cup from Sake Cups with Dragons",
-   "artist": "Seifū Yohei III",
-   "year": 1893,
-   "dateDisplay": "c. 1893–1914",
-   "medium": "One from a set of six sake cups; porcelain with underglaze blue and iron oxide rims",
-   "classification": "Ceramic",
-   "image": "https://openaccess-cdn.clevelandart.org/2022.239.5/2022.239.5_web.jpg",
-   "iiif": null,
-   "width": 899,
-   "height": 900,
-   "url": "https://clevelandart.org/art/2022.239.5",
-   "kind": "object",
-   "detection": {
-    "score": 0.497,
-    "label": "a photo of a cup",
-    "box": {
-     "x": 0.2425,
-     "y": 0.2357,
-     "w": 0.5137,
-     "h": 0.6068
-    },
-    "aspect": 0.9987
-   }
-  },
-  {
    "id": "cma-519498",
    "source": "Cleveland Museum of Art",
    "title": "Cup from Sake Cups with Dragons",
@@ -9268,6 +13426,33 @@
    }
   },
   {
+   "id": "cma-519501",
+   "source": "Cleveland Museum of Art",
+   "title": "Cup from Sake Cups with Dragons",
+   "artist": "Seifū Yohei III",
+   "year": 1893,
+   "dateDisplay": "c. 1893–1914",
+   "medium": "One from a set of six sake cups; porcelain with underglaze blue and iron oxide rims",
+   "classification": "Ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/2022.239.5/2022.239.5_web.jpg",
+   "iiif": null,
+   "width": 899,
+   "height": 900,
+   "url": "https://clevelandart.org/art/2022.239.5",
+   "kind": "object",
+   "detection": {
+    "score": 0.497,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2425,
+     "y": 0.2357,
+     "w": 0.5137,
+     "h": 0.6068
+    },
+    "aspect": 0.9987
+   }
+  },
+  {
    "id": "cma-519499",
    "source": "Cleveland Museum of Art",
    "title": "Cup from Sake Cups with Dragons",
@@ -9292,6 +13477,33 @@
      "h": 0.6185
     },
     "aspect": 0.9961
+   }
+  },
+  {
+   "id": "nga-164948",
+   "source": "National Gallery of Art",
+   "title": "Mug, Book, Biscuits, and Match",
+   "artist": "John Frederick Peto",
+   "year": 1893,
+   "dateDisplay": "1893",
+   "medium": "oil on wood",
+   "classification": "Painting",
+   "image": "https://api.nga.gov/iiif/37ae6a3e-c8ea-44b8-b9dc-0b6e9b46b56f/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/37ae6a3e-c8ea-44b8-b9dc-0b6e9b46b56f",
+   "width": 5671,
+   "height": 4740,
+   "url": "https://www.nga.gov/collection/art-object-page.164948.html",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.347,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.5156,
+     "y": 0.1028,
+     "w": 0.401,
+     "h": 0.5405
+    },
+    "aspect": 1.1963
    }
   },
   {
@@ -9401,6 +13613,60 @@
      "h": 0.3873
     },
     "aspect": 1.6805
+   }
+  },
+  {
+   "id": "pua-37312",
+   "source": "Princeton University Art Museum",
+   "title": "Cup (kopa)",
+   "artist": "Artist unrecorded",
+   "year": 1900,
+   "dateDisplay": "20th century, before 1975",
+   "medium": "Wood",
+   "classification": "Containers",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/L1980-15-54_1/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/L1980-15-54_1",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/37312",
+   "kind": "object",
+   "detection": {
+    "score": 0.198,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.0729,
+     "y": 0.1523,
+     "w": 0.7917,
+     "h": 0.707
+    },
+    "aspect": 1.5
+   }
+  },
+  {
+   "id": "pua-36955",
+   "source": "Princeton University Art Museum",
+   "title": "Cup",
+   "artist": "Artist unrecorded",
+   "year": 1900,
+   "dateDisplay": "probably 20th century",
+   "medium": "Terracotta and paint or organic material",
+   "classification": "Ceramic",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV008021/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV008021",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/36955",
+   "kind": "object",
+   "detection": {
+    "score": 0.243,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1289,
+     "y": 0.2565,
+     "w": 0.7682,
+     "h": 0.5611
+    },
+    "aspect": 1.3219
    }
   },
   {
@@ -10118,6 +14384,33 @@
    }
   },
   {
+   "id": "pua-5412",
+   "source": "Princeton University Art Museum",
+   "title": "Pewter Cup",
+   "artist": "Max Weber",
+   "year": 1928,
+   "dateDisplay": "1928",
+   "medium": "Lithograph; edition of 30",
+   "classification": "Prints",
+   "image": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV28931/full/!900,900/0/default.jpg",
+   "iiif": "https://media.artmuseum.princeton.edu/iiif/3/collection/INV28931",
+   "width": null,
+   "height": null,
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/5412",
+   "kind": "depicted",
+   "detection": {
+    "score": 0.331,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3242,
+     "y": 0.2939,
+     "w": 0.2357,
+     "h": 0.3061
+    },
+    "aspect": 1.3357
+   }
+  },
+  {
    "id": "mia-31905",
    "source": "Minneapolis Institute of Art",
    "title": "Cup and saucer",
@@ -10146,6 +14439,897 @@
    }
   },
   {
+   "id": "nga-18374",
+   "source": "National Gallery of Art",
+   "title": "Shaving Mug",
+   "artist": "Frank Fumagalli",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "watercolor, graphite, and colored pencil on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e36b46d7-7921-4b07-9237-3ef4b6e3f90c/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e36b46d7-7921-4b07-9237-3ef4b6e3f90c",
+   "width": 3268,
+   "height": 4421,
+   "url": "https://www.nga.gov/collection/art-object-page.18374.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.468,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1517,
+     "y": 0.3268,
+     "w": 0.5679,
+     "h": 0.3659
+    },
+    "aspect": 0.7383
+   }
+  },
+  {
+   "id": "nga-22888",
+   "source": "National Gallery of Art",
+   "title": "Mug",
+   "artist": "Lillian Causey",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "watercolor, graphite, and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e4909d31-fd5f-4df9-a7e2-5e8c01535da5/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e4909d31-fd5f-4df9-a7e2-5e8c01535da5",
+   "width": 3074,
+   "height": 4237,
+   "url": "https://www.nga.gov/collection/art-object-page.22888.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.539,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.1831,
+     "y": 0.1953,
+     "w": 0.5117,
+     "h": 0.4805
+    },
+    "aspect": 0.7253
+   }
+  },
+  {
+   "id": "nga-22992",
+   "source": "National Gallery of Art",
+   "title": "Jelly Tumbler",
+   "artist": "Van Silvay",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "watercolor and graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/caf1d0f7-6d79-402f-a8f4-dd163a85e7eb/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/caf1d0f7-6d79-402f-a8f4-dd163a85e7eb",
+   "width": 3347,
+   "height": 4858,
+   "url": "https://www.nga.gov/collection/art-object-page.22992.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.632,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2571,
+     "y": 0.2891,
+     "w": 0.414,
+     "h": 0.3607
+    },
+    "aspect": 0.6888
+   }
+  },
+  {
+   "id": "nga-26017",
+   "source": "National Gallery of Art",
+   "title": "Silver Mug",
+   "artist": "Holger Hansen",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "watercolor and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/d25aa7b4-0da5-401b-9f8c-7506d121b38a/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/d25aa7b4-0da5-401b-9f8c-7506d121b38a",
+   "width": 3380,
+   "height": 4353,
+   "url": "https://www.nga.gov/collection/art-object-page.26017.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.25,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2752,
+     "y": 0.2578,
+     "w": 0.547,
+     "h": 0.4831
+    },
+    "aspect": 0.776
+   }
+  },
+  {
+   "id": "nga-26470",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Karl Joubert",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "graphite, colored pencil, and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/668edf32-d76b-404a-a5a0-f7dc8d2326f5/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/668edf32-d76b-404a-a5a0-f7dc8d2326f5",
+   "width": 3065,
+   "height": 4062,
+   "url": "https://www.nga.gov/collection/art-object-page.26470.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.308,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0207,
+     "y": 0.1576,
+     "w": 0.8221,
+     "h": 0.5755
+    },
+    "aspect": 0.7539
+   }
+  },
+  {
+   "id": "nga-26508",
+   "source": "National Gallery of Art",
+   "title": "Silver Mug",
+   "artist": "Charlotte Winter",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/1b48eb8d-8820-4c04-8f8a-6604879096fe/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/1b48eb8d-8820-4c04-8f8a-6604879096fe",
+   "width": 3355,
+   "height": 4462,
+   "url": "https://www.nga.gov/collection/art-object-page.26508.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.16,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2353,
+     "y": 0.3021,
+     "w": 0.5173,
+     "h": 0.3607
+    },
+    "aspect": 0.7526
+   }
+  },
+  {
+   "id": "nga-29347",
+   "source": "National Gallery of Art",
+   "title": "Mug",
+   "artist": "Giacinto Capelli",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "watercolor and graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/d3a4f6af-d27b-4220-80bd-78816519effb/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/d3a4f6af-d27b-4220-80bd-78816519effb",
+   "width": 3384,
+   "height": 4349,
+   "url": "https://www.nga.gov/collection/art-object-page.29347.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.462,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2312,
+     "y": 0.2005,
+     "w": 0.6449,
+     "h": 0.5208
+    },
+    "aspect": 0.7773
+   }
+  },
+  {
+   "id": "nga-29639",
+   "source": "National Gallery of Art",
+   "title": "Beaker",
+   "artist": "Charlotte Winter",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/fe2862ac-17f4-4972-a787-a6d0550958bf/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/fe2862ac-17f4-4972-a787-a6d0550958bf",
+   "width": 3467,
+   "height": 4385,
+   "url": "https://www.nga.gov/collection/art-object-page.29639.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.454,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3059,
+     "y": 0.2656,
+     "w": 0.4095,
+     "h": 0.4818
+    },
+    "aspect": 0.7917
+   }
+  },
+  {
+   "id": "nga-29705",
+   "source": "National Gallery of Art",
+   "title": "Pewter Mug",
+   "artist": "Charlotte Winter",
+   "year": 1935,
+   "dateDisplay": "1935/1942",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/011d4c79-55f9-415e-8d36-d83d71c1d009/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/011d4c79-55f9-415e-8d36-d83d71c1d009",
+   "width": 3479,
+   "height": 4461,
+   "url": "https://www.nga.gov/collection/art-object-page.29705.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.164,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1636,
+     "y": 0.2734,
+     "w": 0.6311,
+     "h": 0.3919
+    },
+    "aspect": 0.7799
+   }
+  },
+  {
+   "id": "nga-15657",
+   "source": "National Gallery of Art",
+   "title": "Slip Cup",
+   "artist": "Hedwig Emanuel",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, graphite, and gouache on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/99728b2a-e7d0-4ac8-9f87-d3edd314fd8c/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/99728b2a-e7d0-4ac8-9f87-d3edd314fd8c",
+   "width": 4557,
+   "height": 3465,
+   "url": "https://www.nga.gov/collection/art-object-page.15657.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.206,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2786,
+     "y": 0.399,
+     "w": 0.3919,
+     "h": 0.3168
+    },
+    "aspect": 1.3151
+   }
+  },
+  {
+   "id": "nga-18244",
+   "source": "National Gallery of Art",
+   "title": "Toby Mug Set (2 pieces)",
+   "artist": "John Cutting",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/c849828c-2389-4d08-81ec-cd65622079a3/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/c849828c-2389-4d08-81ec-cd65622079a3",
+   "width": 3104,
+   "height": 4884,
+   "url": "https://www.nga.gov/collection/art-object-page.18244.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.333,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0533,
+     "y": 0.0586,
+     "w": 0.707,
+     "h": 0.3372
+    },
+    "aspect": 0.6354
+   }
+  },
+  {
+   "id": "nga-19479",
+   "source": "National Gallery of Art",
+   "title": "Cup and Saucer",
+   "artist": "Thomas Holloway",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, graphite, and paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/f058bb2c-dcee-42d7-9a1e-0dbd578237ba/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/f058bb2c-dcee-42d7-9a1e-0dbd578237ba",
+   "width": 3317,
+   "height": 4493,
+   "url": "https://www.nga.gov/collection/art-object-page.19479.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.334,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2716,
+     "y": 0.1419,
+     "w": 0.5044,
+     "h": 0.3008
+    },
+    "aspect": 0.7383
+   }
+  },
+  {
+   "id": "nga-20087",
+   "source": "National Gallery of Art",
+   "title": "Large Mug",
+   "artist": "Mina Lowry",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, graphite, and gouache on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/fc49d3c2-591d-45d2-8b53-c4df888b736e/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/fc49d3c2-591d-45d2-8b53-c4df888b736e",
+   "width": 3349,
+   "height": 4349,
+   "url": "https://www.nga.gov/collection/art-object-page.20087.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.426,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1472,
+     "y": 0.3255,
+     "w": 0.5871,
+     "h": 0.4609
+    },
+    "aspect": 0.7695
+   }
+  },
+  {
+   "id": "nga-22778",
+   "source": "National Gallery of Art",
+   "title": "Tumbler",
+   "artist": "John Dana",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/4aef6e2d-f2ca-4c68-bdf5-cb6784cbebe0/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/4aef6e2d-f2ca-4c68-bdf5-cb6784cbebe0",
+   "width": 3310,
+   "height": 4226,
+   "url": "https://www.nga.gov/collection/art-object-page.22778.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.569,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2791,
+     "y": 0.2969,
+     "w": 0.4169,
+     "h": 0.3854
+    },
+    "aspect": 0.7839
+   }
+  },
+  {
+   "id": "nga-22989",
+   "source": "National Gallery of Art",
+   "title": "Tumbler",
+   "artist": "Gertrude Lemberg",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite, colored pencil, and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/44600630-4b08-4c79-878b-ecfa68fa4724/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/44600630-4b08-4c79-878b-ecfa68fa4724",
+   "width": 3173,
+   "height": 4361,
+   "url": "https://www.nga.gov/collection/art-object-page.22989.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.596,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3202,
+     "y": 0.2161,
+     "w": 0.3739,
+     "h": 0.5508
+    },
+    "aspect": 0.7279
+   }
+  },
+  {
+   "id": "nga-23177",
+   "source": "National Gallery of Art",
+   "title": "Covered Mug",
+   "artist": "Gertrude Lemberg",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, graphite, and pen and ink on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/2e439340-6cd7-4d5f-849e-3a713bb645bc/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/2e439340-6cd7-4d5f-849e-3a713bb645bc",
+   "width": 3259,
+   "height": 4310,
+   "url": "https://www.nga.gov/collection/art-object-page.23177.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.191,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2496,
+     "y": 0.1667,
+     "w": 0.6403,
+     "h": 0.7474
+    },
+    "aspect": 0.7565
+   }
+  },
+  {
+   "id": "nga-23358",
+   "source": "National Gallery of Art",
+   "title": "Footed Tumbler",
+   "artist": "Ralph Atkinson",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, gouache, graphite, and pen and ink on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e0af436c-69de-4db7-b8fc-37cbff45f5cd/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e0af436c-69de-4db7-b8fc-37cbff45f5cd",
+   "width": 3396,
+   "height": 4137,
+   "url": "https://www.nga.gov/collection/art-object-page.23358.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.626,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.3154,
+     "y": 0.3073,
+     "w": 0.3851,
+     "h": 0.5313
+    },
+    "aspect": 0.8216
+   }
+  },
+  {
+   "id": "nga-23382",
+   "source": "National Gallery of Art",
+   "title": "Goblet",
+   "artist": "Philip Johnson",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "watercolor, graphite, and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e65e91b0-c052-412e-bc01-1ba9a8035584/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e65e91b0-c052-412e-bc01-1ba9a8035584",
+   "width": 3396,
+   "height": 4361,
+   "url": "https://www.nga.gov/collection/art-object-page.23382.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.42,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2943,
+     "y": 0.1667,
+     "w": 0.4047,
+     "h": 0.5456
+    },
+    "aspect": 0.7786
+   }
+  },
+  {
+   "id": "nga-25140",
+   "source": "National Gallery of Art",
+   "title": "Pewter Cup",
+   "artist": "Matthew Mangiacotti",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/27f643ba-6e38-42ea-97f4-7ab4693a229a/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/27f643ba-6e38-42ea-97f4-7ab4693a229a",
+   "width": 3435,
+   "height": 4323,
+   "url": "https://www.nga.gov/collection/art-object-page.25140.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.359,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.341,
+     "y": 0.4336,
+     "w": 0.3115,
+     "h": 0.2565
+    },
+    "aspect": 0.7943
+   }
+  },
+  {
+   "id": "nga-25202",
+   "source": "National Gallery of Art",
+   "title": "Pewter Tankard",
+   "artist": "Henry Meyers",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/a9b22375-e2ef-483d-821c-93bf58eedf75/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/a9b22375-e2ef-483d-821c-93bf58eedf75",
+   "width": 4457,
+   "height": 3343,
+   "url": "https://www.nga.gov/collection/art-object-page.25202.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.272,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2643,
+     "y": 0.2674,
+     "w": 0.4505,
+     "h": 0.5
+    },
+    "aspect": 1.3333
+   }
+  },
+  {
+   "id": "nga-25210",
+   "source": "National Gallery of Art",
+   "title": "Pewter Mug",
+   "artist": "Charles Cullen",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/4ecc4d06-3144-47ef-945d-cfb8653df74e/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/4ecc4d06-3144-47ef-945d-cfb8653df74e",
+   "width": 3435,
+   "height": 4323,
+   "url": "https://www.nga.gov/collection/art-object-page.25210.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.269,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2148,
+     "y": 0.2409,
+     "w": 0.5705,
+     "h": 0.4635
+    },
+    "aspect": 0.7943
+   }
+  },
+  {
+   "id": "nga-25300",
+   "source": "National Gallery of Art",
+   "title": "Pewter Tankard",
+   "artist": "Charles Cullen",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/d027ca39-a69b-4264-857f-fc22070863a3/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/d027ca39-a69b-4264-857f-fc22070863a3",
+   "width": 3400,
+   "height": 4537,
+   "url": "https://www.nga.gov/collection/art-object-page.25300.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.127,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0974,
+     "y": 0.1706,
+     "w": 0.7426,
+     "h": 0.6458
+    },
+    "aspect": 0.7487
+   }
+  },
+  {
+   "id": "nga-25309",
+   "source": "National Gallery of Art",
+   "title": "Pewter Tankard",
+   "artist": "Henry Meyers",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/5ac9fde0-3a65-4cc9-8201-5a13ddc93f48/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/5ac9fde0-3a65-4cc9-8201-5a13ddc93f48",
+   "width": 4424,
+   "height": 3399,
+   "url": "https://www.nga.gov/collection/art-object-page.25309.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.206,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2917,
+     "y": 0.2593,
+     "w": 0.3802,
+     "h": 0.4915
+    },
+    "aspect": 1.3017
+   }
+  },
+  {
+   "id": "nga-26075",
+   "source": "National Gallery of Art",
+   "title": "Silver Mug",
+   "artist": "Hester Duany",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/55ba543a-d823-4dc4-a22b-dfb465f5919a/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/55ba543a-d823-4dc4-a22b-dfb465f5919a",
+   "width": 3331,
+   "height": 4328,
+   "url": "https://www.nga.gov/collection/art-object-page.26075.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.304,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1726,
+     "y": 0.3255,
+     "w": 0.6058,
+     "h": 0.3737
+    },
+    "aspect": 0.7695
+   }
+  },
+  {
+   "id": "nga-26158",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Michael Fenga",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/8fc59770-8705-4aea-964c-5bfe46739ae8/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/8fc59770-8705-4aea-964c-5bfe46739ae8",
+   "width": 4546,
+   "height": 3421,
+   "url": "https://www.nga.gov/collection/art-object-page.26158.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.145,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2773,
+     "y": 0.0934,
+     "w": 0.4688,
+     "h": 0.8201
+    },
+    "aspect": 1.3287
+   }
+  },
+  {
+   "id": "nga-26168",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Giacinto Capelli",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/7c77f043-d8f6-48b8-9922-002a1270b661/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/7c77f043-d8f6-48b8-9922-002a1270b661",
+   "width": 3441,
+   "height": 4402,
+   "url": "https://www.nga.gov/collection/art-object-page.26168.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.242,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1298,
+     "y": 0.1016,
+     "w": 0.7438,
+     "h": 0.5846
+    },
+    "aspect": 0.7826
+   }
+  },
+  {
+   "id": "nga-26185",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Horace Reina",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/708aed30-211c-42d5-ae45-ee3e13b24a18/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/708aed30-211c-42d5-ae45-ee3e13b24a18",
+   "width": 3417,
+   "height": 4390,
+   "url": "https://www.nga.gov/collection/art-object-page.26185.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.102,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1639,
+     "y": 0.2214,
+     "w": 0.6472,
+     "h": 0.7096
+    },
+    "aspect": 0.7786
+   }
+  },
+  {
+   "id": "nga-26267",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Michael Fenga",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/f2630456-5000-4a24-b5c1-0e85be5fd91e/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/f2630456-5000-4a24-b5c1-0e85be5fd91e",
+   "width": 3417,
+   "height": 4487,
+   "url": "https://www.nga.gov/collection/art-object-page.26267.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.183,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.0786,
+     "y": 0.0521,
+     "w": 0.1641,
+     "h": 0.1563
+    },
+    "aspect": 0.7617
+   }
+  },
+  {
+   "id": "nga-26453",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Hans Westendorff",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/2e9506f8-5f5f-4073-a37a-539c9d739cc1/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/2e9506f8-5f5f-4073-a37a-539c9d739cc1",
+   "width": 3270,
+   "height": 4207,
+   "url": "https://www.nga.gov/collection/art-object-page.26453.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.203,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.0419,
+     "y": 0.0208,
+     "w": 0.2127,
+     "h": 0.1589
+    },
+    "aspect": 0.7773
+   }
+  },
+  {
+   "id": "nga-26467",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Amelia Tuccio",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/4a591d8e-659c-4783-8126-f84b84e54dab/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/4a591d8e-659c-4783-8126-f84b84e54dab",
+   "width": 3392,
+   "height": 4013,
+   "url": "https://www.nga.gov/collection/art-object-page.26467.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.342,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1094,
+     "y": 0.1406,
+     "w": 0.7458,
+     "h": 0.707
+    },
+    "aspect": 0.8451
+   }
+  },
+  {
+   "id": "nga-26483",
+   "source": "National Gallery of Art",
+   "title": "Silver Mug",
+   "artist": "Henry Granet",
+   "year": 1936,
+   "dateDisplay": "1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/c943c6bf-91fe-4fa8-a5a6-44e9de17c19f/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/c943c6bf-91fe-4fa8-a5a6-44e9de17c19f",
+   "width": 3174,
+   "height": 4402,
+   "url": "https://www.nga.gov/collection/art-object-page.26483.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.304,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1516,
+     "y": 0.2487,
+     "w": 0.5451,
+     "h": 0.4115
+    },
+    "aspect": 0.7214
+   }
+  },
+  {
+   "id": "nga-26492",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Gordon Sanborn",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/5fd89cb9-596a-44db-a968-3274f21f4cf2/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/5fd89cb9-596a-44db-a968-3274f21f4cf2",
+   "width": 3307,
+   "height": 4256,
+   "url": "https://www.nga.gov/collection/art-object-page.26492.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.16,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1611,
+     "y": 0.2109,
+     "w": 0.7097,
+     "h": 0.5469
+    },
+    "aspect": 0.776
+   }
+  },
+  {
+   "id": "nga-26500",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Gordon Sanborn",
+   "year": 1936,
+   "dateDisplay": "c. 1936",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/5a7514db-b6e0-407d-b255-b39fec031d98/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/5a7514db-b6e0-407d-b255-b39fec031d98",
+   "width": 3247,
+   "height": 4414,
+   "url": "https://www.nga.gov/collection/art-object-page.26500.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.253,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1487,
+     "y": 0.1758,
+     "w": 0.7097,
+     "h": 0.6159
+    },
+    "aspect": 0.7357
+   }
+  },
+  {
    "id": "vam-O1767393",
    "source": "Victoria and Albert Museum",
    "title": "Alpine Pink' Cup",
@@ -10171,6 +15355,492 @@
      "h": 0.2988
     },
     "aspect": 1.5
+   }
+  },
+  {
+   "id": "nga-19638",
+   "source": "National Gallery of Art",
+   "title": "Toby Mug",
+   "artist": "Cleo Lovett",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "watercolor, graphite, colored pencil, and gouache on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/cd8c9771-ce4b-4318-b29e-37bf3b9799c3/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/cd8c9771-ce4b-4318-b29e-37bf3b9799c3",
+   "width": 3262,
+   "height": 3873,
+   "url": "https://www.nga.gov/collection/art-object-page.19638.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.251,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1175,
+     "y": 0.112,
+     "w": 0.6383,
+     "h": 0.7448
+    },
+    "aspect": 0.8424
+   }
+  },
+  {
+   "id": "nga-22708",
+   "source": "National Gallery of Art",
+   "title": "Tumbler",
+   "artist": "John Tarantino",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "watercolor, graphite, and colored pencil on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/da56d58a-80bc-4284-bc3c-6dbc7cc98aa9/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/da56d58a-80bc-4284-bc3c-6dbc7cc98aa9",
+   "width": 3371,
+   "height": 4336,
+   "url": "https://www.nga.gov/collection/art-object-page.22708.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.724,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2982,
+     "y": 0.3333,
+     "w": 0.397,
+     "h": 0.3932
+    },
+    "aspect": 0.7773
+   }
+  },
+  {
+   "id": "nga-22984",
+   "source": "National Gallery of Art",
+   "title": "Goblet",
+   "artist": "Charles Garjian",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "watercolor, graphite, and gouache on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/c45e3cf3-5ea2-4021-8025-35ca68d7a0e2/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/c45e3cf3-5ea2-4021-8025-35ca68d7a0e2",
+   "width": 3136,
+   "height": 4237,
+   "url": "https://www.nga.gov/collection/art-object-page.22984.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.435,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3116,
+     "y": 0.2513,
+     "w": 0.3908,
+     "h": 0.4909
+    },
+    "aspect": 0.7396
+   }
+  },
+  {
+   "id": "nga-23269",
+   "source": "National Gallery of Art",
+   "title": "Tumbler",
+   "artist": "Janet Riza",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "watercolor, gouache, and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/231f7c48-96e8-43cb-8dd5-f8e286ebe04d/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/231f7c48-96e8-43cb-8dd5-f8e286ebe04d",
+   "width": 3334,
+   "height": 4361,
+   "url": "https://www.nga.gov/collection/art-object-page.23269.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.473,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3237,
+     "y": 0.2786,
+     "w": 0.3509,
+     "h": 0.3815
+    },
+    "aspect": 0.7643
+   }
+  },
+  {
+   "id": "nga-26033",
+   "source": "National Gallery of Art",
+   "title": "Silver Cup with Cover",
+   "artist": "Vincent Carano",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/2fd2a820-80c7-48dd-a4ae-747112e06bcd/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/2fd2a820-80c7-48dd-a4ae-747112e06bcd",
+   "width": 3404,
+   "height": 4365,
+   "url": "https://www.nga.gov/collection/art-object-page.26033.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.155,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.0651,
+     "y": 0.0924,
+     "w": 0.8798,
+     "h": 0.793
+    },
+    "aspect": 0.7799
+   }
+  },
+  {
+   "id": "nga-26478",
+   "source": "National Gallery of Art",
+   "title": "Silver Mug",
+   "artist": "Isidore Steinberg",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/6d2cd2a7-86f7-4d6b-8f91-b7488f215a0d/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/6d2cd2a7-86f7-4d6b-8f91-b7488f215a0d",
+   "width": 3259,
+   "height": 4305,
+   "url": "https://www.nga.gov/collection/art-object-page.26478.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.464,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3081,
+     "y": 0.3138,
+     "w": 0.3855,
+     "h": 0.3255
+    },
+    "aspect": 0.7565
+   }
+  },
+  {
+   "id": "nga-29638",
+   "source": "National Gallery of Art",
+   "title": "Beaker",
+   "artist": "Aaron Fastovsky",
+   "year": 1937,
+   "dateDisplay": "c. 1937",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/1f5bbfd5-7c74-48dc-a001-6bc2ece0285b/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/1f5bbfd5-7c74-48dc-a001-6bc2ece0285b",
+   "width": 3446,
+   "height": 4421,
+   "url": "https://www.nga.gov/collection/art-object-page.29638.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.516,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.2771,
+     "y": 0.194,
+     "w": 0.4541,
+     "h": 0.6068
+    },
+    "aspect": 0.7799
+   }
+  },
+  {
+   "id": "nga-19430",
+   "source": "National Gallery of Art",
+   "title": "China Invalid's Cup",
+   "artist": "Vincent P. Rosel",
+   "year": 1938,
+   "dateDisplay": "c. 1938",
+   "medium": "watercolor, graphite, colored pencil, pen and ink,and heightening on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/47069009-6a80-4b6e-bd68-a6057ba9a254/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/47069009-6a80-4b6e-bd68-a6057ba9a254",
+   "width": 4513,
+   "height": 3243,
+   "url": "https://www.nga.gov/collection/art-object-page.19430.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.518,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.1849,
+     "y": 0.2391,
+     "w": 0.6549,
+     "h": 0.4565
+    },
+    "aspect": 1.3913
+   }
+  },
+  {
+   "id": "nga-25958",
+   "source": "National Gallery of Art",
+   "title": "Silver Beaker",
+   "artist": "Dorothy Dwin",
+   "year": 1938,
+   "dateDisplay": "1938",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/84758b96-6a80-43cb-939b-84ea9dcaba51/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/84758b96-6a80-43cb-939b-84ea9dcaba51",
+   "width": 3380,
+   "height": 4329,
+   "url": "https://www.nga.gov/collection/art-object-page.25958.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.537,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.345,
+     "y": 0.237,
+     "w": 0.3217,
+     "h": 0.3958
+    },
+    "aspect": 0.7813
+   }
+  },
+  {
+   "id": "nga-26251",
+   "source": "National Gallery of Art",
+   "title": "Silver Caudle Cup",
+   "artist": "Aaron Fastovsky",
+   "year": 1938,
+   "dateDisplay": "c. 1938",
+   "medium": "graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/24b72945-05e2-418d-9af9-9439824fc5fa/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/24b72945-05e2-418d-9af9-9439824fc5fa",
+   "width": 4201,
+   "height": 3354,
+   "url": "https://www.nga.gov/collection/art-object-page.26251.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.308,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.2292,
+     "y": 0.2736,
+     "w": 0.5326,
+     "h": 0.4365
+    },
+    "aspect": 1.2508
+   }
+  },
+  {
+   "id": "nga-26265",
+   "source": "National Gallery of Art",
+   "title": "Silver Cup",
+   "artist": "Edward Jewett",
+   "year": 1938,
+   "dateDisplay": "c. 1938",
+   "medium": "graphite and colored pencil on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/ba443822-5f71-4734-8b2c-21fb36f62333/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/ba443822-5f71-4734-8b2c-21fb36f62333",
+   "width": 3174,
+   "height": 4487,
+   "url": "https://www.nga.gov/collection/art-object-page.26265.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.34,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3732,
+     "y": 0.2279,
+     "w": 0.3364,
+     "h": 0.4753
+    },
+    "aspect": 0.7083
+   }
+  },
+  {
+   "id": "nga-29204",
+   "source": "National Gallery of Art",
+   "title": "Silver Tankard",
+   "artist": "Palmyra Pimentel",
+   "year": 1938,
+   "dateDisplay": "c. 1938",
+   "medium": "watercolor and graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e3bf0e10-141a-4215-a2ae-d1a82da438de/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e3bf0e10-141a-4215-a2ae-d1a82da438de",
+   "width": 3246,
+   "height": 4340,
+   "url": "https://www.nga.gov/collection/art-object-page.29204.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.184,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.1411,
+     "y": 0.1159,
+     "w": 0.608,
+     "h": 0.6003
+    },
+    "aspect": 0.7474
+   }
+  },
+  {
+   "id": "nga-17294",
+   "source": "National Gallery of Art",
+   "title": "Stone Beer Mug",
+   "artist": "Carl Buergerniss",
+   "year": 1939,
+   "dateDisplay": "c. 1939",
+   "medium": "watercolor and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/3d3680f3-3986-4177-ae9d-aff6a7ec4d39/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/3d3680f3-3986-4177-ae9d-aff6a7ec4d39",
+   "width": 2919,
+   "height": 3665,
+   "url": "https://www.nga.gov/collection/art-object-page.17294.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.219,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.317,
+     "y": 0.207,
+     "w": 0.3922,
+     "h": 0.5807
+    },
+    "aspect": 0.7969
+   }
+  },
+  {
+   "id": "nga-22623",
+   "source": "National Gallery of Art",
+   "title": "Mug",
+   "artist": "Van Silvay",
+   "year": 1939,
+   "dateDisplay": "c. 1939",
+   "medium": "watercolor and graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/1b652a38-3b3e-4134-8eb7-7a9ae95b4479/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/1b652a38-3b3e-4134-8eb7-7a9ae95b4479",
+   "width": 3397,
+   "height": 4374,
+   "url": "https://www.nga.gov/collection/art-object-page.22623.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.494,
+    "label": "a painting of a cup",
+    "box": {
+     "x": 0.2903,
+     "y": 0.3073,
+     "w": 0.5117,
+     "h": 0.3698
+    },
+    "aspect": 0.776
+   }
+  },
+  {
+   "id": "nga-18368",
+   "source": "National Gallery of Art",
+   "title": "Mug for Table Use",
+   "artist": "Carl Buergerniss",
+   "year": 1940,
+   "dateDisplay": "c. 1940",
+   "medium": "watercolor, graphite, colored pencil, and pen and ink on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/482cebcf-2882-4088-a578-cb72f3557c55/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/482cebcf-2882-4088-a578-cb72f3557c55",
+   "width": 4440,
+   "height": 3450,
+   "url": "https://www.nga.gov/collection/art-object-page.18368.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.379,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.3294,
+     "y": 0.2534,
+     "w": 0.3893,
+     "h": 0.5034
+    },
+    "aspect": 1.2886
+   }
+  },
+  {
+   "id": "nga-22932",
+   "source": "National Gallery of Art",
+   "title": "Goblet",
+   "artist": "John Dana",
+   "year": 1940,
+   "dateDisplay": "c. 1940",
+   "medium": "watercolor and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/e825b067-6d6c-4df6-a5b2-6614bb83a915/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/e825b067-6d6c-4df6-a5b2-6614bb83a915",
+   "width": 3412,
+   "height": 4137,
+   "url": "https://www.nga.gov/collection/art-object-page.22932.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.375,
+    "label": "a photo of a cup",
+    "box": {
+     "x": 0.3428,
+     "y": 0.2292,
+     "w": 0.3254,
+     "h": 0.4857
+    },
+    "aspect": 0.8242
+   }
+  },
+  {
+   "id": "nga-27304",
+   "source": "National Gallery of Art",
+   "title": "Tin Mug",
+   "artist": "Lucille Manson",
+   "year": 1940,
+   "dateDisplay": "c. 1940",
+   "medium": "watercolor and graphite on paperboard",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/a27104cf-0aaa-4b1c-808e-a2abc7363143/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/a27104cf-0aaa-4b1c-808e-a2abc7363143",
+   "width": 3272,
+   "height": 4863,
+   "url": "https://www.nga.gov/collection/art-object-page.27304.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.321,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.3075,
+     "y": 0.2305,
+     "w": 0.4758,
+     "h": 0.3841
+    },
+    "aspect": 0.6732
+   }
+  },
+  {
+   "id": "nga-25104",
+   "source": "National Gallery of Art",
+   "title": "Pewter Tankard",
+   "artist": "Oscar Bluhme",
+   "year": 1941,
+   "dateDisplay": "c. 1941",
+   "medium": "watercolor and graphite on paper",
+   "classification": "Index of American Design",
+   "image": "https://api.nga.gov/iiif/394af1aa-b9d7-4155-b9b0-abc0137947c3/full/!900,900/0/default.jpg",
+   "iiif": "https://api.nga.gov/iiif/394af1aa-b9d7-4155-b9b0-abc0137947c3",
+   "width": 3514,
+   "height": 4390,
+   "url": "https://www.nga.gov/collection/art-object-page.25104.html",
+   "kind": "object",
+   "detection": {
+    "score": 0.195,
+    "label": "an antique cup",
+    "box": {
+     "x": 0.4772,
+     "y": 0.2253,
+     "w": 0.3844,
+     "h": 0.5326
+    },
+    "aspect": 0.7995
    }
   },
   {

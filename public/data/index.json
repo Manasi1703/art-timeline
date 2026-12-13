@@ -1,51 +1,51 @@
 {
- "builtAt": "2026-12-12T04:06:46.596Z",
+ "builtAt": "2026-12-13T17:38:04.885Z",
  "objects": [
   {
    "label": "bottle",
-   "count": 759,
-   "depicted": 147,
+   "count": 942,
+   "depicted": 159,
    "yearMin": -5000,
    "yearMax": 1998,
    "preview": {
-    "id": "vam-O113209",
-    "title": "Beck's beer bottle with label",
-    "year": 1992,
-    "image": "https://framemark.vam.ac.uk/collections/2008BT4355/full/!900,900/0/default.jpg",
+    "id": "nga-22679",
+    "title": "Beer Bottle",
+    "year": 1940,
+    "image": "https://api.nga.gov/iiif/c9e036dd-abe5-4669-a01d-823a21f856db/full/!900,900/0/default.jpg",
     "detection": {
-     "score": 0.831,
+     "score": 0.837,
      "label": "a photo of a bottle",
      "box": {
-      "x": 0.3594,
-      "y": 0.0911,
-      "w": 0.2847,
-      "h": 0.8125
+      "x": 0.3029,
+      "y": 0.0326,
+      "w": 0.3573,
+      "h": 0.849
      },
-     "aspect": 0.75
+     "aspect": 0.6706
     }
    }
   },
   {
    "label": "cup",
-   "count": 373,
-   "depicted": 22,
+   "count": 583,
+   "depicted": 30,
    "yearMin": -4000,
    "yearMax": 1987,
    "preview": {
-    "id": "mia-20975",
-    "title": "Cup",
-    "year": 1700,
-    "image": "https://1.api.artsmia.org/800/20975.jpg",
+    "id": "nga-22708",
+    "title": "Tumbler",
+    "year": 1937,
+    "image": "https://api.nga.gov/iiif/da56d58a-80bc-4284-bc3c-6dbc7cc98aa9/full/!900,900/0/default.jpg",
     "detection": {
-     "score": 0.716,
+     "score": 0.724,
      "label": "a photo of a cup",
      "box": {
-      "x": 0.1745,
-      "y": 0.2758,
-      "w": 0.6563,
-      "h": 0.5762
+      "x": 0.2982,
+      "y": 0.3333,
+      "w": 0.397,
+      "h": 0.3932
      },
-     "aspect": 1.1147
+     "aspect": 0.7773
     }
    }
   },

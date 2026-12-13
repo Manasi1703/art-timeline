@@ -51,3 +51,8 @@ export function locateObject(url: string, label: string) {
 export function warmVision(): Promise<void> {
   return call<void>({ type: 'warm' });
 }
+
+/** How strongly CLIP reads the picture as showing nudity (0–1). */
+export function explicitScore(url: string): Promise<number> {
+  return call<number>({ type: 'explicit', url });
+}
