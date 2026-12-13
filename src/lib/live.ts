@@ -7,6 +7,7 @@ import type { Artwork, ArtworkKind } from '@/src/types';
 
 type Candidate = Omit<Artwork, 'detection'>;
 
+const FREE_TO_USE = /no known restrictions|not aware of any u\.?s\.? copyright|public domain/i;
 const PAINTING = /paint|drawing|print|watercolor|etching|engraving|lithograph|photograph|woodblock/i;
 const kindOf = (classification: string, title: string): ArtworkKind =>
   /still life|interior|scene/i.test(title) || PAINTING.test(classification) ? 'depicted' : 'object';
@@ -136,6 +137,26 @@ async function fromPrinceton(q: string): Promise<Candidate[]> {
       image: `${media.uri}/full/!900,900/0/default.jpg`, url: `https://artmuseum.princeton.edu/art/collections/objects/${o.objectid}`,
     }));
 }
+async function fromLoC(q: string): Promise<Candidate[]> {
+  // Prints & Photographs. Search hits carry no rights text: each item's record says whether it is free to use.
+  const search = await getJson<any>(
+    `https://www.loc.gov/photos/?q=${encodeURIComponent(q)}&fo=json&c=40&fa=online-format:image`,
+  );
+  const hits = (search?.results ?? []).filter(
+    (r: any) => !r.access_restricted && r.image_url?.length && /^https?:\/\/www\.loc\.gov\/item\//.test(r.url) && parseYear(r.dates?.[0] ?? r.date) != null,
+  ).slice(0, 20);
+  // LoC rate-limits bursts (its 429s lack CORS headers), so look items up 2 at a time.
+  const lookup = createPool(2);
+  const records = await Promise.all(hits.map((r: any) => lookup(() => getJson<any>(`${r.url.replace('http:', 'https:')}?fo=json`, 2))));
+  return hits
+    .filter((_: any, i: number) => FREE_TO_USE.test(JSON.stringify(records[i]?.item?.rights_advisory ?? '')))
+    .map((r: any) => ({
+      id: `loc-${r.url.split('/item/')[1].replace(/\/$/, '')}`, source: 'Library of Congress', title: r.title || 'Untitled',
+      artist: r.contributor?.[0] || 'Unknown maker', year: parseYear(r.dates?.[0] ?? r.date) as number,
+      dateDisplay: r.date || r.dates?.[0], medium: '', classification: 'print, photograph or drawing',
+      kind: 'depicted' as ArtworkKind, image: r.image_url.at(-1).split('#')[0], url: r.url.replace('http:', 'https:'),
+    }));
+}
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
 /** Whole-image "box" for object photos; loads the image only to learn its aspect ratio. */
@@ -260,7 +281,7 @@ export async function liveSearch(
 
   const sources = [
     fromAIC(label), fromMet(label), fromVAM(label), fromMia(label),
-    fromCleveland(label), fromPrinceton(label), fromWikidata(label),
+    fromCleveland(label), fromPrinceton(label), fromLoC(label), fromWikidata(label),
   ];
   await Promise.all(sources.map((p) => p.then(accept)));
   await Promise.all(tasks);

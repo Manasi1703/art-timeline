@@ -1,7 +1,7 @@
 // Collects public-domain artworks that may show a bottle from open museum APIs.
 // Output: data/candidates.json (normalized records, no detection yet).
 import { writeFile } from 'node:fs/promises';
-import { fromEuropeana, fromMia, fromVAM, fromWikidata } from './sources-extra.mjs';
+import { fromEuropeana, fromMia, fromVAM, fromWikidata, parseYear } from './sources-extra.mjs';
 
 import { readFile, mkdir } from 'node:fs/promises';
 
@@ -159,6 +159,38 @@ async function fromPrinceton(q, size) {
     }));
 }
 
+// ---------- Library of Congress (Prints & Photographs) ----------
+// Search hits carry no rights text: each item's record says whether it is free to use.
+const FREE_TO_USE = /no known restrictions|not aware of any u\.?s\.? copyright|public domain/i;
+async function fromLoC(q, count) {
+  const json = await getJson(`https://www.loc.gov/photos/?q=${encodeURIComponent(q)}&fo=json&c=${count}&fa=online-format:image`);
+  const hits = (json?.results ?? []).filter(
+    (r) => !r.access_restricted && r.image_url?.length && /^https?:\/\/www\.loc\.gov\/item\//.test(r.url) && parseYear(r.dates?.[0] ?? r.date) != null,
+  );
+  // LoC allows about 20 requests per 10 seconds and locks out bursts for an hour: one request every 600 ms.
+  const records = await mapLimit(hits, 1, async (r) => {
+    await new Promise((done) => setTimeout(done, 600));
+    return getJson(`${r.url.replace('http:', 'https:')}?fo=json`);
+  });
+  return hits
+    .filter((_, i) => FREE_TO_USE.test(JSON.stringify(records[i]?.item?.rights_advisory ?? '')))
+    .map((r) => ({
+      id: `loc-${r.url.split('/item/')[1].replace(/\/$/, '')}`,
+      source: 'Library of Congress',
+      title: r.title || 'Untitled',
+      artist: r.contributor?.[0] || 'Unknown maker',
+      year: parseYear(r.dates?.[0] ?? r.date),
+      dateDisplay: r.date || r.dates?.[0],
+      medium: '',
+      classification: 'print, photograph or drawing',
+      image: r.image_url.at(-1).split('#')[0],
+      iiif: null,
+      width: null,
+      height: null,
+      url: r.url.replace('http:', 'https:'),
+    }));
+}
+
 const PAINTING_HINT = /paint|drawing|print|watercolor|etching|engraving|lithograph|photograph|woodblock|textile/i;
 
 function tagKind(r) {
@@ -188,6 +220,7 @@ async function main() {
     met: fromMet(QUERY, 120),
     cma: fromCMA(QUERY, 120),
     princeton: fromPrinceton(QUERY, 150),
+    loc: fromLoC(QUERY, 60),
     vam: fromVAM(QUERY, 1),
     mia: fromMia(QUERY, 150),
     europeana: fromEuropeana(QUERY, 1),

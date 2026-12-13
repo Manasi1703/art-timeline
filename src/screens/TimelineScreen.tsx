@@ -110,7 +110,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
           <Spinner size="sm" />
           <p className="text-body-2-regular text-text-secondary">
             {live.stage === 'searching'
-              ? 'Searching seven open collections live…'
+              ? 'Searching eight open collections live…'
               : `Live: checked ${live.checked} of ${live.total} · ${live.found} new`}
           </p>
         </div>
