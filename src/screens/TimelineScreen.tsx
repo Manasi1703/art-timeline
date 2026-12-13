@@ -142,7 +142,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
             >
               <Cutout
                 item={current}
-                maxHeight={desktop ? 'min(50dvh, 100dvh - 25rem)' : 'min(36dvh, 100dvh - 26rem)'}
+                maxHeight={desktop ? 'min(50dvh, 100dvh - 25rem)' : 'min(36dvh, 100dvh - 28rem)'}
                 className="shadow-lg"
                 onError={() => toast.error('Image failed to load', { description: current.source })}
               />
@@ -159,7 +159,7 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
               <p className="text-body-2-regular text-text-secondary">
                 {current.artist} · {current.dateDisplay}
               </p>
-              <div className="mt-1 flex gap-1.5">
+              <div className="mt-1 flex flex-wrap justify-center gap-1.5 lg:justify-start">
                 <Chip variant="caption" color={current.kind === 'depicted' ? 'orange' : 'cyan'}>
                   {current.kind === 'depicted' ? 'In an artwork' : 'Real object'}
                 </Chip>
@@ -173,7 +173,8 @@ export function TimelineScreen({ label, items, live, youThumb, onBack, onOpen }:
         )}
       </div>
 
-      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 pb-6 lg:px-10 lg:pb-6">
+      {/* pt-8 reserves room for the year marks drawn above the slider, so they never cover the chips. */}
+      <footer className="mx-auto flex w-full max-w-6xl flex-col gap-1 px-4 pt-8 pb-6 lg:px-10 lg:pb-6">
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="small" iconOnly leadingIcon={RiArrowLeftSLine} aria-label="Previous artwork" onClick={() => step(-1)} disabled={index <= 0} />
           <div className="relative flex-1">

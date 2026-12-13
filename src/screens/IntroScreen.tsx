@@ -41,6 +41,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
             Photograph something near you, or start with an object below. Slide through time to see how people made it
             and painted it.
           </p>
+          <p className="text-caption-1-regular text-text-tertiary">{SOURCES}</p>
         </header>
         <PhotoActions className="hidden lg:flex" onFile={takeFile} onPick={warm} />
         </div>
@@ -92,7 +93,7 @@ export function IntroScreen({ objects, onPhoto, onExplore }: IntroScreenProps) {
       </div>
 
       <footer className="border-t border-separator-border p-4 pb-6 lg:hidden">
-        <PhotoActions onFile={takeFile} onPick={warm} centered />
+        <PhotoActions onFile={takeFile} onPick={warm} />
       </footer>
     </section>
   );
@@ -102,7 +103,6 @@ interface PhotoActionsProps {
   onFile: (e: React.ChangeEvent<HTMLInputElement>) => void;
   /** Called when a picker is opened, to start loading the detector. */
   onPick: () => void;
-  centered?: boolean;
   className?: string;
 }
 
@@ -123,7 +123,7 @@ interface PickButtonProps {
 function PickButton({ label, icon, variant, capture, onFile, onPick }: PickButtonProps) {
   return (
     <div className="relative rounded-xl has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-border-focus-ring">
-      <Button variant={variant} leadingIcon={icon} tabIndex={-1} aria-hidden className="pointer-events-none w-full">
+      <Button variant={variant} leadingIcon={icon} tabIndex={-1} aria-hidden className="pointer-events-none h-12 w-full rounded-xl px-3">
         {label}
       </Button>
       <input
@@ -139,14 +139,13 @@ function PickButton({ label, icon, variant, capture, onFile, onPick }: PickButto
   );
 }
 
-function PhotoActions({ onFile, onPick, centered, className }: PhotoActionsProps) {
+function PhotoActions({ onFile, onPick, className }: PhotoActionsProps) {
   return (
     <div className={cx('flex flex-col gap-2', className)}>
       <div className="grid grid-cols-2 gap-2 lg:max-w-sm">
         <PickButton label="Take a photo" icon={RiCameraLine} variant="primary" capture="environment" onFile={onFile} onPick={onPick} />
         <PickButton label="From library" icon={RiImageLine} variant="secondary" onFile={onFile} onPick={onPick} />
       </div>
-      <p className={cx('text-caption-2-regular text-text-tertiary', centered && 'text-center')}>{SOURCES}</p>
     </div>
   );
 }

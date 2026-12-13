@@ -47,8 +47,8 @@ export function ArtworkModal({ item, onClose }: ArtworkModalProps) {
             </dl>
           </ModalBody>
           <ModalFooter>
-            <ButtonLink href={item.url} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine}>
-              Read more at {item.source}
+            <ButtonLink href={item.url} target="_blank" rel="noopener noreferrer" trailingIcon={RiExternalLinkLine} aria-label={`View source at ${item.source} (opens in a new tab)`}>
+              View source
             </ButtonLink>
           </ModalFooter>
         </>
