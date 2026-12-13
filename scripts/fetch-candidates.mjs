@@ -2,6 +2,7 @@
 // Output: data/candidates.json (normalized records, no detection yet).
 import { writeFile } from 'node:fs/promises';
 import { fromEuropeana, fromMia, fromVAM, fromWikidata, parseYear } from './sources-extra.mjs';
+import { fromNGA } from './sources-nga.mjs';
 
 import { readFile, mkdir } from 'node:fs/promises';
 
@@ -221,6 +222,7 @@ async function main() {
     cma: fromCMA(QUERY, 120),
     princeton: fromPrinceton(QUERY, 150),
     loc: fromLoC(QUERY, 60),
+    nga: fromNGA(OBJECT.words, 200),
     vam: fromVAM(QUERY, 1),
     mia: fromMia(QUERY, 150),
     europeana: fromEuropeana(QUERY, 1),
