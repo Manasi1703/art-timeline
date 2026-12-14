@@ -22,10 +22,10 @@ type Screen = 'intro' | 'photo' | 'time';
 
 
 /** CLIP's top guesses, with the box detector's label kept as a fallback option. */
+/** The detector's label stays first (it is shown instantly); CLIP's guesses join as alternatives. */
 function mergeGuesses(clip: Guess[], coco: PhotoDetection): Guess[] {
-  const out = topLabels(clip, 3);
-  if (coco.label && !out.some((g) => g.label === coco.label)) out.push({ label: coco.label, score: coco.score });
-  return out;
+  const extra = topLabels(clip, 3).filter((g) => g.label !== coco.label);
+  return coco.label ? [{ label: coco.label, score: coco.score }, ...extra].slice(0, 4) : extra;
 }
 
 export function App() {
@@ -51,19 +51,26 @@ export function App() {
     setScreen('photo');
   };
 
+  // Naming is instant when the detector labelled the object: its label shows at once and the user can go on.
+  // CLIP (a large download the first time) only adds alternatives in the background. Taps on undetected
+  // areas have no label, so those wait for CLIP.
+  const pickId = useRef(0);
   const pick = useCallback(
     async (d: PhotoDetection) => {
       if (!photoUrl) return;
+      const id = ++pickId.current;
       setVerifyOpen(true);
-      setGuesses(null);
+      setThumb(null);
+      setGuesses(d.label ? [{ label: d.label, score: d.score }] : null);
       try {
         const crop = await cropToDataUrl(photoUrl, d.box);
+        if (id !== pickId.current) return;
         setThumb(crop);
         const clip = await classify(crop, VOCAB);
-        setGuesses(mergeGuesses(clip, d));
+        if (id === pickId.current) setGuesses(mergeGuesses(clip, d));
       } catch (err: unknown) {
         console.error('[time-lens] naming failed', err);
-        setGuesses(d.label ? [{ label: d.label, score: d.score }] : []);
+        if (id === pickId.current) setGuesses(d.label ? [{ label: d.label, score: d.score }] : []);
       }
     },
     [photoUrl],
