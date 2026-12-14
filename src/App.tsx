@@ -50,7 +50,9 @@ export function App() {
 
   // Uploaded photos are checked for nudity before they can be used. The photo never leaves the device,
   // but an explicit one must not reach the museum search. Fails closed: an unchecked photo is not used.
-  const photoCheck = useRef<Promise<boolean> | null>(null);
+  // The check runs when an object is tapped, not on upload: CLIP then loads after the object detector
+  // is done, so the two models never load at once (in-app browsers like X's run out of memory).
+  const photoChecks = useRef(new Map<string, Promise<boolean | null>>());
 
   const rejectPhoto = (description: string) => {
     setVerifyOpen(false);
@@ -59,23 +61,25 @@ export function App() {
     toast.error('This photo can’t be used', { description });
   };
 
+  /** Cached per photo, so tapping a second object does not check the same photo again. */
+  const checkPhoto = (url: string) => {
+    let check = photoChecks.current.get(url);
+    if (!check) {
+      check = explicitScore(url).then(
+        (score) => score < EXPLICIT_LIMIT,
+        (err: unknown) => {
+          console.error('[time-lens] photo check failed', err);
+          return null;
+        },
+      );
+      photoChecks.current.set(url, check);
+    }
+    return check;
+  };
+
   const startWithPhoto = (url: string) => {
     setPhotoUrl(url);
     setScreen('photo');
-    const check = explicitScore(url).then(
-      (score) => score < EXPLICIT_LIMIT,
-      (err: unknown) => {
-        console.error('[time-lens] photo check failed', err);
-        return null;
-      },
-    );
-    const verdict = check.then((ok) => ok === true);
-    photoCheck.current = verdict;
-    check.then((ok) => {
-      if (photoCheck.current !== verdict) return; // A newer photo replaced this one.
-      if (ok === false) rejectPhoto('It looks like it may contain nudity. Try a photo of an everyday object.');
-      if (ok === null) rejectPhoto('We couldn’t check it. Check your connection and try again.');
-    });
   };
 
   const pick = useCallback(
@@ -83,7 +87,9 @@ export function App() {
       if (!photoUrl) return;
       setVerifyOpen(true);
       setGuesses(null);
-      if (!(await photoCheck.current)) return;
+      const ok = await checkPhoto(photoUrl);
+      if (ok === false) return rejectPhoto('It looks like it may contain nudity. Try a photo of an everyday object.');
+      if (ok === null) return rejectPhoto('We couldn’t check it. Check your connection and try again.');
       try {
         const crop = await cropToDataUrl(photoUrl, d.box);
         setThumb(crop);
@@ -94,6 +100,7 @@ export function App() {
         setGuesses(d.label ? [{ label: d.label, score: d.score }] : []);
       }
     },
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- checkPhoto and rejectPhoto only touch refs and setters
     [photoUrl],
   );
 
